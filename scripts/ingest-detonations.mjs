@@ -212,9 +212,14 @@ async function main() {
   const raw = JSON.parse(await readFile(join(ROOT, 'data/films.json'), 'utf8'));
   const films = args[0] === 'all' ? raw : raw.filter((f) => args.includes(f.id));
   if (!films.length) { console.error('No matching films. Pass slugs or "all".'); process.exit(1); }
+  const failed = [];
   for (const f of films) {
-    try { await ingest(f); } catch (e) { console.error(`  ✘ ${f.id}: ${e.message}`); }
+    try { await ingest(f); } catch (e) { console.error(`  ✘ ${f.id}: ${e.message}`); failed.push(f.id); }
+  }
+  if (failed.length) {
+    console.error(`\n${failed.length}/${films.length} film(s) failed: ${failed.join(', ')}`);
+    process.exitCode = 1; // surface batch failures to CI / downstream scripts
   }
 }
 
-main();
+main().catch((e) => { console.error(e); process.exit(1); });
