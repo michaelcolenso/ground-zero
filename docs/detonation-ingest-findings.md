@@ -52,9 +52,44 @@ the frames were confirmed by eye.
   downloaded once for analysis; only timestamps (and maybe one thumbnail frame
   each) get committed. We keep streaming from IA — nothing is rehosted.
 
+## Update — a *local* model does the vision step (no API)
+
+Follow-up question: can the vision stage run on a local model instead of a
+frontier API? **Yes.** Zero-shot **CLIP ViT-B/32** runs on CPU (~600 MB model,
+no GPU, offline after one download) and is a strong fit, because the false
+positives we hit (sky, title cards, animated diagrams) are semantically distinct
+classes CLIP separates natively. `scripts/clip_classify.py` scores each frame by
+softmax mass over "detonation" prompts vs the everyday footage in these reels;
+`scripts/detect_detonations.py` samples frames, scores them, clusters sustained
+runs, refines the peak at 1 fps, and renders an **annotated contact sheet** with
+every detected detonation boxed and time-stamped.
+
+Validation on the three films (CPU, ~1–1.5 min each incl. refinement):
+
+| Film | Detonations found (score) | Notes |
+|------|---------------------------|-------|
+| **Sandstone** (multi-shot) | 5 events, 0.97–1.00 (02:55, 07:56, 14:16, 15:32, 18:05) | the separate shots, cleanly split |
+| **Crossroads** (underwater/B&W) | 9 events incl. 1.00 at 10:42, 16:40, 27:52, 38:16 | caught the Able airburst **and the Baker water column** — the no-flash case brightness missed |
+| **Ivy Mike** (faded) | definitive Mike sequence 0.999–1.00 at 55:07–57:07 (+ earlier King/replay footage) | |
+
+Ground-truth calibration: the confirmed Mike mushroom scored **0.9999**, the
+"LIQUID HYDROGEN" animation **0.007**. Precision is dramatically better than
+luminance; a small number of bright-smoke/radar false positives remain and are
+filtered by requiring high confidence (≥0.95) or a sustained multi-frame run.
+
+**Revised recommendation:** run the vision pass on **local CLIP** — free, offline,
+deterministic, good enough. Keep a frontier VLM only as an optional pass for
+human-readable captions. Model: `openai/clip-vit-base-patch32`; deps: CPU
+`torch` + `transformers` + `pillow` (see `scripts/`).
+
 ## Run it
 
 ```bash
+# CV candidates + plain contact sheet (Node + ffmpeg)
 node scripts/ingest-detonations.mjs ivy-mike sandstone-general crossroads-able
-# writes .cache/detonations/<id>/: candidate frames, contact.png, detonations.json
+
+# local CLIP detection + annotated contact sheet (Python venv, CPU)
+python3 -m venv .venv && ./.venv/bin/pip install torch --index-url https://download.pytorch.org/whl/cpu && ./.venv/bin/pip install transformers pillow
+./.venv/bin/python scripts/detect_detonations.py ivy-mike sandstone-general crossroads-able
+# writes .cache/detonations/<id>/: annotated_contact.png, detonations_clip.json
 ```
