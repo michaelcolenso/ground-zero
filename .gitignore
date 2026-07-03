@@ -4,3 +4,6 @@ public/
 .dev.vars
 *.log
 .DS_Store
+.cache/
+.venv/
+__pycache__/
