@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Ground Zero Detonations: detonation timestamps in declassified U.S. nuclear test films (Internet Archive corpus)"
+authors:
+  - family-names: Colenso
+    given-names: Michael
+license: CC0-1.0
+version: 1.0.0
+date-released: "2026-07-20"
+url: "https://github.com/michaelcolenso/ground-zero"
+repository-code: "https://github.com/michaelcolenso/ground-zero"
+keywords:
+  - nuclear test films
+  - declassified films
+  - Internet Archive
+  - detonation timestamps
+  - CLIP
+  - video analysis
+# identifiers:
+#   - type: doi
+#     value: 10.5281/zenodo.XXXXXXX   # filled after the Zenodo release (Phase 3, task 4)

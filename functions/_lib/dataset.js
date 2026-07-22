@@ -4,11 +4,13 @@
 
 import rawOperations from '../../data/operations.json';
 import rawFilms from '../../data/films.json';
+import detonations from '../../data/detonations.json';
 import { enrichFilms, enrichOperations, computeStats } from '../../lib/enrich.mjs';
 
-export const operations = enrichOperations(rawOperations, rawFilms);
-export const films = enrichFilms(rawFilms, rawOperations);
+export const operations = enrichOperations(rawOperations, rawFilms, detonations);
+export const films = enrichFilms(rawFilms, rawOperations, detonations);
 export const stats = computeStats(operations, films);
+export { detonations };
 
 export function json(data, { maxAge = 300 } = {}) {
   return new Response(JSON.stringify(data), {

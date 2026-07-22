@@ -1,0 +1,100 @@
+{
+  "description": "Hand-labeled detonation ground truth for the pipeline quality gate. Every prompt/threshold change must not regress precision/recall against this set. Films span the documented hard modes. Times are seconds; tolerance ±30 s unless stated.",
+  "tolerance_s": 30,
+  "films": [
+    {
+      "film_id": "sandstone-general",
+      "ia_identifier": "gov.doe.0800003",
+      "mode": "multi-shot compilation (color)",
+      "label_source": "docs/detonation-ingest-findings.md (CLIP-validated 2026-07, transcribed)",
+      "expected_count": 5,
+      "events": [
+        { "t": 175, "label": "X-Ray" },
+        { "t": 476, "label": "shot 2" },
+        { "t": 856, "label": "shot 3" },
+        { "t": 932, "label": "shot 4" },
+        { "t": 1085, "label": "shot 5 (Zebra)" }
+      ]
+    },
+    {
+      "film_id": "crossroads-able",
+      "ia_identifier": "gov.doe.0800002",
+      "mode": "B&W, underwater burst (Baker water column — invisible to luminance)",
+      "label_source": "docs/detonation-ingest-findings.md (CLIP-validated 2026-07, transcribed)",
+      "expected_count": 9,
+      "anchors": [
+        { "t": 642, "label": "Able airburst mushroom" },
+        { "t": 1000, "label": "Baker water column" },
+        { "t": 1672, "label": "event 3" },
+        { "t": 2296, "label": "event 4" }
+      ]
+    },
+    {
+      "film_id": "ivy-mike",
+      "ia_identifier": "gov.doe.0800012",
+      "mode": "faded color print, single thermonuclear shot + replay/King footage",
+      "label_source": "docs/detonation-ingest-findings.md (CLIP-validated 2026-07, transcribed)",
+      "expected_min_count": 1,
+      "windows": [
+        { "start": 3307, "end": 3427, "label": "Mike detonation/fireball/mushroom sequence (55:07–57:07); at least one event must land here" }
+      ]
+    },
+    {
+      "film_id": "teapot-tesla-28601",
+      "ia_identifier": "youtube-PFmyORjeUbc",
+      "mode": "title-card-heavy LLNL single-shot roll (30–60 s)",
+      "label_source": "pending — hand-label during Phase 1 pilot",
+      "pending_labeling": true,
+      "expected_count": 1,
+      "anchors": []
+    },
+    {
+      "film_id": "castle-koon-24604",
+      "ia_identifier": "youtube-ZMUpYQiObUM",
+      "mode": "LLNL single-shot roll (Castle Koon, fizzle — low yield)",
+      "label_source": "pending — hand-label during Phase 1 pilot",
+      "pending_labeling": true,
+      "anchors": []
+    },
+    {
+      "film_id": "upshot-knothole",
+      "ia_identifier": "gov.doe.0800015",
+      "mode": "multi-shot compilation incl. Annie/Dixie/Grable",
+      "label_source": "pending — hand-label during Phase 1 pilot",
+      "pending_labeling": true,
+      "anchors": []
+    },
+    {
+      "film_id": "greenhouse",
+      "ia_identifier": "gov.doe.0800009",
+      "mode": "multi-shot compilation, tropical color",
+      "label_source": "pending — hand-label during Phase 1 pilot",
+      "pending_labeling": true,
+      "anchors": []
+    },
+    {
+      "film_id": "plumbbob-diablo-41549",
+      "ia_identifier": "youtube-dZIkG1kWRng",
+      "mode": "LLNL single-shot roll (Diablo, tower shot)",
+      "label_source": "pending — hand-label during Phase 1 pilot",
+      "pending_labeling": true,
+      "anchors": []
+    },
+    {
+      "film_id": "hardtack2-rushmore-60528",
+      "ia_identifier": "youtube-oYrOZsVjKG4",
+      "mode": "LLNL roll, possible no-detonation instrumentation content (true-negative check)",
+      "label_source": "pending — hand-label during Phase 1 pilot",
+      "pending_labeling": true,
+      "anchors": []
+    },
+    {
+      "film_id": "trinity-shot",
+      "ia_identifier": "gov.doe.0800001",
+      "mode": "B&W single shot, 1945 print",
+      "label_source": "pending — hand-label during Phase 1 pilot",
+      "pending_labeling": true,
+      "anchors": []
+    }
+  ]
+}

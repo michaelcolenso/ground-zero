@@ -18,7 +18,9 @@ A **static site** (clean URLs, full SEO/OG meta, instant loads) generated from a
 | Operations (sortable) | `/operations/` |
 | Operation detail | `/operations/<slug>/` |
 | Films (filter by operation, sort by yield/date/views) | `/films/` |
-| Film detail — IA player, history, aftermath, related films | `/films/<slug>/` |
+| Film detail — IA player, history, aftermath, detonation markers, related films | `/films/<slug>/` |
+| Detonations — the timestamp dataset (CC0), per-film events, deep links | `/detonations/` |
+| Shot page — every camera roll of the same shot | `/shots/<key>/` |
 | Map — dark Leaflet, sites sized by yield + fallout/downwinder layer | `/map/` |
 | Timeline — log-scale yield-over-time scatter (canvas) | `/timeline/` |
 | About & sources | `/about/` |
@@ -45,6 +47,10 @@ public/          Build output (gitignored)
 ### Why static instead of D1 at runtime
 
 The spec notes the data "rarely changes." Binding every page load to a database buys nothing here and makes real SEO (a Phase-4 goal) hard. So pages are pre-rendered with proper meta tags and the data is bundled. The `migrations/001_seed.sql` D1 seed is still generated from the same canonical data, and `wrangler.toml` documents how to switch the API over to D1 if you ever want it.
+
+### The detonation dataset
+
+`data/detonations.json` (built by `scripts/build_dataset.py`, released standalone in `dataset/` under CC0-1.0) pins the detonation second in each film — zero-shot CLIP, offline, CPU-only, human-reviewed. Film pages get markers + `seekToAction` JSON-LD, `/detonations/` is the dataset home, `/api/films` carries the same fields. Corpus discovery, license triage, the detection pipeline, the quality gate, and the review protocol live under `scripts/` + `docs/` — start with `scripts/README-detonations.md` and `ground-zero-corpus-dataset.md`.
 
 ---
 

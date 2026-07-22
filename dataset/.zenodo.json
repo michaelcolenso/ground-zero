@@ -1,0 +1,30 @@
+{
+  "title": "Ground Zero Detonations: detonation timestamps in declassified U.S. nuclear test films (Internet Archive corpus)",
+  "description": "Second-accurate detonation timestamps in declassified U.S. nuclear test films on the Internet Archive, produced by an offline CPU-only zero-shot CLIP pipeline with human review. Identifiers, timestamps, scores, provenance and IA deep links only — no video redistributed. See dataset/DATASET.md for the datasheet.",
+  "upload_type": "dataset",
+  "license": "CC0-1.0",
+  "creators": [
+    { "name": "Colenso, Michael" }
+  ],
+  "keywords": [
+    "nuclear test films",
+    "declassified films",
+    "Internet Archive",
+    "detonation timestamps",
+    "CLIP",
+    "video analysis"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/michaelcolenso/ground-zero",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://ground-zero-bjc.pages.dev",
+      "relation": "isReferencedBy",
+      "resource_type": "other"
+    }
+  ],
+  "communities": []
+}

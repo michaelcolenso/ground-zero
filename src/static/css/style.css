@@ -391,3 +391,17 @@ dl.kv dd strong { color: var(--text-primary); }
   * { scroll-behavior: auto !important; transition: none !important; }
   .card:hover { transform: none; }
 }
+
+/* ---- Detonation markers (dataset) ---- */
+.det-list { list-style: none; margin: .4rem 0 0; padding: 0; display: flex; flex-direction: column; gap: .45rem; }
+.det-list li { display: flex; align-items: center; gap: .7rem; }
+.det-time { font-family: monospace; color: #ffb000; text-decoration: none; }
+.det-time:hover { text-decoration: underline; }
+.det-score { font-family: monospace; font-size: .78rem; color: #8a8a8a; }
+.badge.det-conf { font-size: .68rem; padding: .1rem .45rem; border-radius: 3px; letter-spacing: .08em; text-transform: uppercase; }
+.badge.det-conf.high { background: #14300f; color: #7dd87d; }
+.badge.det-conf.medium { background: #33270a; color: #fd5; }
+.badge.det-conf.review { background: #2a1a33; color: #c9f; }
+.det-table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .9rem; }
+.det-table td, .det-table th { border: 1px solid #2a2a2a; padding: .35rem .6rem; text-align: left; }
+.det-table th { color: #cc8800; font-weight: 600; }

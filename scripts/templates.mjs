@@ -33,6 +33,7 @@ const NAV = [
   ['/', 'Home'],
   ['/operations/', 'Operations'],
   ['/films/', 'Films'],
+  ['/detonations/', 'Detonations'],
   ['/map/', 'Map'],
   ['/timeline/', 'Timeline'],
 ];
@@ -211,6 +212,55 @@ export function filmsPage() {
 }
 
 /* ---- Film detail ---------------------------------------------------------- */
+// JSON-LD VideoObject with seekToAction: lets search engines deep-link
+// straight to the detonation second (dataset dataset_version cited in the page).
+function filmJsonLd(f) {
+  const first = f.detonations?.[0];
+  return `<script type="application/ld+json">${JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    name: f.title,
+    description: `${f.title} — declassified U.S. nuclear test film from the Internet Archive.`,
+    thumbnailUrl: f.thumbnail_url,
+    embedUrl: f.embed_url,
+    url: `${SITE.url}/films/${f.slug}/`,
+    isAccessibleForFree: true,
+    requiresSubscription: false,
+    ...(f.test_date ? { uploadDate: f.test_date } : {}),
+    // The IA player always supports ?start= — expose seekToAction even before
+    // the dataset has pinned this film's detonation.
+    potentialAction: {
+      '@type': 'SeekToAction',
+      target: `https://archive.org/embed/${f.ia_identifier}?start={seek_to_second_number}`,
+      'startOffset-input': 'required name=seek_to_second_number',
+    },
+    ...(first ? { contentStartOffset: Math.max(0, first.t - 2) } : {}),
+  })}</script>`;
+}
+
+// Detonation markers block — only rendered when the dataset has events for
+// this film. Each marker deep-links the IA player to t−2s.
+function detonationBlock(f) {
+  if (!f.detonations || !f.detonations.length) return '';
+  const rows = f.detonations
+    .map(
+      (e) => `<li>
+        <a class="det-time" href="${esc(e.embed_at)}" rel="noopener">▶ ${esc(e.timecode)}</a>
+        ${e.score != null ? `<span class="det-score">${e.score.toFixed(3)}</span>` : ''}
+        <span class="badge det-conf ${esc(e.confidence)}">${esc(e.confidence)}</span>
+        ${e.review_status && e.review_status !== 'auto' ? `<span class="muted" style="font-size:.72rem">${esc(e.review_status)}</span>` : ''}
+      </li>`
+    )
+    .join('');
+  return `<div class="panel detonations" style="margin-top:1.4rem">
+    <div class="section-label" style="margin-top:0">Detonation${f.detonations.length > 1 ? 's' : ''} detected
+      <span class="muted" style="font-weight:400">· CLIP dataset v${esc(f.dataset_version || '?')}</span></div>
+    <ul class="det-list">${rows}</ul>
+    <p class="muted" style="font-size:.76rem;margin:.4rem 0 0">Zero-shot CLIP detection, human-reviewed per the
+      <a href="/detonations/">dataset protocol</a>. ${f.shot_slug ? `Same shot: <a href="/shots/${esc(f.shot_slug)}/">all camera rolls →</a>` : ''}</p>
+  </div>`;
+}
+
 export function filmPage(f, related) {
   const hiro = f.hiroshima_equiv;
   const date = fmtDate(f.test_date);
@@ -224,6 +274,7 @@ export function filmPage(f, related) {
     path: `/films/${f.slug}/`,
     description: desc,
     ogImage: f.thumbnail_url,
+    head: filmJsonLd(f),
     content: `
 <p class="crumbs"><a href="/films/">← All films</a>${f.operation_name ? ` · <a href="/operations/${esc(f.operation_slug)}/">${esc(f.operation_name)}</a>` : ''}</p>
 <h1>${esc(f.title)}</h1>
@@ -239,6 +290,7 @@ export function filmPage(f, related) {
       <div class="section-label">Aftermath</div>
       <div class="prose">${f.aftermath.split('\n').map((p) => `<p>${esc(p)}</p>`).join('')}</div>
     </div>` : ''}
+    ${detonationBlock(f)}
     <div class="btn-row" style="margin-top:1.6rem">
       <a class="btn accent" href="${esc(f.ia_url)}" rel="noopener">View on Internet Archive ↗</a>
       <a class="btn" href="#" data-random-film>↻ Random film</a>
@@ -291,6 +343,8 @@ export function operationDetailPage(o, films) {
   <div class="stat"><div class="k">Max yield</div><div class="v">${esc(o.yield_label)}</div></div>
   ${hiro ? `<div class="stat"><div class="k">Hiroshimas</div><div class="v count">${num(hiro)}</div></div>` : ''}
   <div class="stat"><div class="k">Films</div><div class="v">${o.film_count}</div></div>
+  ${o.shots_filmed ? `<div class="stat"><div class="k">Shots filmed</div><div class="v">${o.shots_filmed}</div></div>` : ''}
+  ${o.detonation_count ? `<div class="stat"><div class="k">Detonations</div><div class="v count"><a href="/detonations/" style="color:inherit">${o.detonation_count}</a></div></div>` : ''}
 </div>
 
 <div class="prose" style="margin-bottom:1rem"><p>${esc(o.description)}</p>${o.legacy ? `<p class="muted">${esc(o.legacy)}</p>` : ''}</div>
@@ -319,6 +373,69 @@ function filmCardStatic(f) {
     <span class="body"><span class="title">${esc(f.title)}</span>
     <span class="meta">${[esc(f.test_name || ''), date].filter(Boolean).join(' · ')}</span></span>
   </a></article>`;
+}
+
+/* ---- Detonations index ---------------------------------------------------- */
+export function detonationsPage(films, doc) {
+  const withDets = films.filter((f) => f.detonation_count > 0);
+  const analyzed = films.filter((f) => f.detonations && f.dataset_version);
+  const rows = withDets
+    .map((f) => `<tr>
+      <td><a href="/films/${esc(f.slug)}/">${esc(f.title)}</a></td>
+      <td>${f.detonation_count}</td>
+      <td>${f.detonations.map((e) => `<a class="det-time" href="${esc(e.embed_at)}" rel="noopener">${esc(e.timecode)}</a>`).join(' ')}</td>
+      <td>${Math.max(...f.detonations.map((e) => e.score ?? 0)).toFixed(3)}</td>
+    </tr>`)
+    .join('');
+  const body = doc
+    ? `<p class="lede">Machine-detected detonation timestamps (zero-shot CLIP, human-reviewed) from the
+       <strong>Ground Zero Detonations</strong> dataset v${esc(doc.dataset_version)}.
+       ${doc.stats?.events ?? 0} events across ${doc.stats?.films ?? 0} analyzed films ·
+       ${doc.stats?.shots ?? 0} unique shots. No video redistributed — timestamps + Internet Archive deep links.</p>
+      ${withDets.length
+        ? `<table class="det-table"><thead><tr><th>Film</th><th>Events</th><th>Timestamps</th><th>Top score</th></tr></thead>${rows}</table>`
+        : `<p class="empty">No detections published yet. The pipeline (<code>scripts/detect_batch.py</code>) has not been run over the corpus for this build — see <code>scripts/README-detonations.md</code>.</p>`}
+      <p class="muted" style="font-size:.8rem">Dataset: CC0-1.0 · schema + datasheet in <code>dataset/</code> ·
+        review protocol in <code>docs/review-protocol.md</code> · corrections via overrides, never hand-edits.
+        ${analyzed.length ? '' : 'Quality-gate and pilot numbers land here after the Phase 1 pilot run.'}</p>`
+    : `<p class="lede">The detonation dataset has not been built for this checkout.</p>
+       <p class="empty">Run <code>npm run dataset:build</code> after the detection pipeline has analyzed films.</p>`;
+  return layout({
+    title: 'Detonations',
+    path: '/detonations/',
+    active: '/detonations/',
+    description: 'Second-accurate detonation timestamps in declassified U.S. nuclear test films — the Ground Zero Detonations dataset (CC0).',
+    content: `<h1>Detonations</h1>${body}`,
+  });
+}
+
+/* ---- Shot page (all camera rolls of one shot) ----------------------------- */
+export function shotPage(shot, filmsByIa) {
+  const rolls = shot.films
+    .map((sf) => {
+      const site = filmsByIa.get(sf.ia_identifier);
+      const evs = (sf.events || [])
+        .map((e) => `<a class="det-time" href="${esc(e.embed_at)}" rel="noopener">${esc(e.timecode)}</a>`)
+        .join(' ') || '<span class="muted">no detection</span>';
+      return `<tr>
+        <td>${site ? `<a href="/films/${esc(site.slug)}/">${esc(site.title)}</a>` : esc(sf.ia_identifier)}</td>
+        <td><span class="muted">${esc(sf.ia_identifier)}</span></td>
+        <td>${esc(sf.roll)}${sf.variant ? ` · ${esc(sf.variant)}` : ''}</td>
+        <td>${evs}</td>
+      </tr>`;
+    })
+    .join('');
+  return layout({
+    title: `${shot.operation} ${shot.shot}`,
+    path: `/shots/${esc(shot.shot_key.replace(/\//g, '-'))}/`,
+    description: `Shot ${shot.shot} (Operation ${shot.operation}) — every camera roll in the corpus with detonation timestamps.`,
+    content: `
+<p class="crumbs"><a href="/detonations/">← Detonations</a></p>
+<h1>Shot ${esc(shot.shot)} <span class="dim" style="font-weight:400">Operation ${esc(shot.operation)}</span></h1>
+<p class="lede">${shot.films.length} camera roll(s) of the same shot in the corpus.
+  Event times are relative to each roll.</p>
+<table class="det-table"><thead><tr><th>Film</th><th>IA item</th><th>Roll</th><th>Detonation(s)</th></tr></thead>${rolls}</table>`,
+  });
 }
 
 /* ---- Map ------------------------------------------------------------------ */

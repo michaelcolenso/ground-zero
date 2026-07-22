@@ -7,3 +7,4 @@ public/
 .cache/
 .venv/
 __pycache__/
+review/

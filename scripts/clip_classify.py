@@ -6,10 +6,8 @@ prompts versus the everyday footage in these reels (sky, ships, title cards,
 diagrams, talking heads). No API, no GPU, no network after the first model
 fetch. This replaces the frontier-API vision seam with a local model.
 """
-import sys, json
-import torch
-from PIL import Image
-from transformers import CLIPModel, CLIPProcessor
+import sys, os, json, hashlib
+from PIL import Image, ImageStat
 
 MODEL = "openai/clip-vit-base-patch32"
 
@@ -37,6 +35,19 @@ NEGATIVE = [
 PROMPTS = POSITIVE + NEGATIVE
 NPOS = len(POSITIVE)
 
+# Hash of the prompt bank — recorded in every detonations_clip.json provenance
+# block so dataset consumers can tell exactly which prompts produced a score.
+PROMPTS_SHA256 = hashlib.sha256(json.dumps(PROMPTS).encode()).hexdigest()
+
+# Test seam: with GZ_CLIP_STUB=1, score_batch is replaced by a deterministic
+# luminance heuristic (no torch/transformers/model download needed). Used by
+# pipeline self-tests and CI; never set this for real dataset runs.
+STUB = os.environ.get("GZ_CLIP_STUB") == "1"
+
+if not STUB:
+    import torch
+    from transformers import CLIPModel, CLIPProcessor
+
 _model = None
 _proc = None
 
@@ -48,8 +59,30 @@ def load():
         _model.eval()
     return _model, _proc
 
-@torch.no_grad()
+def _score_stub(paths, batch_size=16):
+    """Deterministic stand-in for CLIP (test seam only): detonation mass ≈
+    normalized frame brightness, so a white flash scores high. Pure PIL."""
+    out = []
+    for p in paths:
+        g = ImageStat.Stat(Image.open(p).convert("L")).mean[0] / 255.0
+        out.append({"path": p, "detonation_score": round(g, 4), "best_label": "STUB"})
+    return out
+
+
 def score_batch(paths, batch_size=16):
+    if STUB:
+        return _score_stub(paths, batch_size)
+    return _score_clip(paths, batch_size)
+
+
+def _score_clip(paths, batch_size=16):
+    if STUB:
+        raise RuntimeError("GZ_CLIP_STUB is set; use score_batch()")
+    with torch.no_grad():
+        return _score_clip_inner(paths, batch_size)
+
+
+def _score_clip_inner(paths, batch_size=16):
     model, proc = load()
     out = []
     for i in range(0, len(paths), batch_size):

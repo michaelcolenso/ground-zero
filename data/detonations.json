@@ -1,0 +1,40 @@
+{
+  "dataset_version": "1.0.0",
+  "generated_at": "2026-07-20T06:38:00Z",
+  "license": "CC0-1.0",
+  "pipeline": {
+    "git_sha": "604a67c64350d037568227b37c4a26ec44e90817",
+    "model": null,
+    "prompts_sha256": [],
+    "thresholds": null
+  },
+  "citation": "Colenso, M. Ground Zero Detonations: detonation timestamps in declassified U.S. nuclear test films (Internet Archive corpus). Version 1.0.0. https://github.com/michaelcolenso/ground-zero",
+  "films": [],
+  "shots": [
+    {
+      "shot_key": "teapot/tesla/28601",
+      "operation": "Teapot",
+      "shot": "Tesla",
+      "roll_example": "28601",
+      "test_date": null,
+      "films": [
+        {
+          "ia_identifier": "youtube-PFmyORjeUbc",
+          "roll": "28601",
+          "variant": null,
+          "events": []
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "films": 0,
+    "events": 0,
+    "shots": 1,
+    "events_reviewed": 0,
+    "overrides_applied": {
+      "removed": 0,
+      "added": 0
+    }
+  }
+}

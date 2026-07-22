@@ -1,0 +1,8 @@
+# Detonation-detection pipeline — pinned for determinism (Phase 1, task 5).
+# Install torch from the CPU index first:
+#   pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+#   pip install -r scripts/requirements.txt
+torch==2.8.0
+transformers==4.55.2
+pillow==11.3.0
+jsonschema==4.25.0

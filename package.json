@@ -9,7 +9,14 @@
     "preview": "npm run build && wrangler pages dev public",
     "deploy": "npm run build && wrangler pages deploy public --project-name=ground-zero",
     "d1:seed:local": "wrangler d1 execute ground-zero --local --file=migrations/001_seed.sql",
-    "d1:seed:remote": "wrangler d1 execute ground-zero --remote --file=migrations/001_seed.sql"
+    "d1:seed:remote": "wrangler d1 execute ground-zero --remote --file=migrations/001_seed.sql",
+    "corpus:search": "node scripts/ia_corpus_search.mjs",
+    "corpus:harvest": "node scripts/ia_harvest.mjs",
+    "detect:batch": "python3 scripts/detect_batch.py --manifest data/corpus/films_harvested.jsonl",
+    "gate": "python3 scripts/validate_groundtruth.py",
+    "review:pack": "python3 scripts/build_review_pack.py",
+    "dataset:build": "python3 scripts/build_dataset.py && npm run build",
+    "dataset:validate": "python3 scripts/build_dataset.py --validate-only"
   },
   "devDependencies": {
     "wrangler": "^4.0.0"

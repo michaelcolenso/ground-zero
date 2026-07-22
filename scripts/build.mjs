@@ -5,7 +5,7 @@
 //   migrations/001_seed.sql — the optional Cloudflare D1 seed (same data)
 // The /api/* Pages Functions reuse lib/enrich.mjs, so there is one source of truth.
 
-import { readFile, writeFile, mkdir, rm, cp } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, rm, cp, access } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
@@ -16,6 +16,9 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const PUBLIC = join(ROOT, 'public');
 
 const readJSON = async (p) => JSON.parse(await readFile(join(ROOT, p), 'utf8'));
+const readJSONMaybe = async (p) => {
+  try { await access(join(ROOT, p)); return await readJSON(p); } catch { return null; }
+};
 async function write(rel, content) {
   const full = join(PUBLIC, rel);
   await mkdir(dirname(full), { recursive: true });
@@ -111,9 +114,11 @@ async function main() {
 
   const rawOps = await readJSON('data/operations.json');
   const rawFilms = await readJSON('data/films.json');
+  // Detonation dataset — optional; the site builds with or without it.
+  const detonations = await readJSONMaybe('data/detonations.json');
 
-  const operations = enrichOperations(rawOps, rawFilms);
-  const films = enrichFilms(rawFilms, rawOps);
+  const operations = enrichOperations(rawOps, rawFilms, detonations);
+  const films = enrichFilms(rawFilms, rawOps, detonations);
   const stats = computeStats(operations, films);
 
   // 1. Static assets (css, js).
@@ -129,6 +134,7 @@ async function main() {
   await write('index.html', T.homePage({ stats, featured, operations }));
   await write('operations/index.html', T.operationsPage());
   await write('films/index.html', T.filmsPage());
+  await write('detonations/index.html', T.detonationsPage(films, detonations));
   await write('map/index.html', T.mapPage());
   await write('timeline/index.html', T.timelinePage());
   await write('about/index.html', T.aboutPage(stats));
@@ -144,6 +150,15 @@ async function main() {
     const opFilms = films.filter((f) => f.operation_id === o.id);
     await write(`operations/${o.slug}/index.html`, T.operationDetailPage(o, opFilms));
   }
+  // Shot pages: every camera roll of the same shot, linked.
+  const filmsByIa = new Map(films.map((f) => [f.ia_identifier, f]));
+  const shotUrls = [];
+  for (const shot of detonations?.shots || []) {
+    const slug = shot.shot_key.replace(/\//g, '-');
+    await write(`shots/${slug}/index.html`, T.shotPage(shot, filmsByIa));
+    shotUrls.push(`/shots/${slug}/`);
+  }
+  if (detonations) await write('data/detonations.json', JSON.stringify(detonations));
 
   // 5. Icons / OG / crawl files.
   await write('favicon.svg', FAVICON);
@@ -151,9 +166,10 @@ async function main() {
   await write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${T.SITE.url}/sitemap.xml\n`);
 
   const urls = [
-    '/', '/operations/', '/films/', '/map/', '/timeline/', '/about/',
+    '/', '/operations/', '/films/', '/detonations/', '/map/', '/timeline/', '/about/',
     ...operations.map((o) => `/operations/${o.slug}/`),
     ...films.map((f) => `/films/${f.slug}/`),
+    ...shotUrls,
   ];
   await write('sitemap.xml',
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +

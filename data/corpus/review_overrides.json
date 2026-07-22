@@ -1,0 +1,13 @@
+{
+  "description": "Human review overrides — the ONLY way dataset content is corrected. Applied by scripts/build_dataset.py; detector output JSON is never hand-edited. Recurring FP classes should first be fought at the source (prompt bank in scripts/clip_classify.py) gated by scripts/validate_groundtruth.py.",
+  "remove": [
+    {
+      "_comment": "confirmed false positives: {film (key or ia_identifier), t, reason_code, reviewer, date} — reason codes in docs/review-protocol.md"
+    }
+  ],
+  "add": [
+    {
+      "_comment": "confirmed missed detonations: {film (key or ia_identifier), t, reason_code, reviewer, date, note?}"
+    }
+  ]
+}

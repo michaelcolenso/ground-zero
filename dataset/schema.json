@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/michaelcolenso/ground-zero/blob/master/dataset/schema.json",
+  "title": "Ground Zero Detonations dataset",
+  "type": "object",
+  "required": ["dataset_version", "generated_at", "license", "pipeline", "films", "shots", "stats"],
+  "properties": {
+    "dataset_version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "generated_at": { "type": "string" },
+    "license": { "const": "CC0-1.0" },
+    "pipeline": {
+      "type": "object",
+      "required": ["git_sha", "model", "prompts_sha256", "thresholds"],
+      "properties": {
+        "git_sha": { "type": "string" },
+        "model": { "type": ["string", "null"] },
+        "prompts_sha256": { "type": "array", "items": { "type": "string" } },
+        "thresholds": {}
+      }
+    },
+    "citation": { "type": "string" },
+    "films": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["film_id", "ia_identifier", "events"],
+        "properties": {
+          "film_id": { "type": "string" },
+          "ia_identifier": { "type": "string" },
+          "scan_every_s": { "type": ["integer", "null"] },
+          "events": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["t", "timecode", "confidence", "embed_at", "review_status"],
+              "properties": {
+                "t": { "type": "integer", "minimum": 0 },
+                "timecode": { "type": "string", "pattern": "^\\d{2}:\\d{2}:\\d{2}$" },
+                "score": { "type": ["number", "null"], "minimum": 0, "maximum": 1 },
+                "confidence": { "enum": ["high", "medium", "review"] },
+                "window": { "type": ["array", "null"], "items": { "type": "string" } },
+                "embed_at": { "type": "string", "pattern": "^https://archive\\.org/embed/.+\\?start=\\d+$" },
+                "review_status": { "enum": ["auto", "confirmed", "override-added"] }
+              }
+            }
+          },
+          "provenance": { "type": ["object", "null"] }
+        }
+      }
+    },
+    "shots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["shot_key", "operation", "shot", "films"],
+        "properties": {
+          "shot_key": { "type": "string" },
+          "operation": { "type": "string" },
+          "shot": { "type": "string" },
+          "roll_example": { "type": "string" },
+          "test_date": { "type": ["string", "null"] },
+          "films": { "type": "array" }
+        }
+      }
+    },
+    "stats": {
+      "type": "object",
+      "required": ["films", "events", "shots"],
+      "properties": {
+        "films": { "type": "integer" },
+        "events": { "type": "integer" },
+        "shots": { "type": "integer" },
+        "events_reviewed": { "type": "integer" },
+        "overrides_applied": { "type": "object" }
+      }
+    }
+  }
+}
