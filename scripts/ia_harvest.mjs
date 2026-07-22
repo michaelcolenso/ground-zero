@@ -36,6 +36,14 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const GOV_CREATOR = /\b(department of energy|department of defense|atomic energy commission|lawrence livermore|lookout mountain|u\.?s\.?\s+(army|navy|air force|government|department)|united states\.|federal civil defense|joint task force)/i;
 const PD_LICENSE = /publicdomain\/(zero|mark)|licenses\/publicdomain|licenses\/by\//i;
 
+// (c-helper) Mirrors carrying LLNL's 2017 release naming verbatim
+// ("Declassified U.S. Nuclear Test Film #NN") — see docs/corpus-licensing.md.
+const LLNL_TITLE_RE = /^Declassified U\.S\. Nuclear Test Film #\d+/i;
+function isLlnlTitleMirror(candidate, meta) {
+  return LLNL_TITLE_RE.test(String(meta?.title ?? candidate.title ?? ''))
+    && candidate.identifier.startsWith('youtube-');
+}
+
 function licenseBucket(candidate, meta) {
   const id = candidate.identifier;
   const colls = (meta?.collection ?? candidate.collection ?? []).map((c) => String(c).toLowerCase());
@@ -46,6 +54,9 @@ function licenseBucket(candidate, meta) {
   if (colls.some((c) => c.includes('periscopefilm') || c.includes('stockfootage') || c.includes('35mmstock')))
     return 'review-exclude';
   if (lic && !PD_LICENSE.test(lic)) return 'review-exclude';
+
+  // (c) LLNL-title mirrors (provenance inferred from title convention).
+  if (isLlnlTitleMirror(candidate, meta)) return 'mirror-of-us-gov';
 
   // (a) US Gov work.
   if (/^gov\.doe\./.test(id) || GOV_CREATOR.test(creator)) {
@@ -187,7 +198,9 @@ async function main() {
       tier: primaryTier,
       tiers_seen: c.tier,
       license_bucket: bucket,
-      needs_triage: c.needs_triage ?? false,
+      // title-rule mirrors keep needs_triage until titles are cross-checked
+      // against the LLNL originals (docs/corpus-licensing.md appendix).
+      needs_triage: (c.needs_triage ?? false) || isLlnlTitleMirror(c, meta),
       dedupe_key: shot ? shot.dedupe_key : `item/${c.identifier}`,
     };
     if (!deriv) { skipped.push([c.identifier, 'no video derivative']); continue; }

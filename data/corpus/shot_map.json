@@ -1,9 +1,415 @@
 {
+  "youtube-0X2U4ATH-ic": {
+    "operation": "Teapot",
+    "shot": "Tesla",
+    "roll": "28647",
+    "variant": null,
+    "dedupe_key": "teapot/tesla/28647"
+  },
+  "youtube-0xERoI33usM": {
+    "operation": "Dominic",
+    "shot": "Muskegon",
+    "roll": "104018",
+    "variant": null,
+    "dedupe_key": "dominic/muskegon/104018"
+  },
+  "youtube-54PCN1MF1RU": {
+    "operation": "Teapot",
+    "shot": "Tesla",
+    "roll": "28611",
+    "variant": null,
+    "dedupe_key": "teapot/tesla/28611"
+  },
+  "youtube-5O65HmtP-98": {
+    "operation": "Dominic",
+    "shot": "Harlem",
+    "roll": "108511",
+    "variant": null,
+    "dedupe_key": "dominic/harlem/108511"
+  },
+  "youtube-7aFZCMivpdk": {
+    "operation": "Dominic",
+    "shot": "Muskegon",
+    "roll": "103752",
+    "variant": null,
+    "dedupe_key": "dominic/muskegon/103752"
+  },
+  "youtube-9QzEjmb7tWw": {
+    "operation": "Upshot-Knothole",
+    "shot": "Ray",
+    "roll": "17401",
+    "variant": null,
+    "dedupe_key": "upshot-knothole/ray/17401"
+  },
+  "youtube-AwpPDp01GNg": {
+    "operation": "Teapot",
+    "shot": "Tesla",
+    "roll": "28633",
+    "variant": "GMX",
+    "dedupe_key": "teapot/tesla/28633"
+  },
+  "youtube-BWKrAsQo72g": {
+    "operation": "Teapot",
+    "shot": "Tesla",
+    "roll": "28643",
+    "variant": null,
+    "dedupe_key": "teapot/tesla/28643"
+  },
+  "youtube-D26hsFCY7V8": {
+    "operation": "Dominic",
+    "shot": "Harlem",
+    "roll": "109758",
+    "variant": null,
+    "dedupe_key": "dominic/harlem/109758"
+  },
+  "youtube-DsWJp7-IALs": {
+    "operation": "Dominic",
+    "shot": "Swanee",
+    "roll": "105006",
+    "variant": null,
+    "dedupe_key": "dominic/swanee/105006"
+  },
+  "youtube-EV6HlbsqenQ": {
+    "operation": "Teapot",
+    "shot": "Tesla",
+    "roll": "28608",
+    "variant": null,
+    "dedupe_key": "teapot/tesla/28608"
+  },
+  "youtube-GG1dXFsbYZA": {
+    "operation": "Dominic",
+    "shot": "Housatonic",
+    "roll": "120250",
+    "variant": null,
+    "dedupe_key": "dominic/housatonic/120250"
+  },
+  "youtube-H7cF9Oi0yzU": {
+    "operation": "Teapot",
+    "shot": "Tesla",
+    "roll": "28633",
+    "variant": "GMX HiRez",
+    "dedupe_key": "teapot/tesla/28633"
+  },
+  "youtube-H8l7ZhtPEkU": {
+    "operation": "Teapot",
+    "shot": "Tesla",
+    "roll": "28607",
+    "variant": null,
+    "dedupe_key": "teapot/tesla/28607"
+  },
+  "youtube-KOhQa0MSjwc": {
+    "operation": "Dominic",
+    "shot": "Androscoggin",
+    "roll": "116259",
+    "variant": null,
+    "dedupe_key": "dominic/androscoggin/116259"
+  },
+  "youtube-L_jFQw78uzo": {
+    "operation": "Dominic",
+    "shot": "Housatonic",
+    "roll": "120256",
+    "variant": null,
+    "dedupe_key": "dominic/housatonic/120256"
+  },
+  "youtube-NNy6bvIK5fA": {
+    "operation": "Hardtack I",
+    "shot": "Maple",
+    "roll": "52204",
+    "variant": null,
+    "dedupe_key": "hardtack-1/maple/52204"
+  },
+  "youtube-O54Io0or3IQ": {
+    "operation": "Teapot",
+    "shot": "Tesla",
+    "roll": "28633",
+    "variant": null,
+    "dedupe_key": "teapot/tesla/28633"
+  },
+  "youtube-OnCxJhDnzo8": {
+    "operation": "Hardtack I",
+    "shot": "Nutmeg",
+    "roll": "51538",
+    "variant": null,
+    "dedupe_key": "hardtack-1/nutmeg/51538"
+  },
   "youtube-PFmyORjeUbc": {
     "operation": "Teapot",
     "shot": "Tesla",
     "roll": "28601",
     "variant": null,
     "dedupe_key": "teapot/tesla/28601"
+  },
+  "youtube-Q2uwnui0_Ys": {
+    "operation": "Dominic",
+    "shot": "Petit",
+    "roll": "110020",
+    "variant": null,
+    "dedupe_key": "dominic/petit/110020"
+  },
+  "youtube-S5zgJHsUIvc": {
+    "operation": "Dominic",
+    "shot": "Swanee",
+    "roll": "105018",
+    "variant": null,
+    "dedupe_key": "dominic/swanee/105018"
+  },
+  "youtube-SHawRYDC-Hg": {
+    "operation": "Hardtack I",
+    "shot": "Redwood",
+    "roll": "52538",
+    "variant": null,
+    "dedupe_key": "hardtack-1/redwood/52538"
+  },
+  "youtube-SxMmjuPXMuU": {
+    "operation": "Teapot",
+    "shot": "Tesla",
+    "roll": "28602",
+    "variant": null,
+    "dedupe_key": "teapot/tesla/28602"
+  },
+  "youtube-TiKBI_Zg0J8": {
+    "operation": "Dominic",
+    "shot": "Harlem",
+    "roll": "108507",
+    "variant": null,
+    "dedupe_key": "dominic/harlem/108507"
+  },
+  "youtube-U9D-TTK4n0E": {
+    "operation": "Teapot",
+    "shot": "Tesla",
+    "roll": "28603",
+    "variant": null,
+    "dedupe_key": "teapot/tesla/28603"
+  },
+  "youtube-VaGjtIBSDLY": {
+    "operation": "Dominic",
+    "shot": "Chetco",
+    "roll": "105544",
+    "variant": null,
+    "dedupe_key": "dominic/chetco/105544"
+  },
+  "youtube-XcXqUVo1ZP8": {
+    "operation": "Dominic",
+    "shot": "Bighorn",
+    "roll": "110762",
+    "variant": null,
+    "dedupe_key": "dominic/bighorn/110762"
+  },
+  "youtube-XnrLY-phipw": {
+    "operation": "Hardtack I",
+    "shot": "Nutmeg",
+    "roll": "51538",
+    "variant": null,
+    "dedupe_key": "hardtack-1/nutmeg/51538"
+  },
+  "youtube-YX3FfMcvw_s": {
+    "operation": "Dominic",
+    "shot": "Muskegon",
+    "roll": "104002",
+    "variant": null,
+    "dedupe_key": "dominic/muskegon/104002"
+  },
+  "youtube-ZMUpYQiObUM": {
+    "operation": "Castle",
+    "shot": "Koon",
+    "roll": "24604",
+    "variant": null,
+    "dedupe_key": "castle/koon/24604"
+  },
+  "youtube-Zc4yWhPASgY": {
+    "operation": "Upshot-Knothole",
+    "shot": "Ray",
+    "roll": "17481",
+    "variant": null,
+    "dedupe_key": "upshot-knothole/ray/17481"
+  },
+  "youtube-ZgQyEtgjYYk": {
+    "operation": "Teapot",
+    "shot": "Tesla",
+    "roll": "28610",
+    "variant": null,
+    "dedupe_key": "teapot/tesla/28610"
+  },
+  "youtube-aGhv_db81PU": {
+    "operation": "Teapot",
+    "shot": "Tesla",
+    "roll": "28609",
+    "variant": null,
+    "dedupe_key": "teapot/tesla/28609"
+  },
+  "youtube-aIJAGq38u2w": {
+    "operation": "Dominic",
+    "shot": "Harlem",
+    "roll": "108509",
+    "variant": null,
+    "dedupe_key": "dominic/harlem/108509"
+  },
+  "youtube-dQysDopY74U": {
+    "operation": "Teapot",
+    "shot": "Tesla",
+    "roll": "28617",
+    "variant": null,
+    "dedupe_key": "teapot/tesla/28617"
+  },
+  "youtube-dZIkG1kWRng": {
+    "operation": "Plumbbob",
+    "shot": "Diablo",
+    "roll": "41549",
+    "variant": null,
+    "dedupe_key": "plumbbob/diablo/41549"
+  },
+  "youtube-e6i6Arx62O8": {
+    "operation": "Dominic",
+    "shot": "Housatonic",
+    "roll": "120251",
+    "variant": null,
+    "dedupe_key": "dominic/housatonic/120251"
+  },
+  "youtube-eqlg6Ta1EJg": {
+    "operation": "Castle",
+    "shot": "Koon",
+    "roll": "24603",
+    "variant": null,
+    "dedupe_key": "castle/koon/24603"
+  },
+  "youtube-fdn4ZV3jFNY": {
+    "operation": "Teapot",
+    "shot": "Tesla",
+    "roll": "28618",
+    "variant": null,
+    "dedupe_key": "teapot/tesla/28618"
+  },
+  "youtube-gx0atP3Ujro": {
+    "operation": "Teapot",
+    "shot": "Tesla",
+    "roll": "28650",
+    "variant": null,
+    "dedupe_key": "teapot/tesla/28650"
+  },
+  "youtube-hvxa71DE-f0": {
+    "operation": "Teapot",
+    "shot": "Tesla",
+    "roll": "28644",
+    "variant": null,
+    "dedupe_key": "teapot/tesla/28644"
+  },
+  "youtube-lMEMACsKO3Q": {
+    "operation": "Dominic",
+    "shot": "Chetco",
+    "roll": "105751",
+    "variant": null,
+    "dedupe_key": "dominic/chetco/105751"
+  },
+  "youtube-nTuiP3b6pGo": {
+    "operation": "Teapot",
+    "shot": "Tesla",
+    "roll": "28646",
+    "variant": null,
+    "dedupe_key": "teapot/tesla/28646"
+  },
+  "youtube-oYrOZsVjKG4": {
+    "operation": "Hardtack II",
+    "shot": "Rushmore",
+    "roll": "60528",
+    "variant": null,
+    "dedupe_key": "hardtack-2/rushmore/60528"
+  },
+  "youtube-pZIEcNSl4Lc": {
+    "operation": "Hardtack I",
+    "shot": "Maple",
+    "roll": "52194",
+    "variant": null,
+    "dedupe_key": "hardtack-1/maple/52194"
+  },
+  "youtube-qFhatSm3KOo": {
+    "operation": "Castle",
+    "shot": "Koon",
+    "roll": "24608",
+    "variant": null,
+    "dedupe_key": "castle/koon/24608"
+  },
+  "youtube-qsIW_iVb4i0": {
+    "operation": "Teapot",
+    "shot": "Tesla",
+    "roll": "28600",
+    "variant": null,
+    "dedupe_key": "teapot/tesla/28600"
+  },
+  "youtube-s5jXX0YesGY": {
+    "operation": "Teapot",
+    "shot": "Tesla",
+    "roll": "28640",
+    "variant": null,
+    "dedupe_key": "teapot/tesla/28640"
+  },
+  "youtube-sZ9PmDU6eRc": {
+    "operation": "Teapot",
+    "shot": "Tesla",
+    "roll": "28616",
+    "variant": null,
+    "dedupe_key": "teapot/tesla/28616"
+  },
+  "youtube-sdFBRDZEWzc": {
+    "operation": "Dominic",
+    "shot": "Pamlico",
+    "roll": "112515",
+    "variant": null,
+    "dedupe_key": "dominic/pamlico/112515"
+  },
+  "youtube-szbb00ncNNs": {
+    "operation": "Plumbbob",
+    "shot": "Rainier",
+    "roll": "43771",
+    "variant": null,
+    "dedupe_key": "plumbbob/rainier/43771"
+  },
+  "youtube-szpTksAxen0": {
+    "operation": "Teapot",
+    "shot": "Tesla",
+    "roll": "28606",
+    "variant": null,
+    "dedupe_key": "teapot/tesla/28606"
+  },
+  "youtube-tuEFWZ4740M": {
+    "operation": "Dominic",
+    "shot": "Harlem",
+    "roll": "108508",
+    "variant": null,
+    "dedupe_key": "dominic/harlem/108508"
+  },
+  "youtube-uYbNlgQyz84": {
+    "operation": "Teapot",
+    "shot": "Turk",
+    "roll": "28112",
+    "variant": null,
+    "dedupe_key": "teapot/turk/28112"
+  },
+  "youtube-u_2RoEQxjmc": {
+    "operation": "Teapot",
+    "shot": "Tesla",
+    "roll": "28634",
+    "variant": null,
+    "dedupe_key": "teapot/tesla/28634"
+  },
+  "youtube-wv1BDxVwqRk": {
+    "operation": "Teapot",
+    "shot": "Tesla",
+    "roll": "28605",
+    "variant": null,
+    "dedupe_key": "teapot/tesla/28605"
+  },
+  "youtube-yMogHWbZmLs": {
+    "operation": "Teapot",
+    "shot": "Tesla",
+    "roll": "28652",
+    "variant": null,
+    "dedupe_key": "teapot/tesla/28652"
+  },
+  "youtube-yl9p0JVbhdY": {
+    "operation": "Teapot",
+    "shot": "Tesla",
+    "roll": "28604",
+    "variant": null,
+    "dedupe_key": "teapot/tesla/28604"
   }
 }

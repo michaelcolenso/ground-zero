@@ -13,14 +13,21 @@ scripts, manifests, docs — is in this tree.
   `data/corpus/candidates.jsonl` = **164 unique movie items** (T1 20 · T2 78 ·
   T3 66) ≥ the 150 target. Provenance (tier + query) on every row.
 - `scripts/ia_harvest.mjs` ✔ license buckets, derivative pick, LLNL shot
-  parsing, dedupe report; validated end-to-end on cached metadata
-  (`gov.doe.0800014`, `youtube-PFmyORjeUbc`).
-  ⏳ **Full run pending:** `npm run corpus:harvest` (~5–10 min, ≤2 req/s,
-  resumable) populates `.cache/ia_meta/` and completes
-  `data/corpus/films_harvested.jsonl` + `shot_map.json`.
+  parsing, dedupe report. **Harvest executed 2026-07-22 (via relay):**
+  `data/corpus/films_harvested.jsonl` = **97 films** (T1 20 · T2 77), all in
+  include buckets (`us-gov-pd` 20, `mirror-of-us-gov` 77), zero PeriscopeFilm,
+  `shot_map.json` = 59 rolls → 56 unique shots (multi-camera:
+  `teapot/tesla/28633`×3, `hardtack-1/nutmeg/51538`×2). Corpus totals:
+  **19.6 h of video, ~5.1 GB of derivatives**. One item skipped
+  (`youtube-RlH7OuWiPb4`, no video derivative on IA). The 16 talkingsticktv
+  mirrors are bucket (c) per the licensing doc with `needs_triage: true`.
+  Cache note: `.cache/ia_meta/` entries harvested via relay carry video-file
+  entries only (`publicdate`/`uploader` null); re-run `npm run corpus:harvest`
+  on a networked machine to upgrade in place (cache-first).
 - ⚠ T3 queries for FedFlix / `111-LC-*` / PeriscopeFilm failed through the
   relay — rerun `node scripts/ia_corpus_search.mjs --tier T3` before Phase 2
-  triage. The harvester auto-flags any PeriscopeFilm item `review-exclude`.
+  triage; the 66 T3a rows already in candidates.jsonl are not yet harvested
+  (they are triage-only and do not block v1).
 - `docs/corpus-licensing.md` ✔ bucket rules + worked examples + exclude
   appendix. `data/films.json` now has 24 films (`gov.doe.0800014` verified via
   live metadata). Build green.
