@@ -1,0 +1,37 @@
+# Push-to-deploy for Cloudflare Pages. Copy to .github/workflows/deploy.yml.
+# (Kept here because the automation that authored this repo cannot push files
+# under .github/workflows — that needs a token with the `workflow` scope.)
+#
+# Requires repo secrets CLOUDFLARE_API_TOKEN (Pages: Edit) and
+# CLOUDFLARE_ACCOUNT_ID (no surrounding whitespace).
+name: Deploy
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      deployments: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      # scripts/build.mjs has no runtime dependencies: no npm install needed.
+      - name: Build static site
+        run: node scripts/build.mjs
+      - name: Deploy to Cloudflare Pages
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy public --project-name=ground-zero --branch=main
