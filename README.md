@@ -77,13 +77,18 @@ Live at **https://ground-zero-bjc.pages.dev** (Cloudflare Pages project `ground-
 npm run deploy     # build + wrangler pages deploy public
 ```
 
-Pushes to `master` deploy automatically via [`.github/workflows/deploy.yml`].
-That workflow needs two repository secrets:
+Deploys are currently **manual** — there is no workflow in `.github/workflows/`
+yet. To get push-to-deploy, copy [`docs/ci/deploy.yml.example`](docs/ci/deploy.yml.example)
+to `.github/workflows/deploy.yml` and add two repository secrets:
 
 | Secret | Value |
 |--------|-------|
-| `CLOUDFLARE_API_TOKEN` | A token with **Pages: Edit** (and **D1: Edit** if you use the manual seed workflow) |
+| `CLOUDFLARE_API_TOKEN` | A token with **Pages: Edit** |
 | `CLOUDFLARE_ACCOUNT_ID` | Your account id (no surrounding whitespace) |
+
+Production tracks `master`: after merging, run `npm run deploy` and (if
+`migrations/001_seed.sql` changed) `npm run d1:seed:remote`. The D1 copy is
+optional — the site serves bundled data and does not read D1 at runtime.
 
 ### Optional: back the API with D1
 
