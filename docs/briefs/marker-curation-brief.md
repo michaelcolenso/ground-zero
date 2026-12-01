@@ -38,7 +38,8 @@ A CLIP-based pipeline was merged: `scripts/detect_detonations.py`, `clip_classif
 | Ogg derivative | Many items also have `.ogv` (Theora). Useful for headless-Chromium tests (see §8.3), since Playwright's Chromium cannot decode H.264. |
 | Pacing | Be polite: ≤ 2 requests/s, identify with a generic User-Agent, cache everything under `.cache/` (gitignored). |
 
-### 1.4 **Unverified — resolve first (§6, Step 0):** whether `https://archive.org/embed/<id>?start=<s>` seeks. A headless-Chromium probe never rendered a `<video>` at all (inconclusive). Do not build the player UX on a guess.
+### 1.4 IA embed deep links — **confirmed by the user (2026-12-01)**
+`https://archive.org/embed/gov.doe.0800012?start=3305` started playback at the right timestamp in a normal browser. (An automated headless-Chromium probe was inconclusive — it never rendered a `<video>` — so this is a one-browser, one-item manual observation. Treat `?start=` as working, but keep a cheap regression check in mind: spot-check one deep link from each batch you publish.) What this does **not** tell you: whether the iframe can be re-seeked in place. Changing the iframe's `src` to a new `?start=` reloads the player, which is acceptable for chapter navigation.
 
 ## 2. Principles (read these before the details)
 
@@ -121,11 +122,12 @@ Working files (never committed) live in `.cache/markers/<film_id>/`: thumbnails,
 
 ## 6. Procedure
 
-### Step 0 — Gate: how will the site seek? (do this first, ≤ 1 hour)
-Decide the player design from evidence, not assumption:
-- **Option A — native `<video>` with a media fragment:** `<video controls preload="metadata" src="https://archive.org/download/<id>/<derivative>#t=<s>">` plus chapter buttons that set `currentTime`. Standard HTML, no dependence on IA's player; requires hot-linking IA's mp4 (spec already hot-links; do not rehost). Fallback to `<source>` ogv.
-- **Option B — IA iframe `…/embed/<id>?start=<s>`:** simplest, but only valid if it really seeks.
-Test what you can: if you have a browser tool, load the embed with and without `?start=` and read `video.currentTime`. In headless Chromium test Option A against the **`.ogv`** derivative (Theora decodes there; H.264 does not) to confirm fragment seeking and chapter-button logic. Whatever you cannot observe, **say so in the PR** and ask the user to click one link. Recommended default if inconclusive: **A with iframe fallback**.
+### Step 0 — Player design (resolved: build on the IA embed)
+**Decision:** use the **IA iframe with `?start=`** (`https://archive.org/embed/<id>?start=<max(0,t-2)>`) as the player. The user confirmed it seeks correctly (§1.4). It needs no hot-linking of video files and keeps IA's own player, captions and controls. Chapter links/buttons navigate by setting the iframe's `src` to the new `?start=` value (it reloads the player; fine). Make the first chapter link and "Jump to the blast" work without JavaScript by also rendering them as plain `<a href="…/embed/<id>?start=…" target="player">` links targeting the iframe's `name`.
+
+**Optional enhancement, only if cheap:** a native `<video src="…/<derivative>#t=<s>">` mode that seeks in place via `currentTime`. Do not build it unless the iframe reload feels poor; if you do, test fragment seeking headlessly against the **`.ogv`** derivative (Theora decodes in Playwright's Chromium; H.264 does not) and state that limitation rather than claiming mp4 playback was tested.
+
+Whatever you cannot observe, **say so in the PR**. If you have a browser tool that can render the IA embed, spot-check one deep link per batch; if you can't, list the links you'd want the user to click.
 
 ### Step 1 — Tooling (small, in `tools/markers/`, Node or Python, no new runtime deps for the site)
 Build only what you need:
@@ -196,7 +198,7 @@ To test media-fragment seeking headlessly, use the **`.ogv`** derivative in Play
 
 ## 9. Deliverables and PR plan (draft PRs, branch names `claude/…`, never push to `master`)
 
-1. **PR 1 — tooling + Step 0 decision:** `tools/markers/`, `npm run markers:validate`, a short `docs/markers-method.md`, and the Step 0 findings (what you could and couldn't verify).
+1. **PR 1 — tooling:** `tools/markers/`, `npm run markers:validate`, and a short `docs/markers-method.md`.
 2. **PR 2…n — data in batches:** e.g. (Ivy, Castle, Crossroads) → Sandstone set (6 films) → Nevada compilations → rest. Each PR: the `markers.json` diff, a table of films/markers/confidence, any `needs_human` items, any non-test items found in the harvest, and a few embedded evidence sheets *described in text* (the PR can't carry images from `.cache/`).
 3. **PR — site integration** (§8) once ≥ 5 films have markers, so the UI is exercised on real data.
 4. **Final PR — retire the CLIP pipeline:** remove `detect_detonations.py`, `clip_classify.py`, `detect_batch.py`, `build_dataset.py`, `validate_groundtruth.py`, `build_review_pack.py`, `dataset/`, `data/detonations.json`, the related `npm` scripts, `docs/hermes-vps-handoff.md`, and `ground-zero-corpus-dataset.md` (or move to `docs/archive/`). **Keep** `ia_corpus_search.mjs`, `ia_harvest.mjs`, `ia_download.mjs`, `data/corpus/*` (licensing, `shot_map.json`) and `docs/corpus-licensing.md`. Update `docs/implementation-status.md`.
@@ -205,11 +207,11 @@ Do **not** deploy. Deployment is the user's decision.
 
 ## 10. Definition of done
 
-- [ ] Step 0 recorded: the player design is justified by something observed, or the gap is called out for the user.
+- [ ] Player uses the IA embed `?start=` (confirmed by the user, §1.4); chapter navigation works, with a no-JS link fallback.
 - [ ] `data/markers.json` covers all 24 curated films; each is `reviewed`, `needs_human`, or `excluded` (none `todo`).
 - [ ] `npm run markers:validate` and `node scripts/build.mjs` pass.
 - [ ] Pass D (cold re-check) done on ≥ 20% of films; disagreements recorded.
-- [ ] Film pages show chapters and a working "Jump to the blast" (as far as Step 0 could verify).
+- [ ] Film pages show chapters and a working "Jump to the blast" that opens the IA embed at `t − 2`.
 - [ ] `/detonations/` empty placeholder replaced or removed; no page on the site claims data that doesn't exist.
 - [ ] Non-test items in the harvest listed for the user.
 - [ ] Old pipeline retired in its own PR (or the user has said to keep it).
@@ -225,7 +227,7 @@ Do **not** deploy. Deployment is the user's decision.
 
 ## 12. Open questions to raise with the user (don't block on them)
 
-1. Does `https://archive.org/embed/gov.doe.0800012?start=3305` start near 55:05 in a normal browser? (Decides Option A vs B if you can't test it.)
+1. ~~Does the IA embed honor `?start=`?~~ **Answered: yes** (user, 2026-12-01).
 2. Should P1 films (non-curated harvest items ≥ 180 s) get film pages? If yes, they need `films.json` entries first.
 3. Do they still want the citable CC0 dataset + DOI later? If so, it can be generated *from* `markers.json`; it is not a blocker.
 4. Preferred disclosure wording on film pages for agent-located markers.
