@@ -1,0 +1,378 @@
+{
+  "schema": 1,
+  "generated_by": "vision-agent curation, see docs/briefs/marker-curation-brief.md",
+  "films": {
+    "trinity-shot": {
+      "status": "reviewed",
+      "reviewed_on": "2026-12-14",
+      "passes": [
+        "coarse",
+        "fine",
+        "verify"
+      ],
+      "notes": "Single shot (Gadget, Alamogordo) shown from three camera positions. First ~8.5 min is tower assembly and device handling; no countdown clock or slate visible. Dark frames 08:41-08:51 precede the flash. Fine pass was contiguous 1 fps for 08:40-10:00 and 2 s spacing for 10:00-11:28, so each marker was seen with its preceding frames. Film ends with a 'This Video Has Been Sanitized' card from 11:16.",
+      "markers": [
+        {
+          "t": 532,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Gadget - flash",
+          "confidence": "high",
+          "evidence": "08:51 dark, 08:52 first white-out frame, sustained to 08:57."
+        },
+        {
+          "t": 544,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Cloud rises above the desert horizon",
+          "confidence": "high",
+          "evidence": "08:58-09:03 fireball glow at horizon, 09:04-09:06 cloud column visible."
+        },
+        {
+          "t": 547,
+          "kind": "cloud",
+          "take": "alt-angle",
+          "label": "Close view of the fireball",
+          "confidence": "high",
+          "evidence": "Hard cut at 09:07 to a roiling bright mass, fading by 09:13."
+        },
+        {
+          "t": 581,
+          "kind": "detonation",
+          "take": "alt-angle",
+          "label": "Second camera - flash",
+          "confidence": "high",
+          "evidence": "09:40 dark, 09:41 white-out."
+        },
+        {
+          "t": 587,
+          "kind": "cloud",
+          "take": "alt-angle",
+          "label": "Cloud boiling upward, close view",
+          "confidence": "high",
+          "evidence": "09:47-10:34 billowing cloud mass filling the frame."
+        },
+        {
+          "t": 658,
+          "kind": "detonation",
+          "take": "alt-angle",
+          "label": "Third camera - flash",
+          "confidence": "high",
+          "evidence": "10:56 dark, 10:58 white-out."
+        },
+        {
+          "t": 664,
+          "kind": "cloud",
+          "take": "alt-angle",
+          "label": "Fireball over the desert, third camera",
+          "confidence": "medium",
+          "evidence": "11:04-11:10 bright fireball shrinking to a roiling mass; sampled at 2 s."
+        }
+      ],
+      "ia_identifier": "gov.doe.0800001",
+      "runtime_s": 721
+    },
+    "sandstone-navy": {
+      "status": "reviewed",
+      "reviewed_on": "2026-12-14",
+      "passes": [
+        "coarse",
+        "fine",
+        "verify"
+      ],
+      "notes": "Project 19-14 (Lookout Mountain Laboratory) film covering three shots, in order of appearance: an unlabelled first shot (presumed X-Ray by chronology; no day slate seen), Yoke (slate 'YOKE DAY' at 39:31) and Zebra (slate 'ZEBRA DAY' at 40:00). The opening minutes (01:12-02:26) are a teaser reusing the first shot's footage. A small conventional ground blast with black smoke at 19:46 is not a nuclear event and is not marked. Reel-change leader with mirrored numerals at 20:36-20:58 is not a shot countdown. 36:00-38:58 is ship and shore preparation and survey work apart from the wreckage at 38:12-38:34. Contiguous 1 fps frames inspected around every detonation marker; the 2 s-spaced cloud and effects markers were seen at 2 s.",
+      "markers": [
+        {
+          "t": 91,
+          "kind": "detonation",
+          "take": "replay",
+          "label": "Opening preview - flash through the cloud deck",
+          "confidence": "medium",
+          "evidence": "01:30 dark, 01:31 pale white-out, 01:34 horizon, 01:36-01:52 glare behind clouds; same footage as 34:47-34:55."
+        },
+        {
+          "t": 2087,
+          "kind": "detonation",
+          "take": "first",
+          "label": "First shot - flash lights the horizon",
+          "confidence": "high",
+          "evidence": "34:44-34:46 dark, 34:47 pale white-out, 34:49-34:55 clouds lit from behind, fading by 34:56. Identified as X-Ray by chronology only."
+        },
+        {
+          "t": 2292,
+          "kind": "effects",
+          "take": "first",
+          "label": "Post-shot survey - wrecked structures",
+          "confidence": "medium",
+          "evidence": "38:12 twisted steel wreckage, 38:16 collapsed corrugated shelter, 38:28 debris field; sampled at 2 s."
+        },
+        {
+          "t": 2373,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Yoke - flash",
+          "confidence": "high",
+          "evidence": "39:31-39:32 'YOKE DAY' slate, 39:33 pale white-out."
+        },
+        {
+          "t": 2375,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Yoke - cloud dome rises",
+          "confidence": "high",
+          "evidence": "39:35-39:37 dome and cap over the lagoon, 39:38-39:41 fireball lighting the cloud."
+        },
+        {
+          "t": 2428,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Zebra - fireball appears on the horizon",
+          "confidence": "high",
+          "evidence": "'ZEBRA DAY' slate 40:00; 40:27 dark, 40:28 first bright point, 40:29-40:34 growing."
+        },
+        {
+          "t": 2435,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Zebra - fireball and cloud",
+          "confidence": "high",
+          "evidence": "40:35-40:36 large bright fireball with cloud, receding 40:37-40:43."
+        }
+      ],
+      "ia_identifier": "gov.doe.0800008",
+      "runtime_s": 2492
+    },
+    "sandstone-usaf": {
+      "status": "reviewed",
+      "reviewed_on": "2026-12-14",
+      "passes": [
+        "coarse",
+        "fine",
+        "verify"
+      ],
+      "notes": "Air Force film, mostly aircraft, crews and briefings; the three bursts are seen from the air in the last 10 minutes (23:00, 27:05, 29:02). The 23:00 and 29:02 events are glare through cloud, so they are medium confidence. The large pale cloud at 23:04-23:32 is probably the debris cloud (a second B-29 flies beside it at 23:28) but ordinary cumulus cannot be excluded. A single dot flickers on a dark frame 28:17-28:53 (a light source, not a burst) and a dial reading '5' at 22:55 is an instrument, not a countdown. 20:00-29:59 was swept at 6 s, then the three events at 1 fps; 1:00-20:00 was seen only at 60 s.",
+      "markers": [
+        {
+          "t": 1380,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Flash lights the cloud deck, seen from the air",
+          "confidence": "medium",
+          "evidence": "22:59 cockpit, 23:00-23:03 bright flare behind cloud edges in a dark scene."
+        },
+        {
+          "t": 1384,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Large cloud beside the aircraft",
+          "confidence": "medium",
+          "evidence": "23:04-23:32 pale billowing mass; 23:22 cap; 23:28-23:31 B-29 alongside."
+        },
+        {
+          "t": 1625,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Fireball inside the clouds, seen from the air",
+          "confidence": "high",
+          "evidence": "27:00-27:01 black, 27:02-27:04 pale sky, 27:05 bright glare in cloud, 27:06 fireball."
+        },
+        {
+          "t": 1630,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Dark column above the fireball",
+          "confidence": "high",
+          "evidence": "27:10 fireball under black column, 27:11-27:14 column alone."
+        },
+        {
+          "t": 1742,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Glare builds behind cloud cover",
+          "confidence": "medium",
+          "evidence": "28:54-29:01 pale sky, 29:02 light under cloud base, 29:05 bright burst, 29:06-29:11 cloud edges lit."
+        }
+      ],
+      "ia_identifier": "gov.doe.0800005",
+      "runtime_s": 1832
+    },
+    "sandstone-army": {
+      "status": "reviewed",
+      "reviewed_on": "2026-12-14",
+      "passes": [
+        "coarse",
+        "fine",
+        "verify"
+      ],
+      "notes": "Army Engineers film: construction and instrument-site work for 16 minutes, then three bursts between 16:38 and 18:28 with no day slates. The first burst is cut in already at the dome stage (no flash frames), so its marker is a cloud; the second and third begin with a pink white-out frame. Shot identities are by order only. 16:46-16:56 shows the first burst from other angles.",
+      "markers": [
+        {
+          "t": 998,
+          "kind": "cloud",
+          "take": "first",
+          "label": "First shot - dome and cloud base",
+          "confidence": "high",
+          "evidence": "16:34-16:37 black, 16:38 large pink dome already formed; 16:40-16:41 cloud base."
+        },
+        {
+          "t": 1010,
+          "kind": "cloud",
+          "take": "alt-angle",
+          "label": "First shot - fireball seen from another position",
+          "confidence": "medium",
+          "evidence": "16:50-16:52 fireball in dark cloud, 16:54-16:56 bright cap; sampled at 2 s."
+        },
+        {
+          "t": 1026,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Second shot - flash",
+          "confidence": "high",
+          "evidence": "17:00-17:05 black, 17:06 pale pink white-out."
+        },
+        {
+          "t": 1036,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Second shot - dome with skirt",
+          "confidence": "medium",
+          "evidence": "17:10-17:14 glare, 17:16-17:24 bright dome, 17:26 fireball in dark cloud; sampled at 2 s."
+        },
+        {
+          "t": 1090,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Third shot - flash",
+          "confidence": "high",
+          "evidence": "18:08 black, 18:09 single point of light, 18:10 pink white-out."
+        },
+        {
+          "t": 1094,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Third shot - fireball dome",
+          "confidence": "high",
+          "evidence": "18:12 lit clouds, 18:14-18:20 bright dome behind cloud, fading 18:22-18:28."
+        }
+      ],
+      "ia_identifier": "gov.doe.0800006",
+      "runtime_s": 1231
+    },
+    "sandstone-blast": {
+      "status": "reviewed",
+      "reviewed_on": "2026-12-14",
+      "passes": [
+        "coarse",
+        "fine",
+        "verify"
+      ],
+      "notes": "Blast-measurement film. Last 3 minutes show all three Sandstone shots, each introduced by a day slate: 'X-RAY DAY' (16:14), 'YOKE DAY' (16:43), 'ZEBRA DAY' (17:05). Onsets checked frame by frame (slate, then first pale white-out frame, then dome). Remaining 16 minutes are preparation, instrument sites and personnel; sampled at 60 s only, no burst seen there.",
+      "markers": [
+        {
+          "t": 976,
+          "kind": "detonation",
+          "take": "first",
+          "label": "X-Ray - flash",
+          "confidence": "high",
+          "evidence": "16:14-16:15 'X-RAY DAY' slate, 16:16 first white-out frame, 16:18 dome at the horizon."
+        },
+        {
+          "t": 978,
+          "kind": "cloud",
+          "take": "first",
+          "label": "X-Ray - fireball dome over the lagoon",
+          "confidence": "high",
+          "evidence": "16:18-16:21 dome and cloud; 16:25-16:29 roiling fireball."
+        },
+        {
+          "t": 1006,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Yoke - flash",
+          "confidence": "high",
+          "evidence": "16:43-16:45 'YOKE DAY' slate, 16:46 white-out."
+        },
+        {
+          "t": 1008,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Yoke - fireball rises over the horizon",
+          "confidence": "high",
+          "evidence": "16:47 glare, 16:48 large fireball, 16:49-16:57 dome."
+        },
+        {
+          "t": 1029,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Zebra - flash",
+          "confidence": "high",
+          "evidence": "17:05-17:08 'ZEBRA DAY' slate, 17:09 first pale frame."
+        },
+        {
+          "t": 1031,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Zebra - fireball dome and cloud base",
+          "confidence": "high",
+          "evidence": "17:10-17:23 dome with bright base; 17:25-17:35 fireball bursts."
+        }
+      ],
+      "ia_identifier": "gov.doe.0800007",
+      "runtime_s": 1111
+    },
+    "sandstone-ecg": {
+      "status": "reviewed",
+      "reviewed_on": "2026-12-14",
+      "passes": [
+        "coarse",
+        "fine",
+        "verify"
+      ],
+      "notes": "EG&G instrumentation film. Two burst sequences close to the end: the first with a second pass from other cameras, the second ending in a shrinking glowing mass before 'END'. No day slates. The first 12.5 minutes (instruments, cameras, offices) were seen only at 60 s; 12:30-16:26 at 4 s then 1 fps around each event.",
+      "markers": [
+        {
+          "t": 768,
+          "kind": "detonation",
+          "take": "first",
+          "label": "First burst - flash lights the horizon",
+          "confidence": "high",
+          "evidence": "12:46-12:47 black, 12:48 horizon pale and lit, 12:49 orange fireball arc at the horizon."
+        },
+        {
+          "t": 775,
+          "kind": "detonation",
+          "take": "alt-angle",
+          "label": "First burst - second camera, white-out",
+          "confidence": "medium",
+          "evidence": "12:55 partial white frame, 12:56-12:57 pale sky, 12:58-12:59 bright dome."
+        },
+        {
+          "t": 791,
+          "kind": "cloud",
+          "take": "alt-angle",
+          "label": "First burst - dome and cloud from a third position",
+          "confidence": "high",
+          "evidence": "13:11 cut to a large lit dome, 13:15-13:19 dark ringed cloud, 13:24-13:31 shrinking glowing mass."
+        },
+        {
+          "t": 847,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Second burst - flash",
+          "confidence": "high",
+          "evidence": "14:03-14:06 black, 14:07 pale orange white-out."
+        },
+        {
+          "t": 862,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Second burst - fireball glare behind the clouds",
+          "confidence": "medium",
+          "evidence": "14:17-14:21 clouds brighten, 14:22-14:31 bright mass behind cloud, fading 14:32-15:08."
+        }
+      ],
+      "ia_identifier": "gov.doe.0800004",
+      "runtime_s": 991
+    }
+  }
+}
