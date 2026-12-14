@@ -30,6 +30,6 @@ what was done for that film.
 ## Known limits
 - Some cloud and effects markers were read from 2 s windows, so they are +/-1 s. Discovery on the long reels was a 10-15 s sweep, so a very brief event between sweep tiles could have been missed.
 - Shots are rarely named on screen, so most markers describe what is visible and do not claim a shot name.
-- `starfish-prime` is `needs_human`: its five markers at 36:22, 50:52, 63:37, 65:52 and 67:37 are still estimated (first sweep tile minus 8 s) and may be up to 15 s off; the film's (instrumentation reel of high-altitude shots; clip identities unconfirmed).
+- `starfish-prime` is `needs_human`: its five markers at 36:22, 50:52, 63:37, 65:52 and 67:37 are still estimated (first sweep tile minus 8 s) and may be up to 15 s off. The film is an instrumentation reel of high-altitude shots whose clip identities are unconfirmed.
 - Several compilations replay the same burst; those are `take: replay` or `alt-angle`, but a replay
   that is actually a different shot cannot be told apart from frames alone.
