@@ -406,6 +406,12 @@ function filmCardStatic(f) {
   </a></article>`;
 }
 
+// One moment on the Detonations index: opens the film with the player seeked.
+function indexLink(f, m, showKind = false) {
+  const tag = m.take !== 'first' ? m.take.replace('-', ' ') : showKind ? KIND_LABEL[m.kind] : '';
+  return `<a class="chap" href="/films/${esc(f.slug)}/#t${m.t}"><span class="tc">${m.confidence !== 'high' ? '<span class="approx">≈</span>' : ''}${esc(m.timecode)}</span><span class="lbl">${esc(m.label)}</span>${tag ? `<span class="tag">${esc(tag)}</span>` : ''}</a>`;
+}
+
 /* ---- Detonations index ---------------------------------------------------- */
 // Every film with marked moments, grouped by operation, each moment a link that
 // opens the film page with the player already seeked to it.
@@ -428,9 +434,13 @@ export function detonationsPage(films) {
         <h3 style="margin:0 0 .4rem"><a href="/films/${esc(f.slug)}/">${esc(f.title)}</a>
           <span class="muted" style="font-weight:400;font-size:.8rem"> · ${f.marker_count} moments</span></h3>
         <ul class="det-index">${f.chapters
-          .map(
-            (c) => `<li><a class="chap" href="/films/${esc(f.slug)}/#t${c.t}"><span class="tc">${c.confidence !== 'high' ? '<span class="approx">≈</span>' : ''}${esc(c.timecode)}</span><span class="lbl">${esc(c.label)}</span></a></li>`
-          )
+          .map((c) => {
+            const more = c.items || [];
+            return `<li>${indexLink(f, c)}${more.length
+              ? `<details class="more"><summary>${more.length} more moment${more.length === 1 ? '' : 's'}</summary>
+                  <ul>${more.map((m) => `<li>${indexLink(f, m, true)}</li>`).join('')}</ul></details>`
+              : ''}</li>`;
+          })
           .join('')}</ul>
         ${f.marker_status === 'needs_human' ? '<p class="muted fine-print">Timestamps unconfirmed.</p>' : ''}
       </div>`
