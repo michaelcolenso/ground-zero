@@ -1,7 +1,7 @@
 {
   "name": "ground-zero",
   "version": "1.0.0",
-  "description": "Ground Zero — an explorer for declassified U.S. atmospheric nuclear test films from the Internet Archive.",
+  "description": "Ground Zero \u2014 an explorer for declassified U.S. atmospheric nuclear test films from the Internet Archive.",
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",
@@ -16,7 +16,8 @@
     "gate": "python3 scripts/validate_groundtruth.py",
     "review:pack": "python3 scripts/build_review_pack.py",
     "dataset:build": "python3 scripts/build_dataset.py && npm run build",
-    "dataset:validate": "python3 scripts/build_dataset.py --validate-only"
+    "dataset:validate": "python3 scripts/build_dataset.py --validate-only",
+    "markers:validate": ".venv/bin/python tools/markers/mk.py validate"
   },
   "devDependencies": {
     "wrangler": "^4.0.0"
