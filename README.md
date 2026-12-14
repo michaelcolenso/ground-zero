@@ -18,15 +18,14 @@ A **static site** (clean URLs, full SEO/OG meta, instant loads) generated from a
 | Operations (sortable) | `/operations/` |
 | Operation detail | `/operations/<slug>/` |
 | Films (filter by operation, sort by yield/date/views) | `/films/` |
-| Film detail — IA player, history, aftermath, detonation markers, related films | `/films/<slug>/` |
-| Detonations — the timestamp dataset (CC0), per-film events, deep links | `/detonations/` |
-| Shot page — every camera roll of the same shot | `/shots/<key>/` |
+| Film detail — IA player, **marked moments** (chapters + "Jump to the blast"), history, aftermath, related films | `/films/<slug>/` |
+| Detonations — every marked moment across the archive, each a link into the film | `/detonations/` |
 | Map — dark Leaflet, sites sized by yield + fallout/downwinder layer | `/map/` |
 | Timeline — log-scale yield-over-time scatter (canvas) | `/timeline/` |
 | About & sources | `/about/` |
 | Random film (redirect) | `/random/` |
 
-JSON API (Pages Functions): `/api/films`, `/api/films/<slug>`, `/api/operations`, `/api/operations/<slug>`, `/api/stats`, `/api/random`.
+JSON API (Pages Functions): `/api/films`, `/api/films/<slug>`, `/api/operations`, `/api/operations/<slug>`, `/api/markers` (`?film=<slug>`), `/api/stats`, `/api/random`.
 
 ---
 
@@ -34,6 +33,7 @@ JSON API (Pages Functions): `/api/films`, `/api/films/<slug>`, `/api/operations`
 
 ```
 data/            Canonical seed (operations.json, films.json) — edit these to add films
+                 markers.json — reviewed moments per film (see docs/markers-method.md)
 lib/             enrich.mjs + content.mjs — the single source of derived data & history
 scripts/         build.mjs (static-site generator) + templates.mjs
 src/static/      css + js, copied verbatim into the build
@@ -50,7 +50,7 @@ The spec notes the data "rarely changes." Binding every page load to a database 
 
 ### The detonation dataset
 
-`data/detonations.json` (built by `scripts/build_dataset.py`, released standalone in `dataset/` under CC0-1.0) pins the detonation second in each film — zero-shot CLIP, offline, CPU-only, human-reviewed. Film pages get markers + `seekToAction` JSON-LD, `/detonations/` is the dataset home, `/api/films` carries the same fields. Corpus discovery, license triage, the detection pipeline, the quality gate, and the review protocol live under `scripts/` + `docs/` — start with `scripts/README-detonations.md` and `ground-zero-corpus-dataset.md`.
+**Marked moments.** `data/markers.json` holds reviewed moments per film (flash, cloud, blast wave, effects), located by a vision-capable AI agent reading frames and not yet reviewed by a person; method and limits are in `docs/markers-method.md`. The build turns them into chapters on each film page, a "Jump to the blast" button, `hasPart` JSON-LD and `/api/markers`. The earlier CLIP detection pipeline (`scripts/detect_*.py`, `dataset/`, `data/detonations.json`) is no longer used by the site and is slated for removal.
 
 ---
 
