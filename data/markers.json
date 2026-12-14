@@ -1898,7 +1898,7 @@
         "coarse",
         "fine"
       ],
-      "notes": "DOE overview (about 25 minutes) built from operation title cards: Crossroads Able 1946 (01:40), Greenhouse Booster 1951 (07:30), Troop Involvement (11:51), Hardtack Cactus and Koa 1958 (12:51), 1962 Sea Tests (16:11), A7 Carrier Aircraft (18:51) and Dominic 1962 launch failures (21:21). Found on a 10 s sweep, then each marker pinned to the second at 1 fps; a brief event between sweep tiles could have been missed. Shot identity is inferred from the nearest preceding title card, not from the footage. A flash at the foot of a vertical object near 14:55 (a possible rocket firing, not clearly a burst) was removed. 23:11-23:23 is a rocket exploding on its pad, not a nuclear detonation.",
+      "notes": "DOE overview (about 25 minutes) built from operation title cards: Crossroads Able 1946 (01:40), Greenhouse Booster 1951 (07:30), Troop Involvement (11:51), Hardtack Cactus and Koa 1958 (12:51), 1962 Sea Tests (16:11), A7 Carrier Aircraft (18:51) and Dominic 1962 launch failures (21:21). Found on a 10 s sweep, then each marker pinned to the second at 1 fps; a brief event between sweep tiles could have been missed. Shot identity is inferred from the nearest preceding title card, not from the footage. A flash at the foot of a vertical object near 14:55 (a possible rocket firing, not clearly a burst) was removed. 23:11-23:23 is a rocket exploding on its pad, not a nuclear detonation. A numeric red readout at 17:30 (after hands on a keypad) is not marked: whether it is a count-in to a shot could not be established.",
       "markers": [
         {
           "t": 84,
@@ -1971,14 +1971,6 @@
           "label": "Hardtack - white shock ring over the sea",
           "confidence": "medium",
           "evidence": "14:01-14:02 sphere, 14:03 white cloud, 14:09-14:13 ring cloud (1 fps)."
-        },
-        {
-          "t": 1050,
-          "kind": "countdown",
-          "take": "first",
-          "label": "Red numeric readout on screen before a sea test",
-          "confidence": "medium",
-          "evidence": "17:21 sunset, 17:23-17:25 hands on a keypad, 17:26 red lamps, 17:30-17:32 red digital readout '+ 0 0 0 ...' (1 fps); what the digits count is not stated; the label does not claim a countdown to a shot."
         },
         {
           "t": 1101,
@@ -2145,7 +2137,7 @@
         {
           "t": 3052,
           "kind": "detonation",
-          "take": "first",
+          "take": "alt-angle",
           "label": "Blue Gill - red disc on pale ground",
           "confidence": "medium",
           "evidence": "50:45 second 'BLUE GILL' slate, 51:00 red-orange disc; sampled at 15 s."
@@ -2161,7 +2153,7 @@
         {
           "t": 3952,
           "kind": "detonation",
-          "take": "first",
+          "take": "alt-angle",
           "label": "King Fish - bright sphere, second sequence",
           "confidence": "medium",
           "evidence": "65:45 second 'KING FISH' slate, 66:00-66:30 sphere growing; sampled at 15 s."
@@ -2214,7 +2206,7 @@
         {
           "t": 2048,
           "kind": "detonation",
-          "take": "first",
+          "take": "alt-angle",
           "label": "Baker - white-out, then the column erupts",
           "confidence": "medium",
           "evidence": "34:04 observer, 34:06 single frame of the column, 34:08 pale white-out, 34:14 column and spray."
@@ -2222,7 +2214,7 @@
         {
           "t": 2054,
           "kind": "cloud",
-          "take": "first",
+          "take": "alt-angle",
           "label": "Baker - spray column and base surge",
           "confidence": "high",
           "evidence": "34:14-34:26 white column and surge at the base, 34:28-34:32 cloud base."
