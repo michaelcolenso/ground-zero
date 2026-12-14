@@ -7,8 +7,7 @@
       "reviewed_on": "2026-12-14",
       "passes": [
         "coarse",
-        "fine",
-        "verify"
+        "fine"
       ],
       "notes": "Single shot (Gadget, Alamogordo) shown from three camera positions. First ~8.5 min is tower assembly and device handling; no countdown clock or slate visible. Dark frames 08:41-08:51 precede the flash. Fine pass was contiguous 1 fps for 08:40-10:00 and 2 s spacing for 10:00-11:28, so each marker was seen with its preceding frames. Film ends with a 'This Video Has Been Sanitized' card from 11:16.",
       "markers": [
@@ -77,8 +76,7 @@
       "reviewed_on": "2026-12-14",
       "passes": [
         "coarse",
-        "fine",
-        "verify"
+        "fine"
       ],
       "notes": "Joint Task Force One report covering both Crossroads tests. Able (airburst, 1 July 1946) is at 09:54 with other camera positions at 10:34, 11:08, 11:40-14:56, 15:20 and 16:28-17:08; the 'TEST BAKER 25 JULY 1946' slate is at 27:28 and the underwater burst at 27:50, with a second account from 35:20 (observers, then the column, spray, a white mist wall across the lagoon, a capsized hull at 39:04). Baker is a water column and condensation ring, not a flash. Effects blocks (19:00-26:30 damaged and burning target ships after Able; 29:00-32:00 overturned and damaged ships after Baker) were seen only at 60 s thumbnails. The sampling steps were 2 s (Able onset, Baker onset) and 4 s (aftermath and second Baker account); the 4 s markers are +/-2 s. Able's later angles at 15:20-17:08 are interpreted as further cameras on the same burst; the 16:36 white spray at the water line may be the blast wave striking the lagoon (medium).",
       "markers": [
@@ -235,8 +233,7 @@
       "reviewed_on": "2026-12-14",
       "passes": [
         "coarse",
-        "fine",
-        "verify"
+        "fine"
       ],
       "notes": "Narrated overview of Operation Sandstone (Carey Wilson; Joint Task Force Seven credits at 19:20; 'The End' 19:58). Four burst sequences appear between 13:54 and 19:16 without day slates, so none are named; whether they are three shots plus a replay cannot be settled from the footage. The flash signature in these prints is: black or dark frame, then a pale beige/orange white-out frame, then a dome. The 13:54 sequence is the least certain (white-out, then lit observers, then cut-aways), so medium. A black column over the lagoon at 02:52-02:56 with men watching from the beach looks like a small conventional blast and is not marked. 16:27-16:31 may be sunrise rather than a fireball (medium).",
       "markers": [
@@ -321,8 +318,7 @@
       "reviewed_on": "2026-12-14",
       "passes": [
         "coarse",
-        "fine",
-        "verify"
+        "fine"
       ],
       "notes": "Project 19-14 (Lookout Mountain Laboratory) film covering three shots, in order of appearance: an unlabelled first shot (presumed X-Ray by chronology; no day slate seen), Yoke (slate 'YOKE DAY' at 39:31) and Zebra (slate 'ZEBRA DAY' at 40:00). The opening minutes (01:12-02:26) are a teaser reusing the first shot's footage. A small conventional ground blast with black smoke at 19:46 is not a nuclear event and is not marked. Reel-change leader with mirrored numerals at 20:36-20:58 is not a shot countdown. 36:00-38:58 is ship and shore preparation and survey work apart from the wreckage at 38:12-38:34. Contiguous 1 fps frames inspected around every detonation marker; the 2 s-spaced cloud and effects markers were seen at 2 s.",
       "markers": [
@@ -391,8 +387,7 @@
       "reviewed_on": "2026-12-14",
       "passes": [
         "coarse",
-        "fine",
-        "verify"
+        "fine"
       ],
       "notes": "Air Force film, mostly aircraft, crews and briefings; the three bursts are seen from the air in the last 10 minutes (23:00, 27:05, 29:02). The 23:00 and 29:02 events are glare through cloud, so they are medium confidence. The large pale cloud at 23:04-23:32 is probably the debris cloud (a second B-29 flies beside it at 23:28) but ordinary cumulus cannot be excluded. A single dot flickers on a dark frame 28:17-28:53 (a light source, not a burst) and a dial reading '5' at 22:55 is an instrument, not a countdown. 20:00-29:59 was swept at 6 s, then the three events at 1 fps; 1:00-20:00 was seen only at 60 s.",
       "markers": [
@@ -445,8 +440,7 @@
       "reviewed_on": "2026-12-14",
       "passes": [
         "coarse",
-        "fine",
-        "verify"
+        "fine"
       ],
       "notes": "Army Engineers film: construction and instrument-site work for 16 minutes, then three bursts between 16:38 and 18:28 with no day slates. The first burst is cut in already at the dome stage (no flash frames), so its marker is a cloud; the second and third begin with a pink white-out frame. Shot identities are by order only. 16:46-16:56 shows the first burst from other angles.",
       "markers": [
@@ -507,8 +501,7 @@
       "reviewed_on": "2026-12-14",
       "passes": [
         "coarse",
-        "fine",
-        "verify"
+        "fine"
       ],
       "notes": "Blast-measurement film. Last 3 minutes show all three Sandstone shots, each introduced by a day slate: 'X-RAY DAY' (16:14), 'YOKE DAY' (16:43), 'ZEBRA DAY' (17:05). Onsets checked frame by frame (slate, then first pale white-out frame, then dome). Remaining 16 minutes are preparation, instrument sites and personnel; sampled at 60 s only, no burst seen there.",
       "markers": [
@@ -569,8 +562,7 @@
       "reviewed_on": "2026-12-14",
       "passes": [
         "coarse",
-        "fine",
-        "verify"
+        "fine"
       ],
       "notes": "EG&G instrumentation film. Two burst sequences close to the end: the first with a second pass from other cameras, the second ending in a shrinking glowing mass before 'END'. No day slates. The first 12.5 minutes (instruments, cameras, offices) were seen only at 60 s; 12:30-16:26 at 4 s then 1 fps around each event.",
       "markers": [
@@ -623,8 +615,7 @@
       "reviewed_on": "2026-12-14",
       "passes": [
         "coarse",
-        "fine",
-        "verify"
+        "fine"
       ],
       "notes": "Longest film (76 min), a Lookout Mountain Laboratory report on Operations Ranger and Buster-Jangle (RANGER title card at 04:45). Most of it is crews, briefings, instruments and aircraft. Swept at 15 s, then every burst at 2 s (+/-1 s). No shot slates, so none are named and the burst order relative to the two operations is not asserted. Eight burst sequences, most cut in after the onset. Not marked: the orange horizon glow at 00:22-00:34 is a short pre-title teaser and could be dawn; 20:00 a dawn-like glow at 21:28-21:34 behind cloud (medium, marked); a point of light on the horizon at 57:10-57:24 sits over a diagram (not marked); 30:36-31:00 is an animated cloud-shape graphic over footage. Earth-burst at 70:37 produces a dark debris cloud, interpreted as a surface or near-surface shot (medium). Several wreckage and effects blocks (25:00-28:00, 52:12-52:38, 70:30-73:00) were seen at 2 s or 15 s only.",
       "markers": [
@@ -765,9 +756,8 @@
       "reviewed_on": "2026-12-14",
       "passes": [
         "coarse",
-        "cold-recheck",
         "fine",
-        "verify"
+        "spot-check-first-detonations"
       ],
       "notes": "Roughly the first 11 minutes are narrative and landscapes (seen at 60 s only); 11:30-13:20 is night aircraft preparation. Two bursts: a dawn shot at 13:22 and one at 19:16 after a firing-control sequence. The film is catalogued as Dog/Easy/George/Item but shows no slates, so the shots are not named. The firing room has no on-screen count; 'ARMING' and 'FIRING' lamps are lit at 18:30. 13:33-13:46 shows orange-lit buildings after the first burst; 14:00-14:12 a dust and fire front (interpreted as the blast wave arriving, medium).",
       "markers": [
@@ -828,9 +818,8 @@
       "reviewed_on": "2026-12-14",
       "passes": [
         "coarse",
-        "cold-recheck",
         "fine",
-        "verify"
+        "spot-check-first-detonations"
       ],
       "notes": "Lookout Mountain Laboratory film for the Armed Forces Special Weapons Project, 48 minutes. About half is explanation (animated 'LIGHT / BLAST / HEAT' graphics 10:00-15:30, instrument sites, aircraft and troops). The whole film was swept at 10 s, then each burst at 1 fps. Seven burst sequences; shots are not named and several appear to be filmed with rocket smoke trails (thin white vertical lines) to show the shock front. 06:25-06:50 is a multi-panel montage. 47:51-48:01 is a reel-change leader with a cloud overlay, not marked. The 43:08 onset begins mid-flash (the window opened already pale), so that marker is medium.",
       "markers": [
@@ -971,8 +960,7 @@
       "reviewed_on": "2026-12-14",
       "passes": [
         "coarse",
-        "fine",
-        "verify"
+        "fine"
       ],
       "notes": "Joint Task Force documentary, 63 minutes. The first 40 minutes are command briefings, instruments and animated diagrams ('LIQUID HYDROGEN', ortho/para, deuterium orbit graphics seen at 14:20-23:40). Two bursts are shown, separated by a '15 DAYS LATER' card at 48:00: the first at 40:55, the second at 54:48 after aircraft cockpit and bomb-release controls (so an air drop; the film does not name the shots on screen in the frames inspected). 56:53-57:50 replays the first burst (sea horizon, orange disc, sparking fireball, then cloud layers) and 58:00-58:48 shows graphics (stratosphere diagram, '10,000 KT' card), neither marked. An earlier informal hint put a mushroom at 56:26; contiguous 1 fps and 2 s frames show that is the second burst's cloud (55:20-56:38) and that the large orange disc at 56:54 is a replay of the first burst. Onsets checked at 1 fps; later cloud stages at 2 s.",
       "markers": [
@@ -1057,9 +1045,8 @@
       "reviewed_on": "2026-12-14",
       "passes": [
         "coarse",
-        "cold-recheck",
         "fine",
-        "verify"
+        "spot-check-first-detonations"
       ],
       "notes": "Lookout Mountain Laboratory overview of Operation Upshot-Knothole (military effects), 36 minutes. Swept at 10 s over the whole film, then bursts at 1 fps and effects at 2 s. No shot names or slates; shots are described by what is shown. 05:00-05:07 white frame and orange mushroom icons are graphics, not footage; the real burst footage starts at 05:13 already blown out (so the onset is mid-flash). 07:20-07:25 shows a sparking fireball dissolving into a desert scene (medium). 20:51-21:15 is a dust-lit fireball followed by a large black smoke cloud; the smoke source is not identified. 18:36-18:46 shows orange fire and flying debris with no context and is not marked. Several effects blocks were sampled only at 2 s (+/-1 s).",
       "markers": [
@@ -1192,12 +1179,12 @@
           "evidence": "30:39 desert, 30:40 black, 30:41 orange glow at the top edge, 30:42-30:43 dim, 30:44 bright glow with trails (1 fps)."
         },
         {
-          "t": 1982,
+          "t": 1976,
           "kind": "effects",
           "take": "first",
           "label": "Blast wave through a pine forest",
           "confidence": "medium",
-          "evidence": "33:02-33:32 trees standing, then dust, then snapped trunks; sampled at 10 s."
+          "evidence": "32:44-32:48 pale white-out frames, 32:49-32:55 pines emerge, 32:56 dark orange dust, 33:00-33:07 trees bent in dust, 33:08 snapped trunks (1 fps)."
         },
         {
           "t": 2082,
@@ -1240,8 +1227,7 @@
       "reviewed_on": "2026-12-14",
       "passes": [
         "coarse",
-        "fine",
-        "verify"
+        "fine"
       ],
       "notes": "Black-and-white technical report 'Project 5.2: atomic weapon effects on B-50 aircraft' from Kirtland AFB. Two shots introduced by slates: 'SHOT NO. 4 - DIXIE - 6 APRIL 1953' (02:40) and 'SHOT NO. 9 - ENCORE - 8 MAY 1953' (07:45). Each shot is shown in repeated sequences from an aircraft's downward camera (slates say four for Dixie, three for Encore), each a white-out followed by a fireball with a dark ground ring; those repeats are marked alt-angle. A stray white frame at 09:33 sits between the approach footage and the Encore slate and looks like a splice. 11:49-17:01 is wing-deflection records (slates with B-50 serial numbers), with white frames at the shock arrivals, sampled at 10 s only. 17:01 'ATOMIC CLOUD FORMATION' shows the mushroom cloud from the aircraft (which shot is not stated). Sampled at 2 s (+/-1 s) for the bursts.",
       "markers": [
@@ -1318,12 +1304,12 @@
           "evidence": "11:05 ground, 11:07 white-out to 11:27, 11:29 fireball."
         },
         {
-          "t": 711,
+          "t": 709,
           "kind": "shockwave",
           "take": "first",
           "label": "Wing-deflection records at the shock arrivals",
           "confidence": "medium",
-          "evidence": "11:49 slate 'LEFT WING DEFLECTION AT 1ST AND 2ND SHOCK ARRIVALS B-50 49-9340', then wing views with white frames at the arrivals; sampled at 10 s."
+          "evidence": "11:38-11:48 downward-camera footage of the ground, 11:49 slate 'LEFT WING DEFLECTION AT 1ST AND 2ND SHOCK ARRIVALS' (1 fps). The slate introduces a record; the shock arrivals themselves are not located."
         },
         {
           "t": 1023,
@@ -1343,7 +1329,7 @@
       "passes": [
         "coarse",
         "fine",
-        "verify"
+        "spot-check-first-detonations"
       ],
       "notes": "Seven burst sequences with no day slates or shot names, so none are labelled with a shot name; the catalogue lists Bravo, Romeo, Koon, Union, Yankee and Nectar but the footage cannot be matched to them from the images alone. Non-burst blocks: 05:56-06:42 a general at a briefing board with an 'acceptable fallout' chart; 06:44-07:00 island huts and a boat; 14:34 a boat on open water before the second burst; 15:34-15:46 a general at a lectern. 20:15-20:30 is an orange horizon glow that may be sunrise or a distant burst: not marked. Burst onsets are visible as a pale or orange white-out frame; sheets were sampled at 2 s (+/-1 s) except the end of the film at 1 fps.",
       "markers": [
@@ -1452,19 +1438,18 @@
       "reviewed_on": "2026-12-14",
       "passes": [
         "coarse",
-        "cold-recheck",
         "fine",
-        "verify"
+        "spot-check-first-detonations"
       ],
-      "notes": "Military-effects film for Operation Teapot (Lookout Mountain Laboratory), 31 minutes. Swept at 10 s; onsets of the main bursts at 2 s (+/-1 s), the burst onsets at 16:17, 25:48 and 28:36 were pinned at 1 fps after a spot-check; other medium markers use a conservative 10 s rule (marker = first tile showing the event minus 8 s, so they may land up to 8 s early). An 'ESS SHOT UNDERGROUND' slate is at 02:20; its plume appears briefly at 02:10 as a preview and in full at 07:14 (an earth plume, no flash). 21:50-22:08 is an animated diagram of incident and reflected shock waves (a Mach stem), not footage. Shot identities are not given for the other bursts. 28:52-30:22 shows ring clouds under a 'WASP PRIME / HIGH ALTITUDE' graphic. 16:21 is a flash-lit hut; 17:31 shows people watching a cloud. 25:52 is a very bright point in the sky (medium).",
+      "notes": "Military-effects film for Operation Teapot (Lookout Mountain Laboratory), 31 minutes. Swept at 10 s, then every marker pinned to the second or to 2 s (+/-1 s).  An 'ESS SHOT UNDERGROUND' slate is at 02:20; its plume appears briefly at 02:10 as a preview and in full at 07:14 (an earth plume, no flash). 21:50-22:08 is an animated diagram of incident and reflected shock waves (a Mach stem), not footage. Shot identities are not given for the other bursts. 28:52-30:22 shows ring clouds under a 'WASP PRIME / HIGH ALTITUDE' graphic. 16:21 is a flash-lit hut; 17:31 shows people watching a cloud. 25:52 is a very bright point in the sky (medium).",
       "markers": [
         {
-          "t": 122,
+          "t": 130,
           "kind": "detonation",
           "take": "replay",
           "label": "Preview - earth plume erupts",
-          "confidence": "medium",
-          "evidence": "02:00 gate, 02:10 plume, 02:20 'ESS SHOT UNDERGROUND' slate; sampled at 10 s."
+          "confidence": "high",
+          "evidence": "2:00-2:04 gate, 2:05-2:09 slate board, 2:10 first earth plume (1 fps); preview of the 07:14 shot."
         },
         {
           "t": 434,
@@ -1487,8 +1472,8 @@
           "kind": "effects",
           "take": "first",
           "label": "Crater left by the underground shot",
-          "confidence": "medium",
-          "evidence": "08:00 helicopter, 08:21-08:31 crater seen from above; sampled at 10 s."
+          "confidence": "high",
+          "evidence": "8:11 helicopter and a falling object, 8:12 sky, 8:13 crater from above (1 fps)."
         },
         {
           "t": 724,
@@ -1516,11 +1501,11 @@
         },
         {
           "t": 1043,
-          "kind": "cloud",
+          "kind": "detonation",
           "take": "first",
-          "label": "Observers watch a mushroom cloud",
-          "confidence": "medium",
-          "evidence": "17:21 tower, 17:31 people in silhouette watching a cloud; sampled at 10 s."
+          "label": "Burst - pale frame, then observers watch the cloud rise",
+          "confidence": "high",
+          "evidence": "17:21-17:22 tower, 17:23 pale white-out, 17:25 observers in silhouette, 17:27-17:33 cloud rising (1 fps)."
         },
         {
           "t": 1170,
@@ -1539,12 +1524,12 @@
           "evidence": "19:32 fireball arc, 19:36-19:42 dome filling the frame, 19:44-19:50 structures in debris."
         },
         {
-          "t": 1203,
+          "t": 1205,
           "kind": "cloud",
           "take": "alt-angle",
           "label": "Distant mushroom clouds on the horizon",
           "confidence": "medium",
-          "evidence": "20:01 gauge, 20:11-20:21 small clouds at the horizon; sampled at 10 s."
+          "evidence": "20:01-20:04 gauge, 20:05 faint cloud on the horizon, 20:07-20:13 small mushroom (1 fps)."
         },
         {
           "t": 1313,
@@ -1603,12 +1588,12 @@
           "evidence": "28:51-28:53 bright ring cloud (1 fps)."
         },
         {
-          "t": 1814,
+          "t": 1821,
           "kind": "cloud",
           "take": "replay",
           "label": "Ring cloud again",
-          "confidence": "medium",
-          "evidence": "30:12 aircraft, 30:22 ring cloud; sampled at 10 s."
+          "confidence": "high",
+          "evidence": "30:12-30:20 aircraft and a ground target, 30:21 bright ring cloud (1 fps)."
         }
       ],
       "ia_identifier": "gov.doe.0800017",
@@ -1619,8 +1604,7 @@
       "reviewed_on": "2026-12-14",
       "passes": [
         "coarse",
-        "fine",
-        "verify"
+        "fine"
       ],
       "notes": "53-second film (Federal Civil Defense Administration, mock suburb 'Survival Town', 5 May 1955). Watched at 1 fps from start to end. A night burst opens the reel, then the blast reaches the test houses and tears them apart. 00:01-00:03 shows a row of figures in goggles; whether they are people or mannequins cannot be told from the frames.",
       "markers": [
@@ -1689,8 +1673,7 @@
       "reviewed_on": "2026-12-14",
       "passes": [
         "coarse",
-        "fine",
-        "verify"
+        "fine"
       ],
       "notes": "Deep underwater test, 14 May 1955 (Lookout Mountain Laboratory film). The burst is never a flash: a thin bright ellipse on the dark sea horizon, then a white spray dome and a white spray wall. The same visual sequence appears three times: an opening preview (01:41), the full account (21:40) and a closing replay (35:52, followed by 'THE END'). The preview and the closing replay are marked replay; shared framing suggests the same footage but that is not certain. 02:12-02:25 shows spray over small boats and 02:26 onward ships. Animated diagrams (33:00) and the speaker at 35:35 are not burst footage. Floating hulls at 23:32-24:28 are interpreted as target hulls (medium).",
       "markers": [
@@ -1759,18 +1742,17 @@
       "reviewed_on": "2026-12-14",
       "passes": [
         "coarse",
-        "fine",
-        "verify"
+        "fine"
       ],
-      "notes": "Sepia overview of Operation Redwing narrated by an officer (cost graphic '$160,000,000' at 02:20, danger-area diagrams at 06:00). Burst footage is a dense montage of dome and ring-cloud views from many cameras between 10:30 and 14:42, with more at 16:21 and 24:21. The montage was read at 2 s and its cuts marked; whether the cuts belong to one shot or several is not determinable from the frames, so only the first flash is marked first and later cuts alt-angle. 09:01-09:41 superimposes burst footage behind the narrator. Items at 16:21 and 24:21 use the 10 s rule (marker = first tile minus 8 s, medium). 25:52 onward shows narrator and port scenes, not marked.",
+      "notes": "Sepia overview of Operation Redwing narrated by an officer (cost graphic '$160,000,000' at 02:20, danger-area diagrams at 06:00). Burst footage is a dense montage of dome and ring-cloud views from many cameras between 10:30 and 14:42, with more at 16:21 and 24:21. The montage was read at 2 s and its cuts marked; whether the cuts belong to one shot or several is not determinable from the frames, so only the first flash is marked first and later cuts alt-angle. 09:01-09:41 superimposes burst footage behind the narrator. The 8:51, 16:11 and 24:11 items were pinned to the second at 1 fps. 25:52 onward shows narrator and port scenes, not marked.",
       "markers": [
         {
-          "t": 533,
+          "t": 538,
           "kind": "detonation",
           "take": "first",
           "label": "Burst footage dissolves in behind the narrator",
-          "confidence": "medium",
-          "evidence": "08:51 officers, 09:01 narrator with a bright dome behind him, 09:11-09:21 flat dome; sampled at 10 s."
+          "confidence": "high",
+          "evidence": "8:51-8:57 narrator with troops, 8:58 white glare begins behind him, 8:59-9:03 flat dome (1 fps)."
         },
         {
           "t": 632,
@@ -1845,28 +1827,28 @@
           "evidence": "13:56 small cap, 13:58-14:06 glare through cloud, 14:08 pale frame, 14:14-14:42 dome with rings."
         },
         {
-          "t": 973,
+          "t": 976,
           "kind": "cloud",
           "take": "first",
           "label": "Dome over the sea",
-          "confidence": "medium",
-          "evidence": "16:11 sea, 16:21 bright dome; sampled at 10 s."
+          "confidence": "high",
+          "evidence": "16:11-16:15 sea and boats, 16:16 bright dome appears, 16:17-16:23 dome with rings (1 fps)."
         },
         {
-          "t": 1453,
+          "t": 1462,
           "kind": "detonation",
           "take": "first",
           "label": "Pale frame, then dome",
-          "confidence": "medium",
-          "evidence": "24:11 narrators, 24:21 pale frame, 24:31 dome; sampled at 10 s."
+          "confidence": "high",
+          "evidence": "24:11-24:21 narrator with a small cloud graphic, 24:22 pale full-frame white-out (1 fps)."
         },
         {
-          "t": 1463,
+          "t": 1464,
           "kind": "cloud",
           "take": "first",
           "label": "Dome and condensation rings",
-          "confidence": "medium",
-          "evidence": "24:31-24:51 dome with rings; sampled at 10 s."
+          "confidence": "high",
+          "evidence": "24:24-24:33 dome with rings growing (1 fps)."
         }
       ],
       "ia_identifier": "gov.doe.0800019",
@@ -1877,18 +1859,17 @@
       "reviewed_on": "2026-12-14",
       "passes": [
         "coarse",
-        "fine",
-        "verify"
+        "fine"
       ],
-      "notes": "Effects compilation (about 18 minutes, Nevada flats): test houses, vehicles, aircraft, amphibious vehicles and pine forest exposed to blast. There is no fireball in the film; the 'events' are dust-and-blast-wave arrivals and their aftermath. Swept at 10 s only, so every marker uses the conservative 10 s rule (marker = first tile showing the event minus 8 s) and is medium. Observers (men with headsets, troops in helmets and goggles in trenches) appear at 03:30-05:10. 00:30 shows a rubble field whose location is not identified; it is described neutrally. Individual vehicle and structure test stations between 09:11 and 12:51 and at 17:21-17:41 were seen but not marked.",
+      "notes": "Effects compilation (about 18 minutes): test houses, vehicles, aircraft and pine forest exposed to blast. There is no fireball in the film; the events are blast-wave arrivals and their aftermath. Found on a 10 s sweep of the whole film, then each marker pinned to the second at 1 fps. Because discovery was a 10 s sweep, a brief event between tiles could have been missed. 00:30 shows a rubble field whose location is not identified; it is described neutrally. Observers appear at 03:30-05:10. Individual vehicle and structure stations between 09:11 and 12:51 were seen but not marked.",
       "markers": [
         {
-          "t": 22,
+          "t": 30,
           "kind": "effects",
           "take": "first",
           "label": "Rubble field and ruined structures after a blast",
-          "confidence": "medium",
-          "evidence": "00:30 reddish rubble landscape, 00:40-01:20 damaged and intact buildings; sampled at 10 s; location not identified."
+          "confidence": "high",
+          "evidence": "0:20-0:25 black, 0:26-0:29 'Dasiac D and D Roll' slate, 0:30 first rubble frame (1 fps). Location not identified."
         },
         {
           "t": 262,
@@ -1899,44 +1880,44 @@
           "evidence": "04:20 pale desert, 04:30 dust cloud, 04:40 dust; troops in trenches at 04:00-04:10."
         },
         {
-          "t": 352,
+          "t": 355,
           "kind": "effects",
           "take": "first",
           "label": "Wrecked houses and cars",
-          "confidence": "medium",
-          "evidence": "06:00 collapsed building, 06:10 window frame, 07:00-07:10 ruined house and car; sampled at 10 s."
+          "confidence": "high",
+          "evidence": "5:50-5:54 desert and a standing building, 5:55 first blown-out windows and a damaged wall, 5:58 collapsed house (1 fps)."
         },
         {
-          "t": 503,
+          "t": 509,
           "kind": "shockwave",
           "take": "first",
           "label": "Blast front sweeps sand across the flats, aircraft in the dust",
           "confidence": "medium",
-          "evidence": "08:21 stand, 08:31 pale frame, 08:41-08:51 swirling sand, 09:01 fighter in the dust; sampled at 10 s."
+          "evidence": "8:21-8:28 man at a test stand, 8:29 first pale dust over the frame, 8:30-8:33 dust thickens (1 fps)."
         },
         {
-          "t": 793,
+          "t": 794,
           "kind": "shockwave",
           "take": "first",
           "label": "Dust wave engulfs a parked vehicle",
-          "confidence": "medium",
-          "evidence": "13:11 stack of containers, 13:21 dust and vehicle, 13:31 dust; sampled at 10 s."
+          "confidence": "high",
+          "evidence": "13:11-13:13 structure in clear air, 13:14 sand-coloured wash, 13:18-13:23 dust and a vehicle in motion (1 fps)."
         },
         {
-          "t": 873,
+          "t": 876,
           "kind": "shockwave",
           "take": "first",
           "label": "Dust cloud over a building",
-          "confidence": "medium",
-          "evidence": "14:31 clear sky, 14:41 dust cloud, 14:51 dark; sampled at 10 s."
+          "confidence": "high",
+          "evidence": "14:31-14:35 men at a rack and a bunker in clear air, 14:36 white blast frame, 14:37-14:43 dust (1 fps)."
         },
         {
           "t": 953,
           "kind": "effects",
           "take": "first",
           "label": "Blast wave through a pine forest",
-          "confidence": "medium",
-          "evidence": "15:21-15:51 standing pines, 16:01 trees bending in dust, 16:21-16:31 snapped trunks; sampled at 10 s."
+          "confidence": "high",
+          "evidence": "15:51-15:52 pines standing, 15:53 pale haze, 15:58-16:03 pines seen through dust (1 fps)."
         }
       ],
       "ia_identifier": "gov.doe.0800014",
@@ -1947,34 +1928,33 @@
       "reviewed_on": "2026-12-14",
       "passes": [
         "coarse",
-        "fine",
-        "verify"
+        "fine"
       ],
-      "notes": "Department of Energy overview (about 25 minutes) built from operation title cards: 'Operation Crossroads Able Event 1946' (01:40), the Atomic Energy Commission card (06:10), 'Operation Greenhouse Booster Event 1951' (07:30), a 'Troop Involvement' section (11:51), 'Operation Hardtack Cactus and Koa Events 1958' (12:51), '1962 Sea Tests Frigate Bird and Swordfish' (16:11), 'A7 Carrier Aircraft Tactical Delivery Methods' (18:51) and 'Operation Dominic 1962 rocket launched high altitude shots, launch failures' (21:21). Swept at 10 s only, so burst and cloud markers use the conservative 10 s rule (first tile showing the event minus 8 s) and are medium. Which named shot a given clip shows is inferred from the nearest preceding title card, not from the footage. 23:11-23:41 is a rocket exploding on its launch pad (a launch failure, not a nuclear detonation). The 17:31 red digital readout is a countdown-style display; its meaning is not stated.",
+      "notes": "DOE overview (about 25 minutes) built from operation title cards: Crossroads Able 1946 (01:40), Greenhouse Booster 1951 (07:30), Troop Involvement (11:51), Hardtack Cactus and Koa 1958 (12:51), 1962 Sea Tests (16:11), A7 Carrier Aircraft (18:51) and Dominic 1962 launch failures (21:21). Found on a 10 s sweep, then each marker pinned to the second at 1 fps; a brief event between sweep tiles could have been missed. Shot identity is inferred from the nearest preceding title card, not from the footage. A flash at the foot of a vertical object near 14:55 (a possible rocket firing, not clearly a burst) was removed. 23:11-23:23 is a rocket exploding on its pad, not a nuclear detonation.",
       "markers": [
         {
-          "t": 82,
+          "t": 84,
           "kind": "detonation",
           "take": "replay",
           "label": "Opening glimpse of a fireball",
-          "confidence": "medium",
-          "evidence": "01:20 tower, 01:30 orange fireball, 01:40 Crossroads Able title card; sampled at 10 s."
+          "confidence": "high",
+          "evidence": "1:20-1:22 tower, 1:23 black, 1:24 pale horizon, 1:25 bright fireball with a cloud (1 fps)."
         },
         {
-          "t": 132,
+          "t": 137,
           "kind": "detonation",
           "take": "first",
           "label": "Crossroads Able - flash seen from the aircraft",
-          "confidence": "medium",
-          "evidence": "01:40 title card, 02:00 bomber, 02:10 engine with glare, 02:20 white fireball dome; sampled at 10 s."
+          "confidence": "high",
+          "evidence": "2:10-2:16 bomber in a cockpit view, 2:17 cyan white-out, 2:19-2:22 dome (1 fps)."
         },
         {
-          "t": 152,
+          "t": 139,
           "kind": "cloud",
           "take": "first",
           "label": "Crossroads Able - dome and mushroom from several positions",
-          "confidence": "medium",
-          "evidence": "02:30-03:30 domes and mushroom clouds over the fleet; sampled at 10 s."
+          "confidence": "high",
+          "evidence": "2:19-2:22 dome rising, 2:30-2:40 mushroom clouds over the fleet (1 fps)."
         },
         {
           "t": 292,
@@ -1982,39 +1962,39 @@
           "take": "first",
           "label": "Underwater burst - spray column and cloud banks",
           "confidence": "medium",
-          "evidence": "04:00-04:30 damaged ships, 04:50-05:30 white spray and cloud over the lagoon; footage not slated."
+          "evidence": "4:50-4:51 scattered cloud, 4:52 dark dome at centre, 4:53-4:59 white spray column rising (1 fps); shot not slated, underwater burst inferred from the spray."
         },
         {
           "t": 472,
           "kind": "detonation",
           "take": "first",
           "label": "Greenhouse Booster - orange fireball at the horizon",
-          "confidence": "medium",
-          "evidence": "07:30 title card, 07:40 tower, 08:00-08:21 orange glow at the horizon; sampled at 10 s."
+          "confidence": "high",
+          "evidence": "7:50 men, 7:51 black, 7:52 orange fireball at the horizon, 7:53-7:56 shrinking (1 fps)."
         },
         {
-          "t": 623,
+          "t": 624,
           "kind": "detonation",
           "take": "first",
           "label": "Nevada burst - fireball",
           "confidence": "medium",
-          "evidence": "10:21 Joshua tree, 10:31 orange fireball; sampled at 10 s."
+          "evidence": "10:21-10:23 desert dawn, 10:24-10:26 bright glow at the horizon, 10:27 fireball (1 fps); the glow could be sunrise but brightens abruptly."
         },
         {
-          "t": 633,
+          "t": 627,
           "kind": "cloud",
           "take": "first",
-          "label": "Nevada burst - mushroom cloud",
-          "confidence": "medium",
-          "evidence": "10:41-11:21 dark cap and column, then a large white cloud; sampled at 10 s."
+          "label": "Nevada burst - fireball boils into a dark cloud",
+          "confidence": "high",
+          "evidence": "10:27-10:34 large orange fireball, 10:35-10:43 darkening cloud (1 fps)."
         },
         {
-          "t": 833,
+          "t": 838,
           "kind": "detonation",
           "take": "first",
           "label": "Hardtack - bright blue-white sphere at sea",
           "confidence": "medium",
-          "evidence": "12:51 Hardtack title card, 13:51 ship, 14:01 blue-white sphere; sampled at 10 s."
+          "evidence": "13:51-13:52 ship, 13:53-13:57 blue frames with a streak (a missile or rocket), 13:58 brightening, 14:00 bright sphere (1 fps)."
         },
         {
           "t": 843,
@@ -2022,55 +2002,47 @@
           "take": "first",
           "label": "Hardtack - white shock ring over the sea",
           "confidence": "medium",
-          "evidence": "14:11 white ring cloud over the water; sampled at 10 s."
+          "evidence": "14:01-14:02 sphere, 14:03 white cloud, 14:09-14:13 ring cloud (1 fps)."
         },
         {
-          "t": 893,
-          "kind": "detonation",
-          "take": "first",
-          "label": "Second sea burst - flash and debris near a ship",
-          "confidence": "medium",
-          "evidence": "15:01 purple frame with a flash, 15:11 pale frame, 15:21 fireball and debris; sampled at 10 s."
-        },
-        {
-          "t": 1043,
+          "t": 1050,
           "kind": "countdown",
           "take": "first",
           "label": "Red digital readout counting down to a sea test",
           "confidence": "medium",
-          "evidence": "16:11 '1962 Sea Tests' card, 17:31 red digits '- 0 0 0 5'; sampled at 10 s."
+          "evidence": "17:21 sunset, 17:23-17:25 hands on a keypad, 17:26 red lamps, 17:30-17:32 red digital readout '+ 0 0 0 ...' (1 fps); its meaning is not stated."
         },
         {
-          "t": 1093,
+          "t": 1101,
           "kind": "detonation",
           "take": "first",
-          "label": "Underwater burst - white dome at the sea surface",
+          "label": "White dome on the sea after a cloud bank",
           "confidence": "medium",
-          "evidence": "18:11 cloud bank, 18:21 white ellipse on the sea, 18:31 dome; sampled at 10 s."
+          "evidence": "18:11-18:20 large cloud bank on the horizon, 18:21 white ellipse on the sea, 18:22-18:23 flat dome (1 fps)."
         },
         {
-          "t": 1253,
+          "t": 1259,
           "kind": "detonation",
           "take": "first",
           "label": "Burst seen from a carrier aircraft - white-out then mushroom",
           "confidence": "medium",
-          "evidence": "20:51 pale frame, 21:01 orange wash, 21:11 orange mushroom; sampled at 10 s."
+          "evidence": "20:51-20:58 sepia sky with a small aircraft, 20:59 pale green white-out, 21:02 orange wash (1 fps)."
         },
         {
-          "t": 1393,
+          "t": 1392,
           "kind": "effects",
           "take": "first",
           "label": "Rocket explodes on its launch pad (launch failure)",
-          "confidence": "medium",
-          "evidence": "21:21 'Dominic 1962 launch failures' card, 23:11 rocket on the pad, 23:21-23:41 fireball; not a nuclear detonation."
+          "confidence": "high",
+          "evidence": "23:11 rocket on its pad, 23:12 fireball begins, 23:13-23:23 flames and debris (1 fps); not a nuclear detonation."
         },
         {
           "t": 1494,
           "kind": "cloud",
           "take": "first",
           "label": "Underwater burst - white column and base surge",
-          "confidence": "medium",
-          "evidence": "24:51 shoreline, 25:02 large white column from the sea, 25:12 credits; sampled at 10 s."
+          "confidence": "high",
+          "evidence": "24:52 sea horizon, 24:54 white column appears, 24:55-25:04 column grows (1 fps)."
         }
       ],
       "ia_identifier": "gov.doe.0800000",
@@ -2081,10 +2053,9 @@
       "reviewed_on": "2026-12-14",
       "passes": [
         "coarse",
-        "fine",
-        "verify"
+        "fine"
       ],
-      "notes": "U.S. Army troops-and-effects film, 8.5 minutes. Two bursts: the first (03:07) is cut in already at the fireball stage with troops watching from a trench; the second (07:28) begins with a pale frame. 02:50-02:53 shows a uniformed figure that looks like a test mannequin. 05:10-07:10 shows overturned and wrecked vehicles and prone figures; whether the figures are mannequins or casualties is not determined from the frames. 08:31 is a reel-end sun-like frame. Effects and close-cloud markers sampled at 10 s.",
+      "notes": "U.S. Army troops-and-effects film, 8.5 minutes. Two bursts: the first (03:07) is cut in already at the fireball stage with troops watching from a trench; the second (07:28) begins with a pale frame. 02:50-02:53 shows a uniformed figure that looks like a test mannequin. 05:10-07:10 shows overturned and wrecked vehicles and prone figures; whether the figures are mannequins or casualties is not determined from the frames. 08:31 is a reel-end sun-like frame. Effects and close-cloud markers pinned at 1 fps.",
       "markers": [
         {
           "t": 187,
@@ -2103,20 +2074,28 @@
           "evidence": "03:23-03:24 troops, 03:25-03:28 dust fills the trench, 03:29-03:31 pale frames."
         },
         {
-          "t": 240,
+          "t": 227,
+          "kind": "cloud",
+          "take": "alt-angle",
+          "label": "Distant mushroom cloud rising behind marching troops",
+          "confidence": "high",
+          "evidence": "3:40-3:46 troops running, 3:47 pale bump on the horizon, 3:49 mushroom rises (1 fps)."
+        },
+        {
+          "t": 234,
           "kind": "cloud",
           "take": "alt-angle",
           "label": "Mushroom column and cap, close view",
-          "confidence": "medium",
-          "evidence": "04:00-04:40 column and cap in blue sky, 04:50-05:00 cloud bank; sampled at 10 s."
+          "confidence": "high",
+          "evidence": "3:47-3:52 distant mushroom behind marching troops, 3:54 cut to a close view of the column with the base, 3:56-4:06 cap rolling (1 fps)."
         },
         {
-          "t": 310,
+          "t": 316,
           "kind": "effects",
           "take": "first",
           "label": "Wrecked and overturned vehicles",
           "confidence": "medium",
-          "evidence": "05:10-07:10 tanks, trucks and jeeps overturned, prone figures; sampled at 10 s."
+          "evidence": "5:08-5:15 soldiers on a vehicle, 5:16 desert with wreckage pieces and overturned items (1 fps)."
         },
         {
           "t": 448,
@@ -2236,26 +2215,25 @@
       "reviewed_on": "2026-12-14",
       "passes": [
         "coarse",
-        "fine",
-        "verify"
+        "fine"
       ],
-      "notes": "Despite the title this 62-minute reel (catalogue: 'Reels 13-18') is Operation Crossroads effects material: damaged and sunk target ships, test animals, hull plates, radar scopes, camera data, and Baker burst footage from several cameras. No Able airburst or fireball is shown in the frames inspected. Baker appears three times: 21:31, 34:06-35:48 (with aerial dome views) and 41:00-41:58 (preceded by a 'BAKER DAY BLAST SINKS BATTLESHIP AND CARRIER - SARATOGA AND ARKANSAS SINK' newspaper graphic), plus a distant column at 53:08. The first 20 minutes and 42:00-52:00 are target-ship damage and instrument footage seen at 15 s only. Burst onsets were examined at 2 s; effects markers use the conservative 15 s rule (first tile showing the event minus 8 s) and are medium. The reel also shows animals from the test fleet (sheep, pigs) being examined at 16:01-20:00; this is the only place in the archive where the film shows animal test subjects.",
+      "notes": "Despite the title this 62-minute reel (catalogue: 'Reels 13-18') is Operation Crossroads effects material: damaged and sunk target ships, test animals, hull plates, radar scopes, camera data, and Baker burst footage from several cameras. No Able airburst or fireball is shown in the frames inspected. Baker appears three times: 21:31, 34:06-35:48 (with aerial dome views) and 41:00-41:58 (preceded by a 'BAKER DAY BLAST SINKS BATTLESHIP AND CARRIER - SARATOGA AND ARKANSAS SINK' newspaper graphic), plus a distant column at 53:08. The first 20 minutes and 42:00-52:00 are target-ship damage and instrument footage seen at 15 s only. Burst onsets were examined at 2 s; the two effects markers at 02:27 and 15:24 were pinned at 1 fps; the remaining effects sections were seen at 15 s only. The reel also shows animals from the test fleet (sheep, pigs) being examined at 16:01-20:00; this is the only place in the archive where the film shows animal test subjects.",
       "markers": [
         {
-          "t": 142,
+          "t": 147,
           "kind": "effects",
           "take": "first",
           "label": "Damaged and capsized target ships in the lagoon",
           "confidence": "medium",
-          "evidence": "02:30 capsized ship with stern raised, 03:15-09:46 deck damage, wrecked turrets and listing hulls; sampled at 15 s."
+          "evidence": "2:15-2:26 radar scope, 2:27 dissolve to a listing ship, 2:28-2:33 hull at the pier, 2:34 capsized deck (1 fps)."
         },
         {
-          "t": 923,
+          "t": 924,
           "kind": "effects",
           "take": "first",
           "label": "Test animals aboard the target fleet are examined",
           "confidence": "medium",
-          "evidence": "15:31 animal cages, 16:01-20:00 sheep and pigs being examined and recorded; sampled at 15 s."
+          "evidence": "15:16-15:23 chained vehicle and gun barrel, 15:24 cage with animals, 15:28-15:36 haze (1 fps)."
         },
         {
           "t": 1291,

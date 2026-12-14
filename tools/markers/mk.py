@@ -190,6 +190,42 @@ def cmd_window(a):
         print(f"{out}  [{hms(pg[0][0])} .. {hms(pg[-1][0])}] {len(pg)} tiles @ {fps:g} fps")
 
 
+def cmd_ranges(a):
+    """One sheet per film: one row per time T, showing T-2 .. T+10 at 1 fps (13 tiles).
+
+    Used to pin onsets that were only known to the interval between two coarse
+    tiles. Labels are the frames' real timestamps (showinfo), never computed.
+    """
+    m = meta(a.film)
+    d = CACHE / a.film / "ranges"
+    d.mkdir(parents=True, exist_ok=True)
+    cols = 13
+    items = []
+    for T in a.T:
+        t0 = max(0.0, float(T) - 2)
+        wd = d / f"r_{int(float(T))}"
+        wd.mkdir(exist_ok=True)
+        for f in wd.glob("*.jpg"):
+            f.unlink()
+        vf = "select='isnan(prev_selected_t)+gte(t-prev_selected_t,0.999)',showinfo,scale=%d:-1" % (a.tile * 2)
+        r = subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "info", "-ss", str(t0), "-t", "13",
+                            "-i", m["url"], "-vf", vf, "-fps_mode", "passthrough", "-q:v", "3", "-y",
+                            str(wd / "w_%03d.jpg")], capture_output=True, text=True)
+        if r.returncode != 0:
+            sys.exit(r.stderr[-600:])
+        times = [t0 + float(x) for x in re.findall(r"pts_time:([0-9.]+)", r.stderr)]
+        frames = sorted(wd.glob("w_*.jpg"))
+        row = list(zip(times, frames))[:cols]
+        while len(row) < cols:  # pad a short row (end of film) with a black tile
+            blank = wd / "blank.jpg"
+            Image.new("RGB", (a.tile * 2, a.tile * 3 // 2), (0, 0, 0)).save(blank)
+            row.append((row[-1][0] + 1 if row else t0, blank))
+        items += row
+    out = d / ("ranges_" + "_".join(str(int(float(t))) for t in a.T[:8]) + ".jpg")
+    make_sheet(items, out, cols, a.tile)
+    print(out, f"{len(a.T)} rows x {cols} tiles; row i covers T_i-2 .. T_i+10")
+
+
 def cmd_frames(a):
     m = meta(a.film)
     d = CACHE / a.film / "frames"
@@ -283,6 +319,8 @@ def main():
     q = s.add_parser("frames"); q.add_argument("film"); q.add_argument("T", nargs="+")
     q.add_argument("--w", type=int, default=400); q.add_argument("--cols", type=int, default=5)
     q.set_defaults(fn=cmd_frames)
+    q = s.add_parser("ranges"); q.add_argument("film"); q.add_argument("T", nargs="+")
+    q.add_argument("--tile", type=int, default=120); q.set_defaults(fn=cmd_ranges)
     q = s.add_parser("put"); q.add_argument("film"); q.add_argument("file"); q.set_defaults(fn=cmd_put)
     q = s.add_parser("validate"); q.set_defaults(fn=cmd_validate)
     a = p.parse_args()
