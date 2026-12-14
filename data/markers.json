@@ -618,11 +618,154 @@
       "ia_identifier": "gov.doe.0800004",
       "runtime_s": 991
     },
+    "ranger-buster": {
+      "status": "reviewed",
+      "reviewed_on": "2026-12-14",
+      "passes": [
+        "coarse",
+        "fine",
+        "verify"
+      ],
+      "notes": "Longest film (76 min), a Lookout Mountain Laboratory report on Operations Ranger and Buster-Jangle (RANGER title card at 04:45). Most of it is crews, briefings, instruments and aircraft. Swept at 15 s, then every burst at 2 s (+/-1 s). No shot slates, so none are named and the burst order relative to the two operations is not asserted. Eight burst sequences, most cut in after the onset. Not marked: the orange horizon glow at 00:22-00:34 is a short pre-title teaser and could be dawn; 20:00 a dawn-like glow at 21:28-21:34 behind cloud (medium, marked); a point of light on the horizon at 57:10-57:24 sits over a diagram (not marked); 30:36-31:00 is an animated cloud-shape graphic over footage. Earth-burst at 70:37 produces a dark debris cloud, interpreted as a surface or near-surface shot (medium). Several wreckage and effects blocks (25:00-28:00, 52:12-52:38, 70:30-73:00) were seen at 2 s or 15 s only.",
+      "markers": [
+        {
+          "t": 1046,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Burst on the horizon - white-out, observers' silhouettes",
+          "confidence": "high",
+          "evidence": "17:22-17:24 dark horizon, 17:26 pale yellow white-out, 17:28-17:34 bright dome."
+        },
+        {
+          "t": 1052,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Fireball, then a thin column rises",
+          "confidence": "high",
+          "evidence": "17:36 fireball, 17:40-18:00 small cloud on a stem, 18:02-18:10 close view of the column."
+        },
+        {
+          "t": 1288,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Glare behind low cloud at dawn",
+          "confidence": "medium",
+          "evidence": "21:26 bomber, 21:28-21:34 bright disc through a dark cloud layer, 21:36 black."
+        },
+        {
+          "t": 1560,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Dust-laden cloud column over the flats",
+          "confidence": "medium",
+          "evidence": "26:00-26:10 grey column and drifting cap in daylight; the burst itself is not shown in this clip."
+        },
+        {
+          "t": 1760,
+          "kind": "cloud",
+          "take": "first",
+          "label": "White cloud ball rising before the fireball view",
+          "confidence": "medium",
+          "evidence": "29:20-29:30 small white cloud in a dark sky; relation to the next burst not determined."
+        },
+        {
+          "t": 1772,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Burst - yellow white-out and fireball cap",
+          "confidence": "medium",
+          "evidence": "29:32 pale yellow frame, 29:34-29:42 bright cap, 29:44-29:50 ragged fireball."
+        },
+        {
+          "t": 1782,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Dark mushroom, then pale billowing cloud",
+          "confidence": "high",
+          "evidence": "29:52-30:06 dark cloud on a stem, 30:08-30:34 billowing pale cloud, 31:02-31:38 drifting trail."
+        },
+        {
+          "t": 2692,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Desert burst - pale white-out, glow behind the Joshua trees",
+          "confidence": "high",
+          "evidence": "44:50 desert, 44:52 pale yellow frame, 44:54-45:02 glow at the horizon, 45:04 bright dome."
+        },
+        {
+          "t": 2704,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Fireball rises and boils",
+          "confidence": "high",
+          "evidence": "45:04-45:12 dome on the flats, 45:14-45:22 close fireball, 45:24-45:50 dark rolling cloud."
+        },
+        {
+          "t": 3086,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Burst seen from above - white-out over a ground target",
+          "confidence": "high",
+          "evidence": "51:20 target circle, 51:24 dark, 51:26 pale white-out, 51:34-51:38 fireball and ring."
+        },
+        {
+          "t": 3098,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Fireball and dust ring on the ground, from the air",
+          "confidence": "high",
+          "evidence": "51:38-52:02 fireball with a dust skirt, dimming to 52:02."
+        },
+        {
+          "t": 3132,
+          "kind": "effects",
+          "take": "first",
+          "label": "Wrecked aircraft near the burst point",
+          "confidence": "medium",
+          "evidence": "52:12-52:38 broken fuselages and tail sections on the desert."
+        },
+        {
+          "t": 3208,
+          "kind": "cloud",
+          "take": "first",
+          "label": "White cloud over a dark sky",
+          "confidence": "medium",
+          "evidence": "53:28-53:32 white cloud mass, 53:52-53:54 pink-lit cloud; a bomber crosses at 53:44-53:50."
+        },
+        {
+          "t": 3590,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Burst on the horizon (window opens already at fireball stage)",
+          "confidence": "medium",
+          "evidence": "59:50 bright fireball already formed, 59:52-59:58 shrinking; onset earlier than 59:50."
+        },
+        {
+          "t": 3606,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Twin-lobed cloud, then a tall column",
+          "confidence": "high",
+          "evidence": "1:00:00-1:00:04 small cloud, 1:00:06-1:00:12 large twin-lobed cloud, 1:00:14-1:00:38 column."
+        },
+        {
+          "t": 4237,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Debris cloud erupts from the ground",
+          "confidence": "medium",
+          "evidence": "1:10:35 haze, 1:10:37 first dark puff, 1:10:49-1:11:15 large boiling debris cloud, 1:11:19-1:11:29 ground view of rolling dust."
+        }
+      ],
+      "ia_identifier": "gov.doe.0800010",
+      "runtime_s": 4595
+    },
     "greenhouse": {
       "status": "reviewed",
       "reviewed_on": "2026-12-14",
       "passes": [
         "coarse",
+        "cold-recheck",
         "fine",
         "verify"
       ],
@@ -661,12 +804,12 @@
           "evidence": "18:00-18:12 dark ships, 18:14 men at a panel, 18:30 ARMING and FIRING lamps, clocks and relay racks to 19:14."
         },
         {
-          "t": 1155,
+          "t": 1156,
           "kind": "detonation",
           "take": "first",
           "label": "Second burst - white-out",
           "confidence": "high",
-          "evidence": "19:14 clock dials, 19:16 pale orange white-out (onset between 19:14 and 19:16)."
+          "evidence": "19:15 operator, 19:16 first golden white-out frame, 19:17-19:21 glowing cloud layers (1 fps)."
         },
         {
           "t": 1164,
@@ -685,6 +828,7 @@
       "reviewed_on": "2026-12-14",
       "passes": [
         "coarse",
+        "cold-recheck",
         "fine",
         "verify"
       ],
@@ -787,12 +931,12 @@
           "evidence": "35:02-35:06 smoke and light across the structures, 35:07-35:14 orange dust, 35:15-35:21 structures through dust."
         },
         {
-          "t": 2588,
+          "t": 2585,
           "kind": "detonation",
           "take": "first",
           "label": "Troops' view - flash over the desert",
-          "confidence": "medium",
-          "evidence": "43:08-43:12 pale yellow desert horizon (window opened already pale); onset between 43:01 and 43:08."
+          "confidence": "high",
+          "evidence": "43:04 desert, 43:05 first pale yellow frame, 43:06-43:09 pale horizon (1 fps)."
         },
         {
           "t": 2593,
@@ -822,11 +966,98 @@
       "ia_identifier": "gov.doe.0800011",
       "runtime_s": 2883
     },
+    "ivy-mike": {
+      "status": "reviewed",
+      "reviewed_on": "2026-12-14",
+      "passes": [
+        "coarse",
+        "fine",
+        "verify"
+      ],
+      "notes": "Joint Task Force documentary, 63 minutes. The first 40 minutes are command briefings, instruments and animated diagrams ('LIQUID HYDROGEN', ortho/para, deuterium orbit graphics seen at 14:20-23:40). Two bursts are shown, separated by a '15 DAYS LATER' card at 48:00: the first at 40:55, the second at 54:48 after aircraft cockpit and bomb-release controls (so an air drop; the film does not name the shots on screen in the frames inspected). 56:53-57:50 replays the first burst (sea horizon, orange disc, sparking fireball, then cloud layers) and 58:00-58:48 shows graphics (stratosphere diagram, '10,000 KT' card), neither marked. An earlier informal hint put a mushroom at 56:26; contiguous 1 fps and 2 s frames show that is the second burst's cloud (55:20-56:38) and that the large orange disc at 56:54 is a replay of the first burst. Onsets checked at 1 fps; later cloud stages at 2 s.",
+      "markers": [
+        {
+          "t": 2455,
+          "kind": "detonation",
+          "take": "first",
+          "label": "First burst - orange dome rises over the sea horizon",
+          "confidence": "high",
+          "evidence": "40:52-40:54 calm sea horizon, 40:55 orange dome, 40:56-41:01 sparking fireball seen from close."
+        },
+        {
+          "t": 2478,
+          "kind": "cloud",
+          "take": "first",
+          "label": "First burst - fireball under a cloud layer",
+          "confidence": "high",
+          "evidence": "41:06-41:10 orange sea, 41:14-41:28 bright fireball under cloud."
+        },
+        {
+          "t": 2500,
+          "kind": "cloud",
+          "take": "first",
+          "label": "First burst - mushroom cap and stem rise",
+          "confidence": "high",
+          "evidence": "41:30-41:40 flat cap, 41:42-42:28 billowing cap and stem."
+        },
+        {
+          "t": 2886,
+          "kind": "countdown",
+          "take": "first",
+          "label": "Second burst - '15 days later', aircraft preparing the drop",
+          "confidence": "medium",
+          "evidence": "48:00 '15 DAYS LATER' card, 48:20-52:41 bomber crews, controls; countdown not shown."
+        },
+        {
+          "t": 3288,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Second burst - flash seen from the air",
+          "confidence": "high",
+          "evidence": "54:44-54:47 cloud tops, 54:48 pale beige white-out, 54:50-54:52 glow rising, 54:53-54:55 bright dome."
+        },
+        {
+          "t": 3308,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Second burst - fireball and flat cap above the clouds",
+          "confidence": "high",
+          "evidence": "54:58-55:06 bright layered dome, 55:08-55:20 fireball core."
+        },
+        {
+          "t": 3322,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Second burst - dark mushroom column",
+          "confidence": "high",
+          "evidence": "55:22-56:38 mushroom with stem and rolling cap from the aircraft."
+        },
+        {
+          "t": 3414,
+          "kind": "detonation",
+          "take": "replay",
+          "label": "Replay of the first burst - orange disc over the sea",
+          "confidence": "high",
+          "evidence": "56:53 sea horizon, 56:54 orange wash, 56:56-57:18 large disc; same footage as 40:52-40:55."
+        },
+        {
+          "t": 3440,
+          "kind": "cloud",
+          "take": "replay",
+          "label": "Replay - sparking fireball and cloud layers",
+          "confidence": "high",
+          "evidence": "57:20-57:26 sparking fireball, 57:28-57:46 cloud layers; matches 40:56-41:28."
+        }
+      ],
+      "ia_identifier": "gov.doe.0800012",
+      "runtime_s": 3814
+    },
     "upshot-knothole": {
       "status": "reviewed",
       "reviewed_on": "2026-12-14",
       "passes": [
         "coarse",
+        "cold-recheck",
         "fine",
         "verify"
       ],
@@ -953,12 +1184,12 @@
           "evidence": "28:40 pale frame, 28:42-28:50 dust front and a hole opening in the wall, 29:02 debris cloud; sampled at 2 s."
         },
         {
-          "t": 1842,
+          "t": 1841,
           "kind": "detonation",
           "take": "first",
           "label": "Flash over the flats - rocket trails ahead of the shock",
           "confidence": "medium",
-          "evidence": "30:40-30:42 dark, 30:44-30:54 orange glow with writhing white trails; sampled at 2 s."
+          "evidence": "30:39 desert, 30:40 black, 30:41 orange glow at the top edge, 30:42-30:43 dim, 30:44 bright glow with trails (1 fps)."
         },
         {
           "t": 1982,
@@ -1221,10 +1452,11 @@
       "reviewed_on": "2026-12-14",
       "passes": [
         "coarse",
+        "cold-recheck",
         "fine",
         "verify"
       ],
-      "notes": "Military-effects film for Operation Teapot (Lookout Mountain Laboratory), 31 minutes. Swept at 10 s; onsets of the main bursts at 2 s (+/-1 s), others by a conservative 10 s rule: marker = first tile showing the event minus 8 s (medium). An 'ESS SHOT UNDERGROUND' slate is at 02:20; its plume appears briefly at 02:10 as a preview and in full at 07:14 (an earth plume, no flash). 21:50-22:08 is an animated diagram of incident and reflected shock waves (a Mach stem), not footage. Shot identities are not given for the other bursts. 28:52-30:22 shows ring clouds under a 'WASP PRIME / HIGH ALTITUDE' graphic. 16:21 is a flash-lit hut; 17:31 shows people watching a cloud. 25:52 is a very bright point in the sky (medium).",
+      "notes": "Military-effects film for Operation Teapot (Lookout Mountain Laboratory), 31 minutes. Swept at 10 s; onsets of the main bursts at 2 s (+/-1 s), the burst onsets at 16:17, 25:48 and 28:36 were pinned at 1 fps after a spot-check; other medium markers use a conservative 10 s rule (marker = first tile showing the event minus 8 s, so they may land up to 8 s early). An 'ESS SHOT UNDERGROUND' slate is at 02:20; its plume appears briefly at 02:10 as a preview and in full at 07:14 (an earth plume, no flash). 21:50-22:08 is an animated diagram of incident and reflected shock waves (a Mach stem), not footage. Shot identities are not given for the other bursts. 28:52-30:22 shows ring clouds under a 'WASP PRIME / HIGH ALTITUDE' graphic. 16:21 is a flash-lit hut; 17:31 shows people watching a cloud. 25:52 is a very bright point in the sky (medium).",
       "markers": [
         {
           "t": 122,
@@ -1275,12 +1507,12 @@
           "evidence": "12:14 fireball and ground cloud, 12:16-12:24 stem and cap, 12:26-12:32 trucks."
         },
         {
-          "t": 973,
+          "t": 977,
           "kind": "detonation",
           "take": "first",
           "label": "Flash lights a hut",
-          "confidence": "medium",
-          "evidence": "16:11 hut in daylight, 16:21 orange glare on the hut; sampled at 10 s."
+          "confidence": "high",
+          "evidence": "16:14-16:16 truck and workers, 16:17 first pale frame, 16:18-16:21 orange glare on the hut, 16:22-16:26 dust (1 fps)."
         },
         {
           "t": 1043,
@@ -1339,36 +1571,36 @@
           "evidence": "22:12-22:24 fireball with light rays, 22:26 sign at the site entrance; sampled at 2 s."
         },
         {
-          "t": 1544,
+          "t": 1548,
           "kind": "detonation",
           "take": "first",
-          "label": "High-altitude burst - bright point in the sky",
-          "confidence": "medium",
-          "evidence": "25:42 trucks, 25:52 bright point in a pale sky; sampled at 10 s."
+          "label": "Burst - white-out, then a bright point in the sky",
+          "confidence": "high",
+          "evidence": "25:46-25:47 crew handling a cart, 25:48 white-out, 25:52 bright point, 25:53-25:55 growing (1 fps)."
         },
         {
-          "t": 1554,
+          "t": 1556,
           "kind": "cloud",
           "take": "first",
-          "label": "High-altitude burst - small cloud with a ring",
+          "label": "Burst - small cloud with a ring forms",
           "confidence": "medium",
-          "evidence": "26:02 small white cloud with a ring at the base; sampled at 10 s."
+          "evidence": "25:56-25:59 small white cloud rising on a stem (1 fps)."
         },
         {
-          "t": 1722,
+          "t": 1716,
           "kind": "detonation",
           "take": "first",
-          "label": "Burst - pale frame, then ring cloud",
-          "confidence": "medium",
-          "evidence": "28:32 office, 28:42 pale frame, 28:52 ring cloud; sampled at 10 s."
+          "label": "Burst - white-out, then a bright point over the haze",
+          "confidence": "high",
+          "evidence": "28:32-28:35 cockpit crew, 28:36 white-out, 28:43-28:50 bright point fading (1 fps)."
         },
         {
-          "t": 1732,
+          "t": 1731,
           "kind": "cloud",
           "take": "first",
-          "label": "Ring cloud in the sky",
+          "label": "Ring cloud forms in the sky",
           "confidence": "medium",
-          "evidence": "28:52-29:02 white ring in a pale sky, then a 'WASP PRIME HIGH ALTITUDE' graphic."
+          "evidence": "28:51-28:53 bright ring cloud (1 fps)."
         },
         {
           "t": 1814,
@@ -1905,6 +2137,193 @@
       ],
       "ia_identifier": "0707_Atomic_Bomb_Blast_Effects",
       "runtime_s": 511
+    },
+    "starfish-prime": {
+      "status": "needs_human",
+      "reviewed_on": "2026-12-14",
+      "passes": [
+        "coarse",
+        "fine"
+      ],
+      "notes": "Despite the catalogue title this 70-minute reel is a Defense Atomic Support Agency instrumentation film for the Fish Bowl high-altitude series (FISH BOWL title card 07:15; EG&G credits). It is introduced by slates: STAR FISH SAMOA (07:30, repeated 09:00), STAR FISH TONGATAPU (12:00), BLUE GILL (36:15 and 50:45), TIGHT ROPE (40:30), KING FISH (63:30 and 65:45) and CHECK MATE (67:30). The footage is high-altitude bursts seen by many instrument cameras: bright glows, expanding rings and saturated frames, with no ground reference, so cloud-shape descriptions do not apply and what each clip shows could not be confirmed. Only 07:20-09:18, 14:50-17:08 and 40:30-42:28 were examined at 2 s; everything else was seen at 15 s only, so those markers follow the conservative rule (first tile showing the event minus 8 s) and may be late by up to 15 s. 04:15-06:30 shows a rocket launch with a bright flame (not a nuclear event) and is not marked. The slate sections of the film are better presented as chapters than as a list of detonation timestamps; a person should check these against the slates before they are shown on the page.",
+      "markers": [
+        {
+          "t": 460,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Star Fish (Samoa) - burst glow low in a dark sky",
+          "confidence": "medium",
+          "evidence": "07:30-07:36 'STAR FISH SAMOA' slate, 07:38 grey frame, 07:40 bright streak, 08:08-08:16 small bright core with red rim, 08:18-08:40 large bright cloud mass."
+        },
+        {
+          "t": 548,
+          "kind": "detonation",
+          "take": "replay",
+          "label": "Star Fish (Samoa) - same clip shown again after a second slate",
+          "confidence": "medium",
+          "evidence": "09:00-09:04 'STAR FISH SAMOA' slate, 09:08 pale frame, 09:10-09:18 bright mass."
+        },
+        {
+          "t": 908,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Burst seen through a filter - cyan flash with a dark pattern",
+          "confidence": "medium",
+          "evidence": "14:50-15:06 empty grey frames and EG&G logo, 15:08 cyan-white flash, 15:10-15:16 pale with a dark filament pattern."
+        },
+        {
+          "t": 930,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Expanding blue-white ring of debris",
+          "confidence": "medium",
+          "evidence": "15:30 bright flash, 15:32-15:36 ring forms, 15:38-16:00 ring of bright droplets expanding, fading by 17:00."
+        },
+        {
+          "t": 2182,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Blue Gill - bright sphere",
+          "confidence": "medium",
+          "evidence": "36:15 'BLUE GILL' slate, 36:30 bright sphere; sampled at 15 s."
+        },
+        {
+          "t": 2434,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Tight Rope - orange field with a dark disc, then white-out",
+          "confidence": "medium",
+          "evidence": "40:30 'TIGHT ROPE' slate, 40:32 black, 40:34 orange field with a dark disc, 41:18-41:34 ring in white-out, fading to white by 42:28."
+        },
+        {
+          "t": 3052,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Blue Gill - red disc on pale ground",
+          "confidence": "medium",
+          "evidence": "50:45 second 'BLUE GILL' slate, 51:00 red-orange disc; sampled at 15 s."
+        },
+        {
+          "t": 3817,
+          "kind": "detonation",
+          "take": "first",
+          "label": "King Fish - bright point",
+          "confidence": "medium",
+          "evidence": "63:30 'KING FISH' slate, 63:45 bright dot; sampled at 15 s."
+        },
+        {
+          "t": 3952,
+          "kind": "detonation",
+          "take": "first",
+          "label": "King Fish - bright sphere, second sequence",
+          "confidence": "medium",
+          "evidence": "65:45 second 'KING FISH' slate, 66:00-66:30 sphere growing; sampled at 15 s."
+        },
+        {
+          "t": 4057,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Check Mate - bright cloud",
+          "confidence": "medium",
+          "evidence": "67:30 'CHECK MATE' slate, 67:45 bright cloud in a dark sky; sampled at 15 s."
+        }
+      ],
+      "ia_identifier": "StarfishPrimeInterimReportByCommanderJTF8",
+      "runtime_s": 4171
+    },
+    "atomic-explosion-five-bombs": {
+      "status": "reviewed",
+      "reviewed_on": "2026-12-14",
+      "passes": [
+        "coarse",
+        "fine",
+        "verify"
+      ],
+      "notes": "Despite the title this 62-minute reel (catalogue: 'Reels 13-18') is Operation Crossroads effects material: damaged and sunk target ships, test animals, hull plates, radar scopes, camera data, and Baker burst footage from several cameras. No Able airburst or fireball is shown in the frames inspected. Baker appears three times: 21:31, 34:06-35:48 (with aerial dome views) and 41:00-41:58 (preceded by a 'BAKER DAY BLAST SINKS BATTLESHIP AND CARRIER - SARATOGA AND ARKANSAS SINK' newspaper graphic), plus a distant column at 53:08. The first 20 minutes and 42:00-52:00 are target-ship damage and instrument footage seen at 15 s only. Burst onsets were examined at 2 s; effects markers use the conservative 15 s rule (first tile showing the event minus 8 s) and are medium. The reel also shows animals from the test fleet (sheep, pigs) being examined at 16:01-20:00; this is the only place in the archive where the film shows animal test subjects.",
+      "markers": [
+        {
+          "t": 142,
+          "kind": "effects",
+          "take": "first",
+          "label": "Damaged and capsized target ships in the lagoon",
+          "confidence": "medium",
+          "evidence": "02:30 capsized ship with stern raised, 03:15-09:46 deck damage, wrecked turrets and listing hulls; sampled at 15 s."
+        },
+        {
+          "t": 923,
+          "kind": "effects",
+          "take": "first",
+          "label": "Test animals aboard the target fleet are examined",
+          "confidence": "medium",
+          "evidence": "15:31 animal cages, 16:01-20:00 sheep and pigs being examined and recorded; sampled at 15 s."
+        },
+        {
+          "t": 1291,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Baker - burst at the waterline, seen from a distance",
+          "confidence": "high",
+          "evidence": "21:05-21:13 black, 21:15-21:23 crew on a deck, 21:25 pale frame, 21:27-21:29 lagoon, 21:31 burst at the waterline, 21:33-21:39 column rising."
+        },
+        {
+          "t": 2048,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Baker - white-out, then the column erupts",
+          "confidence": "medium",
+          "evidence": "34:04 observer, 34:06 single frame of the column, 34:08 pale white-out, 34:14 column and spray."
+        },
+        {
+          "t": 2054,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Baker - spray column and base surge",
+          "confidence": "high",
+          "evidence": "34:14-34:26 white column and surge at the base, 34:28-34:32 cloud base."
+        },
+        {
+          "t": 2074,
+          "kind": "cloud",
+          "take": "alt-angle",
+          "label": "Baker - aerial view of the dome and ring",
+          "confidence": "high",
+          "evidence": "34:34-34:40 dome above the clouds, 34:56-35:04 dome with a flat ring."
+        },
+        {
+          "t": 2460,
+          "kind": "detonation",
+          "take": "replay",
+          "label": "Baker - white splash disc on the water, close view",
+          "confidence": "high",
+          "evidence": "40:50-40:56 newspaper graphic, 40:58 dark water, 41:00 white splash disc, 41:02-41:16 spreading ring."
+        },
+        {
+          "t": 2478,
+          "kind": "shockwave",
+          "take": "replay",
+          "label": "Baker - base surge spreads across the lagoon around a ship",
+          "confidence": "medium",
+          "evidence": "41:18-41:40 white surge fills the frame with a ship inside it."
+        },
+        {
+          "t": 2504,
+          "kind": "cloud",
+          "take": "replay",
+          "label": "Baker - dome of spray rises again",
+          "confidence": "medium",
+          "evidence": "41:42 small white shape, 41:44-41:56 dome of spray and debris."
+        },
+        {
+          "t": 3188,
+          "kind": "cloud",
+          "take": "alt-angle",
+          "label": "Baker - distant column on the horizon",
+          "confidence": "medium",
+          "evidence": "53:06 dark lagoon, 53:08 white dome on the horizon, 53:14-53:26 broad column; the flash is not shown."
+        }
+      ],
+      "ia_identifier": "AtomicExplosionTheStoryOfFiveAtomicBombs",
+      "runtime_s": 3724
     }
   }
 }
