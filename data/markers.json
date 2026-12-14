@@ -72,6 +72,250 @@
       "ia_identifier": "gov.doe.0800001",
       "runtime_s": 721
     },
+    "crossroads-able": {
+      "status": "reviewed",
+      "reviewed_on": "2026-12-14",
+      "passes": [
+        "coarse",
+        "fine",
+        "verify"
+      ],
+      "notes": "Joint Task Force One report covering both Crossroads tests. Able (airburst, 1 July 1946) is at 09:54 with other camera positions at 10:34, 11:08, 11:40-14:56, 15:20 and 16:28-17:08; the 'TEST BAKER 25 JULY 1946' slate is at 27:28 and the underwater burst at 27:50, with a second account from 35:20 (observers, then the column, spray, a white mist wall across the lagoon, a capsized hull at 39:04). Baker is a water column and condensation ring, not a flash. Effects blocks (19:00-26:30 damaged and burning target ships after Able; 29:00-32:00 overturned and damaged ships after Baker) were seen only at 60 s thumbnails. The sampling steps were 2 s (Able onset, Baker onset) and 4 s (aftermath and second Baker account); the 4 s markers are +/-2 s. Able's later angles at 15:20-17:08 are interpreted as further cameras on the same burst; the 16:36 white spray at the water line may be the blast wave striking the lagoon (medium).",
+      "markers": [
+        {
+          "t": 594,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Able - flash",
+          "confidence": "high",
+          "evidence": "09:50 B-29, 09:52 black, 09:54 white-out, 09:56 fireball over the fleet."
+        },
+        {
+          "t": 596,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Able - fireball dome over the target fleet",
+          "confidence": "high",
+          "evidence": "09:56-09:58 dome with a shock disc, 10:00-10:08 column forming."
+        },
+        {
+          "t": 634,
+          "kind": "detonation",
+          "take": "alt-angle",
+          "label": "Able - second camera, white-out",
+          "confidence": "high",
+          "evidence": "10:32 distant column, 10:34 white-out, 10:36 fireball with ring."
+        },
+        {
+          "t": 636,
+          "kind": "cloud",
+          "take": "alt-angle",
+          "label": "Able - dome with spray ring at the base",
+          "confidence": "high",
+          "evidence": "10:36-10:44 dome and ring, 10:46-10:52 cloud, 10:54-11:06 shrinking column."
+        },
+        {
+          "t": 668,
+          "kind": "detonation",
+          "take": "alt-angle",
+          "label": "Able - third camera, pale frame",
+          "confidence": "medium",
+          "evidence": "11:06 dark column, 11:08 pale frame, 11:10-11:16 aerial dome and ring over the atoll."
+        },
+        {
+          "t": 672,
+          "kind": "cloud",
+          "take": "alt-angle",
+          "label": "Able - dome and ring seen from the air",
+          "confidence": "medium",
+          "evidence": "11:12-11:18 aerial dome, ring and cloud."
+        },
+        {
+          "t": 704,
+          "kind": "cloud",
+          "take": "alt-angle",
+          "label": "Able - column and cap seen from aircraft",
+          "confidence": "medium",
+          "evidence": "11:44-14:56 column rising over the lagoon from several aerial positions; sampled at 4 s."
+        },
+        {
+          "t": 920,
+          "kind": "detonation",
+          "take": "alt-angle",
+          "label": "Able - beach camera, white-out then dome",
+          "confidence": "medium",
+          "evidence": "15:16 dark, 15:20 pale frame, 15:24 dome on the horizon; sampled at 4 s."
+        },
+        {
+          "t": 1000,
+          "kind": "cloud",
+          "take": "alt-angle",
+          "label": "Able - dark column over the lagoon from shore",
+          "confidence": "medium",
+          "evidence": "16:28-16:32 pale frames, 16:36 white spray at the water line, 16:40-17:04 dark column."
+        },
+        {
+          "t": 1140,
+          "kind": "effects",
+          "take": "first",
+          "label": "Target ships burning and damaged after Able",
+          "confidence": "medium",
+          "evidence": "19:00 burning ship, 20:00-26:00 damaged battleships and carrier at 60 s thumbnails."
+        },
+        {
+          "t": 1670,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Baker - underwater burst, flash",
+          "confidence": "high",
+          "evidence": "27:28-27:32 'TEST BAKER 25 JULY 1946' slate, 27:48 black, 27:50 white-out."
+        },
+        {
+          "t": 1674,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Baker - water column and condensation ring",
+          "confidence": "high",
+          "evidence": "27:52-27:54 fireball and flat disc, 27:56-28:00 dome, 28:02-28:22 dispersing."
+        },
+        {
+          "t": 1740,
+          "kind": "effects",
+          "take": "first",
+          "label": "Target ships after Baker - capsized and damaged",
+          "confidence": "medium",
+          "evidence": "29:00-32:00 overturned and damaged hulls at 60 s thumbnails."
+        },
+        {
+          "t": 2136,
+          "kind": "cloud",
+          "take": "alt-angle",
+          "label": "Baker - column and cloud seen from the air",
+          "confidence": "high",
+          "evidence": "35:20-35:32 observers with binoculars, 35:36-36:24 dense column and cloud."
+        },
+        {
+          "t": 2196,
+          "kind": "detonation",
+          "take": "alt-angle",
+          "label": "Baker - white burst at the water line",
+          "confidence": "medium",
+          "evidence": "36:32 pale sea, 36:36 white burst at the base; sampled at 4 s."
+        },
+        {
+          "t": 2200,
+          "kind": "cloud",
+          "take": "alt-angle",
+          "label": "Baker - spray column and cloud rise",
+          "confidence": "high",
+          "evidence": "36:40-37:12 white spray column and cloud over the lagoon."
+        },
+        {
+          "t": 2244,
+          "kind": "shockwave",
+          "take": "first",
+          "label": "White mist wall spreads across the lagoon",
+          "confidence": "medium",
+          "evidence": "37:16-37:56 palms and a band at the horizon, 38:00-38:28 mist wall fills the frame."
+        },
+        {
+          "t": 2344,
+          "kind": "effects",
+          "take": "first",
+          "label": "Capsized hull in the lagoon",
+          "confidence": "medium",
+          "evidence": "38:56 aerial of spray, 39:04 overturned hull on the water; sampled at 4 s."
+        }
+      ],
+      "ia_identifier": "gov.doe.0800002",
+      "runtime_s": 2552
+    },
+    "sandstone-general": {
+      "status": "reviewed",
+      "reviewed_on": "2026-12-14",
+      "passes": [
+        "coarse",
+        "fine",
+        "verify"
+      ],
+      "notes": "Narrated overview of Operation Sandstone (Carey Wilson; Joint Task Force Seven credits at 19:20; 'The End' 19:58). Four burst sequences appear between 13:54 and 19:16 without day slates, so none are named; whether they are three shots plus a replay cannot be settled from the footage. The flash signature in these prints is: black or dark frame, then a pale beige/orange white-out frame, then a dome. The 13:54 sequence is the least certain (white-out, then lit observers, then cut-aways), so medium. A black column over the lagoon at 02:52-02:56 with men watching from the beach looks like a small conventional blast and is not marked. 16:27-16:31 may be sunrise rather than a fireball (medium).",
+      "markers": [
+        {
+          "t": 834,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Flash seen at night - observers on deck lit",
+          "confidence": "medium",
+          "evidence": "13:50-13:53 black, 13:54 pale white-out, 13:56-13:59 crowd on a ship deck, 14:02-14:07 lit structures and tower."
+        },
+        {
+          "t": 853,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Fiery cloud and curved trail against the dawn sky",
+          "confidence": "medium",
+          "evidence": "14:10-14:12 sunrise over water, 14:13-14:14 bright fiery cloud, 14:15-14:20 curved cloud trail."
+        },
+        {
+          "t": 987,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Glow at the horizon",
+          "confidence": "medium",
+          "evidence": "16:24-16:26 black, 16:27 orange horizon glow, 16:31 bright disc; could be sunrise."
+        },
+        {
+          "t": 995,
+          "kind": "shockwave",
+          "take": "first",
+          "label": "White blast front spreads along the lagoon horizon",
+          "confidence": "medium",
+          "evidence": "16:32 bright white burst at the left edge, 16:35-16:41 white wall advancing across the horizon."
+        },
+        {
+          "t": 1002,
+          "kind": "detonation",
+          "take": "alt-angle",
+          "label": "Orange white-out, second camera",
+          "confidence": "high",
+          "evidence": "16:41 lagoon, 16:42-16:45 full-frame orange wash, 16:47 starburst fireball."
+        },
+        {
+          "t": 1010,
+          "kind": "cloud",
+          "take": "alt-angle",
+          "label": "Fireball dome rising",
+          "confidence": "high",
+          "evidence": "16:49 ring around the fireball, 16:50-17:00 bright dome, 17:02-17:10 shrinking core."
+        },
+        {
+          "t": 1031,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Next burst - lit horizon and water",
+          "confidence": "medium",
+          "evidence": "17:10 dark residual glow, 17:11 sudden orange scene with reflection on the water."
+        },
+        {
+          "t": 1034,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Fireball with flat ring cloud",
+          "confidence": "high",
+          "evidence": "17:14-17:18 bright fireball with a flat ring, 17:20-17:26 cloud, shrinking by 17:46."
+        },
+        {
+          "t": 1067,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Dome and ring cloud, cut in at the dome stage",
+          "confidence": "medium",
+          "evidence": "17:46 dark residual core, 17:47 large bright dome already formed, 18:00-18:28 ringed cloud, glow until 19:16."
+        }
+      ],
+      "ia_identifier": "gov.doe.0800003",
+      "runtime_s": 1231
+    },
     "sandstone-navy": {
       "status": "reviewed",
       "reviewed_on": "2026-12-14",
@@ -373,6 +617,248 @@
       ],
       "ia_identifier": "gov.doe.0800004",
       "runtime_s": 991
+    },
+    "greenhouse": {
+      "status": "reviewed",
+      "reviewed_on": "2026-12-14",
+      "passes": [
+        "coarse",
+        "fine",
+        "verify"
+      ],
+      "notes": "Roughly the first 11 minutes are narrative and landscapes (seen at 60 s only); 11:30-13:20 is night aircraft preparation. Two bursts: a dawn shot at 13:22 and one at 19:16 after a firing-control sequence. The film is catalogued as Dog/Easy/George/Item but shows no slates, so the shots are not named. The firing room has no on-screen count; 'ARMING' and 'FIRING' lamps are lit at 18:30. 13:33-13:46 shows orange-lit buildings after the first burst; 14:00-14:12 a dust and fire front (interpreted as the blast wave arriving, medium).",
+      "markers": [
+        {
+          "t": 802,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Dawn burst - white-out",
+          "confidence": "high",
+          "evidence": "13:19-13:21 pilot in a mask, 13:22 pale yellow-green white-out, 13:23-13:27 lit sky."
+        },
+        {
+          "t": 808,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Fireball rises under the cloud deck",
+          "confidence": "high",
+          "evidence": "13:28 orange fireball at the horizon, 13:30-13:32 fireball with a mushroom cap."
+        },
+        {
+          "t": 840,
+          "kind": "shockwave",
+          "take": "first",
+          "label": "Blast wave and dust cloud sweep the island",
+          "confidence": "medium",
+          "evidence": "13:54-13:58 orange-lit silhouetted structures, 14:00-14:12 dense dust cloud with flares, clearing by 14:20; sampled at 2 s."
+        },
+        {
+          "t": 1094,
+          "kind": "countdown",
+          "take": "first",
+          "label": "Firing room - final minutes before the second shot",
+          "confidence": "medium",
+          "evidence": "18:00-18:12 dark ships, 18:14 men at a panel, 18:30 ARMING and FIRING lamps, clocks and relay racks to 19:14."
+        },
+        {
+          "t": 1155,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Second burst - white-out",
+          "confidence": "high",
+          "evidence": "19:14 clock dials, 19:16 pale orange white-out (onset between 19:14 and 19:16)."
+        },
+        {
+          "t": 1164,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Second burst - fireball and cloud",
+          "confidence": "high",
+          "evidence": "19:20-19:22 glow under clouds, 19:24 fireball with cap, 19:26-19:44 bursting mass shrinking."
+        }
+      ],
+      "ia_identifier": "gov.doe.0800009",
+      "runtime_s": 1351
+    },
+    "castle": {
+      "status": "reviewed",
+      "reviewed_on": "2026-12-14",
+      "passes": [
+        "coarse",
+        "fine",
+        "verify"
+      ],
+      "notes": "Seven burst sequences with no day slates or shot names, so none are labelled with a shot name; the catalogue lists Bravo, Romeo, Koon, Union, Yankee and Nectar but the footage cannot be matched to them from the images alone. Non-burst blocks: 05:56-06:42 a general at a briefing board with an 'acceptable fallout' chart; 06:44-07:00 island huts and a boat; 14:34 a boat on open water before the second burst; 15:34-15:46 a general at a lectern. 20:15-20:30 is an orange horizon glow that may be sunrise or a distant burst: not marked. Burst onsets are visible as a pale or orange white-out frame; sheets were sampled at 2 s (+/-1 s) except the end of the film at 1 fps.",
+      "markers": [
+        {
+          "t": 296,
+          "kind": "detonation",
+          "take": "first",
+          "label": "First burst - white-out",
+          "confidence": "high",
+          "evidence": "04:52 dark tower, 04:54 red sky, 04:56 pale orange white-out."
+        },
+        {
+          "t": 298,
+          "kind": "cloud",
+          "take": "first",
+          "label": "First burst - orange dome and mushroom",
+          "confidence": "high",
+          "evidence": "04:58-05:36 dome growing, 05:38-05:48 stem and cap, dissolving 05:50-05:54."
+        },
+        {
+          "t": 652,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Second burst - flash lights the sea",
+          "confidence": "medium",
+          "evidence": "10:50 boats, 10:52 orange sea horizon, 10:54 pale white-out."
+        },
+        {
+          "t": 660,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Second burst - dome rises, fireball below",
+          "confidence": "high",
+          "evidence": "11:00-11:10 yellow dome and cap, 11:12-11:20 fireball shrinking."
+        },
+        {
+          "t": 878,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Third burst - long white-out",
+          "confidence": "high",
+          "evidence": "14:34 boat, 14:36 dark, 14:38-14:48 pale yellow-green frame, 14:56 orange sky."
+        },
+        {
+          "t": 898,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Third burst - ringed mushroom cap",
+          "confidence": "high",
+          "evidence": "14:58-15:10 cap with flat rings, shrinking to bursting points by 15:30."
+        },
+        {
+          "t": 970,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Fourth burst - fireball at the horizon",
+          "confidence": "medium",
+          "evidence": "16:08 dark, 16:10 orange disc at the horizon, 16:12-16:14 pale frames."
+        },
+        {
+          "t": 976,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Fourth burst - multi-ring mushroom cloud",
+          "confidence": "high",
+          "evidence": "16:16-16:44 mushroom with several flat rings, shrinking 16:46-16:52."
+        },
+        {
+          "t": 1014,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Fifth burst - bright flash at the horizon",
+          "confidence": "medium",
+          "evidence": "16:52 dark, 16:54 bright yellow-white flash at left, 16:56-17:12 hazy pale-orange sky."
+        },
+        {
+          "t": 1076,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Sixth burst - white-out",
+          "confidence": "high",
+          "evidence": "17:40-17:54 black, 17:56 pale frame, 17:58 fireball under clouds."
+        },
+        {
+          "t": 1078,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Sixth burst - fireball, mushroom and ring cloud",
+          "confidence": "high",
+          "evidence": "17:58-18:08 fireball, 18:30-18:36 mushroom with stem, 18:48-19:06 ringed cloud."
+        },
+        {
+          "t": 1118,
+          "kind": "detonation",
+          "take": "alt-angle",
+          "label": "Sixth burst - second camera, pale white-out",
+          "confidence": "medium",
+          "evidence": "18:36 mushroom, 18:38 pale green frame, 18:40-18:46 yellow mushroom."
+        }
+      ],
+      "ia_identifier": "gov.doe.0800013",
+      "runtime_s": 1261
+    },
+    "wigwam": {
+      "status": "reviewed",
+      "reviewed_on": "2026-12-14",
+      "passes": [
+        "coarse",
+        "fine",
+        "verify"
+      ],
+      "notes": "Deep underwater test, 14 May 1955 (Lookout Mountain Laboratory film). The burst is never a flash: a thin bright ellipse on the dark sea horizon, then a white spray dome and a white spray wall. The same visual sequence appears three times: an opening preview (01:41), the full account (21:40) and a closing replay (35:52, followed by 'THE END'). The preview and the closing replay are marked replay; shared framing suggests the same footage but that is not certain. 02:12-02:25 shows spray over small boats and 02:26 onward ships. Animated diagrams (33:00) and the speaker at 35:35 are not burst footage. Floating hulls at 23:32-24:28 are interpreted as target hulls (medium).",
+      "markers": [
+        {
+          "t": 101,
+          "kind": "detonation",
+          "take": "replay",
+          "label": "Opening preview - bright disc on the sea horizon",
+          "confidence": "medium",
+          "evidence": "01:40 dark sea, 01:41 thin bright ellipse, 01:42-01:50 widening white band, 01:51-01:54 spray wall."
+        },
+        {
+          "t": 1300,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Bright ellipse appears on the sea horizon",
+          "confidence": "high",
+          "evidence": "21:34-21:36 operator with headphones, 21:38 dark horizon, 21:40 bright ellipse, steady to 22:14."
+        },
+        {
+          "t": 1336,
+          "kind": "cloud",
+          "take": "first",
+          "label": "White dome and spray mass seen from above",
+          "confidence": "high",
+          "evidence": "22:16-22:38 large white dome with a dark centre over the sea."
+        },
+        {
+          "t": 1360,
+          "kind": "shockwave",
+          "take": "first",
+          "label": "White spray wall rises along the horizon",
+          "confidence": "medium",
+          "evidence": "22:40-23:02 low horizon band growing into a tall wall of spray."
+        },
+        {
+          "t": 1390,
+          "kind": "cloud",
+          "take": "alt-angle",
+          "label": "Plume and spray cloud from a lower position",
+          "confidence": "medium",
+          "evidence": "23:04-23:28 plume at the horizon spreading into a cloud bank."
+        },
+        {
+          "t": 1412,
+          "kind": "effects",
+          "take": "first",
+          "label": "Target hulls awash beside the spray wall",
+          "confidence": "medium",
+          "evidence": "23:32-24:04 floating hull sections with the spray wall behind, 24:24-24:28 close view."
+        },
+        {
+          "t": 2150,
+          "kind": "detonation",
+          "take": "replay",
+          "label": "Closing replay - bright disc on the horizon",
+          "confidence": "medium",
+          "evidence": "35:48 speaker, 35:50 faint line, 35:52-36:10 bright ellipse, 36:12 'THE END'."
+        }
+      ],
+      "ia_identifier": "gov.doe.0800018",
+      "runtime_s": 2222
     }
   }
 }
