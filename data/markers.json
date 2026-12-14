@@ -680,6 +680,432 @@
       "ia_identifier": "gov.doe.0800009",
       "runtime_s": 1351
     },
+    "tumbler-snapper": {
+      "status": "reviewed",
+      "reviewed_on": "2026-12-14",
+      "passes": [
+        "coarse",
+        "fine",
+        "verify"
+      ],
+      "notes": "Lookout Mountain Laboratory film for the Armed Forces Special Weapons Project, 48 minutes. About half is explanation (animated 'LIGHT / BLAST / HEAT' graphics 10:00-15:30, instrument sites, aircraft and troops). The whole film was swept at 10 s, then each burst at 1 fps. Seven burst sequences; shots are not named and several appear to be filmed with rocket smoke trails (thin white vertical lines) to show the shock front. 06:25-06:50 is a multi-panel montage. 47:51-48:01 is a reel-change leader with a cloud overlay, not marked. The 43:08 onset begins mid-flash (the window opened already pale), so that marker is medium.",
+      "markers": [
+        {
+          "t": 385,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Multi-panel montage of a burst from several cameras",
+          "confidence": "high",
+          "evidence": "06:07-06:23 dark sky with bright glare behind a tower, 06:24 black, 06:25 first fireball panel, 06:31-06:49 several panels, 06:50 aircraft with cloud behind."
+        },
+        {
+          "t": 392,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Mushroom cloud in the montage",
+          "confidence": "medium",
+          "evidence": "06:32-06:49 lower-left panel shows a stem and cap growing."
+        },
+        {
+          "t": 831,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Close view of the fireball on the desert floor",
+          "confidence": "high",
+          "evidence": "13:46-13:49 tank, 13:50 pale cut, 13:51 bright dome from above, 13:53-14:12 fireball and ejected debris."
+        },
+        {
+          "t": 1289,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Air burst - white-out, then fireball through rocket trails",
+          "confidence": "high",
+          "evidence": "21:20-21:23 bomber underside, 21:24-21:28 desert with trails, 21:29-21:30 pale yellow frame, 21:31 bright fireball."
+        },
+        {
+          "t": 1294,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Air burst - orange fireball and black cloud",
+          "confidence": "high",
+          "evidence": "21:34 orange fireball, 21:35-21:42 dark billowing cloud, 21:43 column."
+        },
+        {
+          "t": 1441,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Burst - long white-out",
+          "confidence": "high",
+          "evidence": "23:54-24:00 ground, 24:01-24:06 pale yellow-green frames with trails."
+        },
+        {
+          "t": 1447,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Fireball grows, then dark dust cloud",
+          "confidence": "high",
+          "evidence": "24:07 white mass, 24:09-24:23 growing fireball, 24:24-24:31 dark cloud with bright top."
+        },
+        {
+          "t": 1500,
+          "kind": "cloud",
+          "take": "alt-angle",
+          "label": "Cloud top seen close from an aircraft",
+          "confidence": "medium",
+          "evidence": "25:00-25:13 billowing cloud mass filling the frame, 25:14-25:23 jet alongside."
+        },
+        {
+          "t": 1526,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Burst - orange white-out through rocket trails",
+          "confidence": "high",
+          "evidence": "25:24-25:25 landscape with trails, 25:26 orange flare, 25:27-25:39 pale frames."
+        },
+        {
+          "t": 1540,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Stemmed mushroom rises",
+          "confidence": "high",
+          "evidence": "25:37 first column, 25:40 fireball on a stem, 25:44-25:59 cap and stem."
+        },
+        {
+          "t": 2097,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Flash over rows of test structures",
+          "confidence": "high",
+          "evidence": "34:48-34:56 structures in daylight, 34:57 sudden bright frame, 35:00-35:01 pale white-out."
+        },
+        {
+          "t": 2102,
+          "kind": "shockwave",
+          "take": "first",
+          "label": "Blast wave and dust cloud engulf the test structures",
+          "confidence": "high",
+          "evidence": "35:02-35:06 smoke and light across the structures, 35:07-35:14 orange dust, 35:15-35:21 structures through dust."
+        },
+        {
+          "t": 2588,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Troops' view - flash over the desert",
+          "confidence": "medium",
+          "evidence": "43:08-43:12 pale yellow desert horizon (window opened already pale); onset between 43:01 and 43:08."
+        },
+        {
+          "t": 2593,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Troops' view - mushroom cloud rises",
+          "confidence": "high",
+          "evidence": "43:13-43:20 bright cloud on a stem with rocket trails."
+        },
+        {
+          "t": 2603,
+          "kind": "shockwave",
+          "take": "first",
+          "label": "Dust wave crosses the desert toward the troops",
+          "confidence": "high",
+          "evidence": "43:23-43:28 low dust front advancing, 43:29-43:31 dust over the trench."
+        },
+        {
+          "t": 2623,
+          "kind": "cloud",
+          "take": "alt-angle",
+          "label": "Mushroom cap, close view",
+          "confidence": "high",
+          "evidence": "43:43-43:57 pink-lit cap with stem."
+        }
+      ],
+      "ia_identifier": "gov.doe.0800011",
+      "runtime_s": 2883
+    },
+    "upshot-knothole": {
+      "status": "reviewed",
+      "reviewed_on": "2026-12-14",
+      "passes": [
+        "coarse",
+        "fine",
+        "verify"
+      ],
+      "notes": "Lookout Mountain Laboratory overview of Operation Upshot-Knothole (military effects), 36 minutes. Swept at 10 s over the whole film, then bursts at 1 fps and effects at 2 s. No shot names or slates; shots are described by what is shown. 05:00-05:07 white frame and orange mushroom icons are graphics, not footage; the real burst footage starts at 05:13 already blown out (so the onset is mid-flash). 07:20-07:25 shows a sparking fireball dissolving into a desert scene (medium). 20:51-21:15 is a dust-lit fireball followed by a large black smoke cloud; the smoke source is not identified. 18:36-18:46 shows orange fire and flying debris with no context and is not marked. Several effects blocks were sampled only at 2 s (+/-1 s).",
+      "markers": [
+        {
+          "t": 313,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Air burst - fireball against the sky (footage starts mid-flash)",
+          "confidence": "high",
+          "evidence": "05:00-05:07 graphic, 05:09-05:12 narrator, 05:13-05:15 blown-out white, 05:16-05:27 shrinking fireball disc."
+        },
+        {
+          "t": 328,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Air burst - cloud ball, then torus",
+          "confidence": "high",
+          "evidence": "05:28-05:40 small white cloud ball, 05:41-05:50 expanding torus, 05:51-05:55 cap and stem."
+        },
+        {
+          "t": 440,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Close view of a sparking fireball",
+          "confidence": "medium",
+          "evidence": "07:08-07:11 oscilloscope, 07:12-07:19 aircraft cockpit, 07:20-07:24 orange fireball with sparks, 07:25 dissolve to desert."
+        },
+        {
+          "t": 564,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Burst over the lake bed - white-out",
+          "confidence": "high",
+          "evidence": "09:16-09:23 map and sketch book, 09:24-09:28 pale glow over the horizon."
+        },
+        {
+          "t": 569,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Burst over the lake bed - fireball and puffball cloud",
+          "confidence": "high",
+          "evidence": "09:29-09:35 fireball, 09:36-09:45 small cloud rising."
+        },
+        {
+          "t": 607,
+          "kind": "effects",
+          "take": "first",
+          "label": "280 mm atomic cannon fires",
+          "confidence": "high",
+          "evidence": "09:58-10:06 gun barrel and crew, 10:07-10:10 muzzle blast and smoke from the gun truck."
+        },
+        {
+          "t": 627,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Shell burst - white-out behind the gun",
+          "confidence": "high",
+          "evidence": "10:26 gun in view, 10:27-10:33 white frame, 10:34-10:35 fire at the horizon."
+        },
+        {
+          "t": 636,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Shell burst - stemmed mushroom rises",
+          "confidence": "high",
+          "evidence": "10:36-10:49 mushroom with stem growing behind the gun."
+        },
+        {
+          "t": 962,
+          "kind": "effects",
+          "take": "first",
+          "label": "Blast wave strikes parked aircraft",
+          "confidence": "medium",
+          "evidence": "16:00 white blast, 16:02-16:16 fighters shrouded in pink-brown dust; sampled at 2 s."
+        },
+        {
+          "t": 1034,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Flash lights test huts at night",
+          "confidence": "medium",
+          "evidence": "16:54-17:12 dark huts, a fire glows at the right edge 17:04-17:12, 17:14 pale white-out, 17:16 dark again."
+        },
+        {
+          "t": 1038,
+          "kind": "effects",
+          "take": "first",
+          "label": "Burned ruins of the test huts",
+          "confidence": "medium",
+          "evidence": "17:18-17:30 charred ground and burned frames; sampled at 2 s."
+        },
+        {
+          "t": 1245,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Burst - flash and sunlit dust dome",
+          "confidence": "high",
+          "evidence": "20:44 black, 20:45 pale flash, 20:46-20:48 bright dome over the flats."
+        },
+        {
+          "t": 1249,
+          "kind": "shockwave",
+          "take": "first",
+          "label": "Blast wave sweeps debris across the flats",
+          "confidence": "high",
+          "evidence": "20:49-20:54 debris and dust front moving left to right, tilted pole."
+        },
+        {
+          "t": 1430,
+          "kind": "shockwave",
+          "take": "first",
+          "label": "Blast wave strikes a steel tower",
+          "confidence": "high",
+          "evidence": "23:48 tower intact, 23:50-23:56 pale blast, 24:04 tower in smoke and fire; sampled at 2 s."
+        },
+        {
+          "t": 1722,
+          "kind": "shockwave",
+          "take": "first",
+          "label": "Blast wave bursts through a test building",
+          "confidence": "high",
+          "evidence": "28:40 pale frame, 28:42-28:50 dust front and a hole opening in the wall, 29:02 debris cloud; sampled at 2 s."
+        },
+        {
+          "t": 1842,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Flash over the flats - rocket trails ahead of the shock",
+          "confidence": "medium",
+          "evidence": "30:40-30:42 dark, 30:44-30:54 orange glow with writhing white trails; sampled at 2 s."
+        },
+        {
+          "t": 1982,
+          "kind": "effects",
+          "take": "first",
+          "label": "Blast wave through a pine forest",
+          "confidence": "medium",
+          "evidence": "33:02-33:32 trees standing, then dust, then snapped trunks; sampled at 10 s."
+        },
+        {
+          "t": 2082,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Burst - white disc through rocket trails",
+          "confidence": "high",
+          "evidence": "34:38-34:41 desert from the air, 34:42 blown-out white disc, 34:43-34:49 disc on black."
+        },
+        {
+          "t": 2090,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Cloud banks lit blue behind the trails",
+          "confidence": "medium",
+          "evidence": "34:50-34:59 white cloud mass with vertical trails."
+        },
+        {
+          "t": 2100,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Distant burst - bright puff on the horizon",
+          "confidence": "medium",
+          "evidence": "35:00-35:04 small bright cloud on the horizon, 35:05-35:07 white-out."
+        },
+        {
+          "t": 2108,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Fireball on a stem rises, rocket trails behind",
+          "confidence": "high",
+          "evidence": "35:08-35:15 orange fireball with cap, 35:16-35:34 shrinking cloud, 35:35 'THE END'."
+        }
+      ],
+      "ia_identifier": "gov.doe.0800015",
+      "runtime_s": 2162
+    },
+    "upshot-knothole-52": {
+      "status": "reviewed",
+      "reviewed_on": "2026-12-14",
+      "passes": [
+        "coarse",
+        "fine",
+        "verify"
+      ],
+      "notes": "Black-and-white technical report 'Project 5.2: atomic weapon effects on B-50 aircraft' from Kirtland AFB. Two shots introduced by slates: 'SHOT NO. 4 - DIXIE - 6 APRIL 1953' (02:40) and 'SHOT NO. 9 - ENCORE - 8 MAY 1953' (07:45). Each shot is shown in repeated sequences from an aircraft's downward camera (slates say four for Dixie, three for Encore), each a white-out followed by a fireball with a dark ground ring; those repeats are marked alt-angle. A stray white frame at 09:33 sits between the approach footage and the Encore slate and looks like a splice. 11:49-17:01 is wing-deflection records (slates with B-50 serial numbers), with white frames at the shock arrivals, sampled at 10 s only. 17:01 'ATOMIC CLOUD FORMATION' shows the mushroom cloud from the aircraft (which shot is not stated). Sampled at 2 s (+/-1 s) for the bursts.",
+      "markers": [
+        {
+          "t": 192,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Dixie - flash seen from the aircraft's downward camera",
+          "confidence": "high",
+          "evidence": "03:02-03:10 'FOUR SEQUENCES OF THE BOMB BURST' slate, 03:12 white-out."
+        },
+        {
+          "t": 202,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Dixie - fireball with a dust ring on the ground",
+          "confidence": "high",
+          "evidence": "03:22 bright fireball, 03:24-03:34 fireball with a dark ring, 03:36-03:58 dark scar on the ground."
+        },
+        {
+          "t": 248,
+          "kind": "detonation",
+          "take": "alt-angle",
+          "label": "Dixie - second sequence, white-out",
+          "confidence": "high",
+          "evidence": "04:06 ground, 04:08 white-out, 04:14-04:20 fireball."
+        },
+        {
+          "t": 318,
+          "kind": "detonation",
+          "take": "alt-angle",
+          "label": "Dixie - third sequence, white-out",
+          "confidence": "high",
+          "evidence": "05:16 ground, 05:18 white-out, 05:30-05:40 fireball."
+        },
+        {
+          "t": 364,
+          "kind": "detonation",
+          "take": "alt-angle",
+          "label": "Dixie - fourth sequence, white-out",
+          "confidence": "high",
+          "evidence": "06:02 ground, 06:04 white-out, 06:16-06:28 fireball."
+        },
+        {
+          "t": 589,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Encore - flash seen from the aircraft's downward camera",
+          "confidence": "high",
+          "evidence": "07:45-07:55 'SHOT NO. 9 - ENCORE' slate, 09:37-09:45 'THREE SEQUENCES' slate, 09:47 black, 09:49 white-out."
+        },
+        {
+          "t": 607,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Encore - fireball and dust ring on the ground",
+          "confidence": "high",
+          "evidence": "10:07 fireball, 10:09-10:21 fireball with a ring."
+        },
+        {
+          "t": 623,
+          "kind": "detonation",
+          "take": "alt-angle",
+          "label": "Encore - second sequence, white-out",
+          "confidence": "high",
+          "evidence": "10:21 ground, 10:23 white-out to 10:39."
+        },
+        {
+          "t": 667,
+          "kind": "detonation",
+          "take": "alt-angle",
+          "label": "Encore - third sequence, white-out",
+          "confidence": "high",
+          "evidence": "11:05 ground, 11:07 white-out to 11:27, 11:29 fireball."
+        },
+        {
+          "t": 711,
+          "kind": "shockwave",
+          "take": "first",
+          "label": "Wing-deflection records at the shock arrivals",
+          "confidence": "medium",
+          "evidence": "11:49 slate 'LEFT WING DEFLECTION AT 1ST AND 2ND SHOCK ARRIVALS B-50 49-9340', then wing views with white frames at the arrivals; sampled at 10 s."
+        },
+        {
+          "t": 1023,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Mushroom cloud seen from the aircraft",
+          "confidence": "high",
+          "evidence": "16:57-17:01 'ATOMIC CLOUD FORMATION' slate, 17:03 stem and cap, 17:19-18:23 cloud from several positions."
+        }
+      ],
+      "ia_identifier": "gov.doe.0800016",
+      "runtime_s": 1171
+    },
     "castle": {
       "status": "reviewed",
       "reviewed_on": "2026-12-14",
