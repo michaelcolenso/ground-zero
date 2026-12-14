@@ -1216,6 +1216,242 @@
       "ia_identifier": "gov.doe.0800013",
       "runtime_s": 1261
     },
+    "teapot": {
+      "status": "reviewed",
+      "reviewed_on": "2026-12-14",
+      "passes": [
+        "coarse",
+        "fine",
+        "verify"
+      ],
+      "notes": "Military-effects film for Operation Teapot (Lookout Mountain Laboratory), 31 minutes. Swept at 10 s; onsets of the main bursts at 2 s (+/-1 s), others by a conservative 10 s rule: marker = first tile showing the event minus 8 s (medium). An 'ESS SHOT UNDERGROUND' slate is at 02:20; its plume appears briefly at 02:10 as a preview and in full at 07:14 (an earth plume, no flash). 21:50-22:08 is an animated diagram of incident and reflected shock waves (a Mach stem), not footage. Shot identities are not given for the other bursts. 28:52-30:22 shows ring clouds under a 'WASP PRIME / HIGH ALTITUDE' graphic. 16:21 is a flash-lit hut; 17:31 shows people watching a cloud. 25:52 is a very bright point in the sky (medium).",
+      "markers": [
+        {
+          "t": 122,
+          "kind": "detonation",
+          "take": "replay",
+          "label": "Preview - earth plume erupts",
+          "confidence": "medium",
+          "evidence": "02:00 gate, 02:10 plume, 02:20 'ESS SHOT UNDERGROUND' slate; sampled at 10 s."
+        },
+        {
+          "t": 434,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Underground shot - earth plume erupts, no flash",
+          "confidence": "high",
+          "evidence": "07:00-07:12 desert and instruments, 07:14 first plume, 07:16-07:20 column grows."
+        },
+        {
+          "t": 440,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Underground shot - plume and falling spray",
+          "confidence": "high",
+          "evidence": "07:20-07:30 broad column with a skirt of falling earth."
+        },
+        {
+          "t": 493,
+          "kind": "effects",
+          "take": "first",
+          "label": "Crater left by the underground shot",
+          "confidence": "medium",
+          "evidence": "08:00 helicopter, 08:21-08:31 crater seen from above; sampled at 10 s."
+        },
+        {
+          "t": 724,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Tower burst - thin bright column at dawn",
+          "confidence": "high",
+          "evidence": "12:02 vehicles, 12:04-12:12 red-tinted frame with a bright column of flame at the base."
+        },
+        {
+          "t": 734,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Tower burst - dirty fireball with stem and cap",
+          "confidence": "high",
+          "evidence": "12:14 fireball and ground cloud, 12:16-12:24 stem and cap, 12:26-12:32 trucks."
+        },
+        {
+          "t": 973,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Flash lights a hut",
+          "confidence": "medium",
+          "evidence": "16:11 hut in daylight, 16:21 orange glare on the hut; sampled at 10 s."
+        },
+        {
+          "t": 1043,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Observers watch a mushroom cloud",
+          "confidence": "medium",
+          "evidence": "17:21 tower, 17:31 people in silhouette watching a cloud; sampled at 10 s."
+        },
+        {
+          "t": 1170,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Burst - flare on the left of the frame",
+          "confidence": "high",
+          "evidence": "19:20-19:28 tower and aircraft, 19:30 bright flare with spikes."
+        },
+        {
+          "t": 1176,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Burst - huge orange fireball dome",
+          "confidence": "high",
+          "evidence": "19:32 fireball arc, 19:36-19:42 dome filling the frame, 19:44-19:50 structures in debris."
+        },
+        {
+          "t": 1203,
+          "kind": "cloud",
+          "take": "alt-angle",
+          "label": "Distant mushroom clouds on the horizon",
+          "confidence": "medium",
+          "evidence": "20:01 gauge, 20:11-20:21 small clouds at the horizon; sampled at 10 s."
+        },
+        {
+          "t": 1313,
+          "kind": "shockwave",
+          "take": "first",
+          "label": "Diagram - incident and reflected shock waves",
+          "confidence": "high",
+          "evidence": "21:50-22:08 animated 'INCIDENT / REFLECTED' diagram over a desert backdrop."
+        },
+        {
+          "t": 1330,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Burst - fireball over the desert floor",
+          "confidence": "high",
+          "evidence": "22:08 diagram dissolving, 22:10 bright orange fireball."
+        },
+        {
+          "t": 1336,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Burst - fireball grows a cap, rays at the horizon",
+          "confidence": "medium",
+          "evidence": "22:12-22:24 fireball with light rays, 22:26 sign at the site entrance; sampled at 2 s."
+        },
+        {
+          "t": 1544,
+          "kind": "detonation",
+          "take": "first",
+          "label": "High-altitude burst - bright point in the sky",
+          "confidence": "medium",
+          "evidence": "25:42 trucks, 25:52 bright point in a pale sky; sampled at 10 s."
+        },
+        {
+          "t": 1554,
+          "kind": "cloud",
+          "take": "first",
+          "label": "High-altitude burst - small cloud with a ring",
+          "confidence": "medium",
+          "evidence": "26:02 small white cloud with a ring at the base; sampled at 10 s."
+        },
+        {
+          "t": 1722,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Burst - pale frame, then ring cloud",
+          "confidence": "medium",
+          "evidence": "28:32 office, 28:42 pale frame, 28:52 ring cloud; sampled at 10 s."
+        },
+        {
+          "t": 1732,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Ring cloud in the sky",
+          "confidence": "medium",
+          "evidence": "28:52-29:02 white ring in a pale sky, then a 'WASP PRIME HIGH ALTITUDE' graphic."
+        },
+        {
+          "t": 1814,
+          "kind": "cloud",
+          "take": "replay",
+          "label": "Ring cloud again",
+          "confidence": "medium",
+          "evidence": "30:12 aircraft, 30:22 ring cloud; sampled at 10 s."
+        }
+      ],
+      "ia_identifier": "gov.doe.0800017",
+      "runtime_s": 1892
+    },
+    "operation-cue": {
+      "status": "reviewed",
+      "reviewed_on": "2026-12-14",
+      "passes": [
+        "coarse",
+        "fine",
+        "verify"
+      ],
+      "notes": "53-second film (Federal Civil Defense Administration, mock suburb 'Survival Town', 5 May 1955). Watched at 1 fps from start to end. A night burst opens the reel, then the blast reaches the test houses and tears them apart. 00:01-00:03 shows a row of figures in goggles; whether they are people or mannequins cannot be told from the frames.",
+      "markers": [
+        {
+          "t": 5,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Night burst - fireball behind the tower",
+          "confidence": "high",
+          "evidence": "00:04 black, 00:05 first fireball frame, 00:06-00:07 fireball and cloud."
+        },
+        {
+          "t": 7,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Fireball dome and cloud",
+          "confidence": "high",
+          "evidence": "00:07 dome with a dark underside."
+        },
+        {
+          "t": 11,
+          "kind": "shockwave",
+          "take": "first",
+          "label": "Blast wave and dust reach the test town",
+          "confidence": "high",
+          "evidence": "00:08-00:10 houses in glare, 00:11 debris thrown, 00:12-00:15 dust cloud, 00:16-00:23 tower area in dust."
+        },
+        {
+          "t": 25,
+          "kind": "effects",
+          "take": "first",
+          "label": "Frame house torn apart by the blast",
+          "confidence": "high",
+          "evidence": "00:24 intact house, 00:25-00:28 walls and roof fly apart."
+        },
+        {
+          "t": 30,
+          "kind": "effects",
+          "take": "first",
+          "label": "Two-storey house shrouded in dust",
+          "confidence": "high",
+          "evidence": "00:30-00:32 house front, 00:33-00:34 dust."
+        },
+        {
+          "t": 35,
+          "kind": "effects",
+          "take": "first",
+          "label": "Roof lifted and torn from a house",
+          "confidence": "high",
+          "evidence": "00:35 intact, 00:36-00:38 roof pieces fly off."
+        },
+        {
+          "t": 40,
+          "kind": "cloud",
+          "take": "alt-angle",
+          "label": "Fireball shrinking, second view",
+          "confidence": "high",
+          "evidence": "00:40-00:48 glowing mass breaking up on a dark ground."
+        }
+      ],
+      "ia_identifier": "CEP_00_071",
+      "runtime_s": 53
+    },
     "wigwam": {
       "status": "reviewed",
       "reviewed_on": "2026-12-14",
@@ -1285,6 +1521,390 @@
       ],
       "ia_identifier": "gov.doe.0800018",
       "runtime_s": 2222
+    },
+    "redwing": {
+      "status": "reviewed",
+      "reviewed_on": "2026-12-14",
+      "passes": [
+        "coarse",
+        "fine",
+        "verify"
+      ],
+      "notes": "Sepia overview of Operation Redwing narrated by an officer (cost graphic '$160,000,000' at 02:20, danger-area diagrams at 06:00). Burst footage is a dense montage of dome and ring-cloud views from many cameras between 10:30 and 14:42, with more at 16:21 and 24:21. The montage was read at 2 s and its cuts marked; whether the cuts belong to one shot or several is not determinable from the frames, so only the first flash is marked first and later cuts alt-angle. 09:01-09:41 superimposes burst footage behind the narrator. Items at 16:21 and 24:21 use the 10 s rule (marker = first tile minus 8 s, medium). 25:52 onward shows narrator and port scenes, not marked.",
+      "markers": [
+        {
+          "t": 533,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Burst footage dissolves in behind the narrator",
+          "confidence": "medium",
+          "evidence": "08:51 officers, 09:01 narrator with a bright dome behind him, 09:11-09:21 flat dome; sampled at 10 s."
+        },
+        {
+          "t": 632,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Montage opens - flash and flat dome",
+          "confidence": "high",
+          "evidence": "10:30 scientists, 10:32 bright haze, 10:34-10:40 fireball under a flat cap."
+        },
+        {
+          "t": 642,
+          "kind": "detonation",
+          "take": "alt-angle",
+          "label": "Glare through the trees",
+          "confidence": "medium",
+          "evidence": "10:42-11:06 bright glare and a streak above a tree line."
+        },
+        {
+          "t": 668,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Dome rises over the lagoon",
+          "confidence": "high",
+          "evidence": "11:08-11:14 dome with a ring on the horizon, 11:16-11:28 bright ringed fireball with a stem."
+        },
+        {
+          "t": 690,
+          "kind": "cloud",
+          "take": "alt-angle",
+          "label": "Flat dome and ring seen from the air over the atoll",
+          "confidence": "high",
+          "evidence": "11:30-11:56 aerial view, flat bright dome with a condensation ring flattening to a disc."
+        },
+        {
+          "t": 718,
+          "kind": "detonation",
+          "take": "alt-angle",
+          "label": "Another camera - flash and dome at the shore",
+          "confidence": "medium",
+          "evidence": "11:56 bright haze, 11:58-12:04 dome, 12:06-12:22 dome shrinking over trees."
+        },
+        {
+          "t": 744,
+          "kind": "detonation",
+          "take": "alt-angle",
+          "label": "Over-water view - flash and layered ring clouds",
+          "confidence": "medium",
+          "evidence": "12:22 dark, 12:24 pale glare over water, 12:30-12:50 layered rings brightening."
+        },
+        {
+          "t": 760,
+          "kind": "cloud",
+          "take": "alt-angle",
+          "label": "Layered ring cloud over the sea",
+          "confidence": "high",
+          "evidence": "12:40-12:50 stacked bright rings."
+        },
+        {
+          "t": 796,
+          "kind": "cloud",
+          "take": "alt-angle",
+          "label": "Large bright dome with banded layers",
+          "confidence": "high",
+          "evidence": "13:16 large dome, 13:18-13:24 banded dome, 13:26-13:40 pale dome with a ring."
+        },
+        {
+          "t": 838,
+          "kind": "detonation",
+          "take": "alt-angle",
+          "label": "Glare through cloud, then pale frame",
+          "confidence": "medium",
+          "evidence": "13:56 small cap, 13:58-14:06 glare through cloud, 14:08 pale frame, 14:14-14:42 dome with rings."
+        },
+        {
+          "t": 973,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Dome over the sea",
+          "confidence": "medium",
+          "evidence": "16:11 sea, 16:21 bright dome; sampled at 10 s."
+        },
+        {
+          "t": 1453,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Pale frame, then dome",
+          "confidence": "medium",
+          "evidence": "24:11 narrators, 24:21 pale frame, 24:31 dome; sampled at 10 s."
+        },
+        {
+          "t": 1463,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Dome and condensation rings",
+          "confidence": "medium",
+          "evidence": "24:31-24:51 dome with rings; sampled at 10 s."
+        }
+      ],
+      "ia_identifier": "gov.doe.0800019",
+      "runtime_s": 1622
+    },
+    "damage-and-destruction": {
+      "status": "reviewed",
+      "reviewed_on": "2026-12-14",
+      "passes": [
+        "coarse",
+        "fine",
+        "verify"
+      ],
+      "notes": "Effects compilation (about 18 minutes, Nevada flats): test houses, vehicles, aircraft, amphibious vehicles and pine forest exposed to blast. There is no fireball in the film; the 'events' are dust-and-blast-wave arrivals and their aftermath. Swept at 10 s only, so every marker uses the conservative 10 s rule (marker = first tile showing the event minus 8 s) and is medium. Observers (men with headsets, troops in helmets and goggles in trenches) appear at 03:30-05:10. 00:30 shows a rubble field whose location is not identified; it is described neutrally. Individual vehicle and structure test stations between 09:11 and 12:51 and at 17:21-17:41 were seen but not marked.",
+      "markers": [
+        {
+          "t": 22,
+          "kind": "effects",
+          "take": "first",
+          "label": "Rubble field and ruined structures after a blast",
+          "confidence": "medium",
+          "evidence": "00:30 reddish rubble landscape, 00:40-01:20 damaged and intact buildings; sampled at 10 s; location not identified."
+        },
+        {
+          "t": 262,
+          "kind": "shockwave",
+          "take": "first",
+          "label": "Dust front rolls over the desert near observers",
+          "confidence": "medium",
+          "evidence": "04:20 pale desert, 04:30 dust cloud, 04:40 dust; troops in trenches at 04:00-04:10."
+        },
+        {
+          "t": 352,
+          "kind": "effects",
+          "take": "first",
+          "label": "Wrecked houses and cars",
+          "confidence": "medium",
+          "evidence": "06:00 collapsed building, 06:10 window frame, 07:00-07:10 ruined house and car; sampled at 10 s."
+        },
+        {
+          "t": 503,
+          "kind": "shockwave",
+          "take": "first",
+          "label": "Blast front sweeps sand across the flats, aircraft in the dust",
+          "confidence": "medium",
+          "evidence": "08:21 stand, 08:31 pale frame, 08:41-08:51 swirling sand, 09:01 fighter in the dust; sampled at 10 s."
+        },
+        {
+          "t": 793,
+          "kind": "shockwave",
+          "take": "first",
+          "label": "Dust wave engulfs a parked vehicle",
+          "confidence": "medium",
+          "evidence": "13:11 stack of containers, 13:21 dust and vehicle, 13:31 dust; sampled at 10 s."
+        },
+        {
+          "t": 873,
+          "kind": "shockwave",
+          "take": "first",
+          "label": "Dust cloud over a building",
+          "confidence": "medium",
+          "evidence": "14:31 clear sky, 14:41 dust cloud, 14:51 dark; sampled at 10 s."
+        },
+        {
+          "t": 953,
+          "kind": "effects",
+          "take": "first",
+          "label": "Blast wave through a pine forest",
+          "confidence": "medium",
+          "evidence": "15:21-15:51 standing pines, 16:01 trees bending in dust, 16:21-16:31 snapped trunks; sampled at 10 s."
+        }
+      ],
+      "ia_identifier": "gov.doe.0800014",
+      "runtime_s": 1081
+    },
+    "nuclear-testing-review": {
+      "status": "reviewed",
+      "reviewed_on": "2026-12-14",
+      "passes": [
+        "coarse",
+        "fine",
+        "verify"
+      ],
+      "notes": "Department of Energy overview (about 25 minutes) built from operation title cards: 'Operation Crossroads Able Event 1946' (01:40), the Atomic Energy Commission card (06:10), 'Operation Greenhouse Booster Event 1951' (07:30), a 'Troop Involvement' section (11:51), 'Operation Hardtack Cactus and Koa Events 1958' (12:51), '1962 Sea Tests Frigate Bird and Swordfish' (16:11), 'A7 Carrier Aircraft Tactical Delivery Methods' (18:51) and 'Operation Dominic 1962 rocket launched high altitude shots, launch failures' (21:21). Swept at 10 s only, so burst and cloud markers use the conservative 10 s rule (first tile showing the event minus 8 s) and are medium. Which named shot a given clip shows is inferred from the nearest preceding title card, not from the footage. 23:11-23:41 is a rocket exploding on its launch pad (a launch failure, not a nuclear detonation). The 17:31 red digital readout is a countdown-style display; its meaning is not stated.",
+      "markers": [
+        {
+          "t": 82,
+          "kind": "detonation",
+          "take": "replay",
+          "label": "Opening glimpse of a fireball",
+          "confidence": "medium",
+          "evidence": "01:20 tower, 01:30 orange fireball, 01:40 Crossroads Able title card; sampled at 10 s."
+        },
+        {
+          "t": 132,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Crossroads Able - flash seen from the aircraft",
+          "confidence": "medium",
+          "evidence": "01:40 title card, 02:00 bomber, 02:10 engine with glare, 02:20 white fireball dome; sampled at 10 s."
+        },
+        {
+          "t": 152,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Crossroads Able - dome and mushroom from several positions",
+          "confidence": "medium",
+          "evidence": "02:30-03:30 domes and mushroom clouds over the fleet; sampled at 10 s."
+        },
+        {
+          "t": 292,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Underwater burst - spray column and cloud banks",
+          "confidence": "medium",
+          "evidence": "04:00-04:30 damaged ships, 04:50-05:30 white spray and cloud over the lagoon; footage not slated."
+        },
+        {
+          "t": 472,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Greenhouse Booster - orange fireball at the horizon",
+          "confidence": "medium",
+          "evidence": "07:30 title card, 07:40 tower, 08:00-08:21 orange glow at the horizon; sampled at 10 s."
+        },
+        {
+          "t": 623,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Nevada burst - fireball",
+          "confidence": "medium",
+          "evidence": "10:21 Joshua tree, 10:31 orange fireball; sampled at 10 s."
+        },
+        {
+          "t": 633,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Nevada burst - mushroom cloud",
+          "confidence": "medium",
+          "evidence": "10:41-11:21 dark cap and column, then a large white cloud; sampled at 10 s."
+        },
+        {
+          "t": 833,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Hardtack - bright blue-white sphere at sea",
+          "confidence": "medium",
+          "evidence": "12:51 Hardtack title card, 13:51 ship, 14:01 blue-white sphere; sampled at 10 s."
+        },
+        {
+          "t": 843,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Hardtack - white shock ring over the sea",
+          "confidence": "medium",
+          "evidence": "14:11 white ring cloud over the water; sampled at 10 s."
+        },
+        {
+          "t": 893,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Second sea burst - flash and debris near a ship",
+          "confidence": "medium",
+          "evidence": "15:01 purple frame with a flash, 15:11 pale frame, 15:21 fireball and debris; sampled at 10 s."
+        },
+        {
+          "t": 1043,
+          "kind": "countdown",
+          "take": "first",
+          "label": "Red digital readout counting down to a sea test",
+          "confidence": "medium",
+          "evidence": "16:11 '1962 Sea Tests' card, 17:31 red digits '- 0 0 0 5'; sampled at 10 s."
+        },
+        {
+          "t": 1093,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Underwater burst - white dome at the sea surface",
+          "confidence": "medium",
+          "evidence": "18:11 cloud bank, 18:21 white ellipse on the sea, 18:31 dome; sampled at 10 s."
+        },
+        {
+          "t": 1253,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Burst seen from a carrier aircraft - white-out then mushroom",
+          "confidence": "medium",
+          "evidence": "20:51 pale frame, 21:01 orange wash, 21:11 orange mushroom; sampled at 10 s."
+        },
+        {
+          "t": 1393,
+          "kind": "effects",
+          "take": "first",
+          "label": "Rocket explodes on its launch pad (launch failure)",
+          "confidence": "medium",
+          "evidence": "21:21 'Dominic 1962 launch failures' card, 23:11 rocket on the pad, 23:21-23:41 fireball; not a nuclear detonation."
+        },
+        {
+          "t": 1494,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Underwater burst - white column and base surge",
+          "confidence": "medium",
+          "evidence": "24:51 shoreline, 25:02 large white column from the sea, 25:12 credits; sampled at 10 s."
+        }
+      ],
+      "ia_identifier": "gov.doe.0800000",
+      "runtime_s": 1531
+    },
+    "atomic-bomb-blast-effects": {
+      "status": "reviewed",
+      "reviewed_on": "2026-12-14",
+      "passes": [
+        "coarse",
+        "fine",
+        "verify"
+      ],
+      "notes": "U.S. Army troops-and-effects film, 8.5 minutes. Two bursts: the first (03:07) is cut in already at the fireball stage with troops watching from a trench; the second (07:28) begins with a pale frame. 02:50-02:53 shows a uniformed figure that looks like a test mannequin. 05:10-07:10 shows overturned and wrecked vehicles and prone figures; whether the figures are mannequins or casualties is not determined from the frames. 08:31 is a reel-end sun-like frame. Effects and close-cloud markers sampled at 10 s.",
+      "markers": [
+        {
+          "t": 187,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Fireball and stem seen from a trench",
+          "confidence": "high",
+          "evidence": "03:04-03:06 troops turning, 03:07-03:09 yellow cloud over the trench line, 03:10-03:22 orange fireball on a rising stem."
+        },
+        {
+          "t": 205,
+          "kind": "shockwave",
+          "take": "first",
+          "label": "Blast wave dust sweeps over the trench",
+          "confidence": "high",
+          "evidence": "03:23-03:24 troops, 03:25-03:28 dust fills the trench, 03:29-03:31 pale frames."
+        },
+        {
+          "t": 240,
+          "kind": "cloud",
+          "take": "alt-angle",
+          "label": "Mushroom column and cap, close view",
+          "confidence": "medium",
+          "evidence": "04:00-04:40 column and cap in blue sky, 04:50-05:00 cloud bank; sampled at 10 s."
+        },
+        {
+          "t": 310,
+          "kind": "effects",
+          "take": "first",
+          "label": "Wrecked and overturned vehicles",
+          "confidence": "medium",
+          "evidence": "05:10-07:10 tanks, trucks and jeeps overturned, prone figures; sampled at 10 s."
+        },
+        {
+          "t": 448,
+          "kind": "detonation",
+          "take": "first",
+          "label": "Second burst - white-out over the lake bed",
+          "confidence": "high",
+          "evidence": "07:20-07:27 empty lake bed, 07:28 pale frame, 07:29-07:34 glow."
+        },
+        {
+          "t": 455,
+          "kind": "cloud",
+          "take": "first",
+          "label": "Second burst - fireball and mushroom",
+          "confidence": "high",
+          "evidence": "07:35 bright fireball, 07:40 fireball on a stem, 07:44-07:59 mushroom."
+        }
+      ],
+      "ia_identifier": "0707_Atomic_Bomb_Blast_Effects",
+      "runtime_s": 511
     }
   }
 }
