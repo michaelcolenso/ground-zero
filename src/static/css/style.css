@@ -405,3 +405,33 @@ dl.kv dd strong { color: var(--text-primary); }
 .det-table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: .9rem; }
 .det-table td, .det-table th { border: 1px solid #2a2a2a; padding: .35rem .6rem; text-align: left; }
 .det-table th { color: #cc8800; font-weight: 600; }
+
+/* ---- Marked moments (chapters) -------------------------------------------- */
+.chapter-list, .det-index { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 0.15rem; }
+.chapter-list ul { list-style: none; margin: 0.2rem 0 0.5rem 1.1rem; padding: 0; display: flex; flex-direction: column; gap: 0.1rem; }
+a.chap {
+  display: flex; gap: 0.75rem; align-items: baseline; padding: 0.35rem 0.55rem;
+  border: 1px solid transparent; border-radius: 2px; color: var(--text-secondary); text-decoration: none;
+}
+a.chap:hover { background: var(--bg-elevated); border-color: var(--border-bright); color: var(--text-primary); text-decoration: none; }
+a.chap.active { border-color: var(--accent); color: var(--text-primary); background: var(--bg-elevated); }
+a.chap:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.chap .tc { flex: 0 0 4.6rem; color: var(--accent); font-variant-numeric: tabular-nums; letter-spacing: 0.02em; }
+.chap .approx { color: var(--text-muted); margin-right: 0.15em; cursor: help; }
+.chap .lbl { flex: 1 1 0; min-width: 0; }
+.chap .tag { flex: 0 0 auto; font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); border: 1px solid var(--border); padding: 0 0.4em; border-radius: 2px; }
+details.more { margin: 0 0 0.2rem 0.55rem; }
+details.more > summary { cursor: pointer; font-size: 0.74rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted); padding: 0.1rem 0.55rem; }
+details.more > summary:hover { color: var(--text-primary); }
+.fine-print { font-size: 0.76rem; margin: 0.8rem 0 0; }
+.panel.chapters { scroll-margin-top: 4rem; }
+.det-index a.chap { padding: 0.2rem 0.4rem; }
+@media (max-width: 520px) {
+  .chap .tc { flex-basis: 3.8rem; }
+  a.chap { flex-wrap: wrap; }
+  .chap .tag { order: 3; }
+}
+
+/* Long unbroken IA identifiers must not widen the grid on narrow screens. */
+.detail-grid > * { min-width: 0; }
+dl.kv dd { overflow-wrap: anywhere; }

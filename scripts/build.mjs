@@ -114,11 +114,11 @@ async function main() {
 
   const rawOps = await readJSON('data/operations.json');
   const rawFilms = await readJSON('data/films.json');
-  // Detonation dataset — optional; the site builds with or without it.
-  const detonations = await readJSONMaybe('data/detonations.json');
+  // Reviewed markers — optional; the site builds with or without them.
+  const markers = await readJSONMaybe('data/markers.json');
 
-  const operations = enrichOperations(rawOps, rawFilms, detonations);
-  const films = enrichFilms(rawFilms, rawOps, detonations);
+  const operations = enrichOperations(rawOps, rawFilms, markers);
+  const films = enrichFilms(rawFilms, rawOps, markers);
   const stats = computeStats(operations, films);
 
   // 1. Static assets (css, js).
@@ -128,13 +128,14 @@ async function main() {
   await write('data/operations.json', JSON.stringify(operations));
   await write('data/films.json', JSON.stringify(films));
   await write('data/stats.json', JSON.stringify(stats));
+  if (markers) await write('data/markers.json', JSON.stringify(markers));
 
   // 3. Top-level pages.
   const featured = [...films].sort((a, b) => (b.downloads || 0) - (a.downloads || 0))[0];
   await write('index.html', T.homePage({ stats, featured, operations }));
   await write('operations/index.html', T.operationsPage());
   await write('films/index.html', T.filmsPage());
-  await write('detonations/index.html', T.detonationsPage(films, detonations));
+  await write('detonations/index.html', T.detonationsPage(films));
   await write('map/index.html', T.mapPage());
   await write('timeline/index.html', T.timelinePage());
   await write('about/index.html', T.aboutPage(stats));
@@ -150,15 +151,6 @@ async function main() {
     const opFilms = films.filter((f) => f.operation_id === o.id);
     await write(`operations/${o.slug}/index.html`, T.operationDetailPage(o, opFilms));
   }
-  // Shot pages: every camera roll of the same shot, linked.
-  const filmsByIa = new Map(films.map((f) => [f.ia_identifier, f]));
-  const shotUrls = [];
-  for (const shot of detonations?.shots || []) {
-    const slug = shot.shot_key.replace(/\//g, '-');
-    await write(`shots/${slug}/index.html`, T.shotPage(shot, filmsByIa));
-    shotUrls.push(`/shots/${slug}/`);
-  }
-  if (detonations) await write('data/detonations.json', JSON.stringify(detonations));
 
   // 5. Icons / OG / crawl files.
   await write('favicon.svg', FAVICON);
@@ -169,7 +161,6 @@ async function main() {
     '/', '/operations/', '/films/', '/detonations/', '/map/', '/timeline/', '/about/',
     ...operations.map((o) => `/operations/${o.slug}/`),
     ...films.map((f) => `/films/${f.slug}/`),
-    ...shotUrls,
   ];
   await write('sitemap.xml',
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +

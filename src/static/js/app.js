@@ -110,7 +110,7 @@ window.GZ = (function () {
           <span class="title">${esc(f.title)}</span>
           <span class="meta">${[esc(f.operation_name || 'Standalone'), date].filter(Boolean).join(' · ')}${
             h ? ` · ${fmtNum(h)} Hiroshimas` : ''
-          }</span>
+          }${f.marker_count ? ` · ${f.marker_count} marked moments` : ''}</span>
         </span>
       </a>
     </article>`;
