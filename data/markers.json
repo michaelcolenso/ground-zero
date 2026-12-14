@@ -759,7 +759,7 @@
         "fine",
         "spot-check-first-detonations"
       ],
-      "notes": "Roughly the first 11 minutes are narrative and landscapes (seen at 60 s only); 11:30-13:20 is night aircraft preparation. Two bursts: a dawn shot at 13:22 and one at 19:16 after a firing-control sequence. The film is catalogued as Dog/Easy/George/Item but shows no slates, so the shots are not named. The firing room has no on-screen count; 'ARMING' and 'FIRING' lamps are lit at 18:30. 13:33-13:46 shows orange-lit buildings after the first burst; 14:00-14:12 a dust and fire front (interpreted as the blast wave arriving, medium).",
+      "notes": "Roughly the first 11 minutes are narrative and landscapes (seen at 60 s only); 11:30-13:20 is night aircraft preparation. Two bursts: a dawn shot at 13:22 and one at 19:16 after a firing-control sequence. The film is catalogued as Dog/Easy/George/Item but shows no slates, so the shots are not named. The firing room has no on-screen count; 'ARMING' and 'FIRING' lamps are lit at 18:30. 13:33-13:46 shows orange-lit buildings after the first burst; 14:00-14:12 a dust and fire front (interpreted as the blast wave arriving, medium). The firing-room sequence at 18:00-19:14 (lamps, relay racks, a clock face) shows no on-screen count and carries no marker.",
       "markers": [
         {
           "t": 802,
@@ -784,14 +784,6 @@
           "label": "Blast wave and dust cloud sweep the island",
           "confidence": "medium",
           "evidence": "13:54-13:58 orange-lit silhouetted structures, 14:00-14:12 dense dust cloud with flares, clearing by 14:20; sampled at 2 s."
-        },
-        {
-          "t": 1094,
-          "kind": "countdown",
-          "take": "first",
-          "label": "Firing room - final minutes before the second shot",
-          "confidence": "medium",
-          "evidence": "18:00-18:12 dark ships, 18:14 men at a panel, 18:30 ARMING and FIRING lamps, clocks and relay racks to 19:14."
         },
         {
           "t": 1156,
@@ -962,7 +954,7 @@
         "coarse",
         "fine"
       ],
-      "notes": "Joint Task Force documentary, 63 minutes. The first 40 minutes are command briefings, instruments and animated diagrams ('LIQUID HYDROGEN', ortho/para, deuterium orbit graphics seen at 14:20-23:40). Two bursts are shown, separated by a '15 DAYS LATER' card at 48:00: the first at 40:55, the second at 54:48 after aircraft cockpit and bomb-release controls (so an air drop; the film does not name the shots on screen in the frames inspected). 56:53-57:50 replays the first burst (sea horizon, orange disc, sparking fireball, then cloud layers) and 58:00-58:48 shows graphics (stratosphere diagram, '10,000 KT' card), neither marked. An earlier informal hint put a mushroom at 56:26; contiguous 1 fps and 2 s frames show that is the second burst's cloud (55:20-56:38) and that the large orange disc at 56:54 is a replay of the first burst. Onsets checked at 1 fps; later cloud stages at 2 s.",
+      "notes": "Joint Task Force documentary, 63 minutes. The first 40 minutes are command briefings, instruments and animated diagrams ('LIQUID HYDROGEN', ortho/para, deuterium orbit graphics seen at 14:20-23:40). Two bursts are shown, separated by a '15 DAYS LATER' card at 48:00: the first at 40:55, the second at 54:48 after aircraft cockpit and bomb-release controls (so an air drop; the film does not name the shots on screen in the frames inspected). 56:53-57:50 replays the first burst (sea horizon, orange disc, sparking fireball, then cloud layers) and 58:00-58:48 shows graphics (stratosphere diagram, '10,000 KT' card), neither marked. An earlier informal hint put a mushroom at 56:26; contiguous 1 fps and 2 s frames show that is the second burst's cloud (55:20-56:38) and that the large orange disc at 56:54 is a replay of the first burst. Onsets checked at 1 fps; later cloud stages at 2 s. The build-up to the second burst (48:00-54:40: crews, aircraft, bomb-release controls) shows no clock leader or on-screen count, so it carries no countdown marker.",
       "markers": [
         {
           "t": 2455,
@@ -987,14 +979,6 @@
           "label": "First burst - mushroom cap and stem rise",
           "confidence": "high",
           "evidence": "41:30-41:40 flat cap, 41:42-42:28 billowing cap and stem."
-        },
-        {
-          "t": 2886,
-          "kind": "countdown",
-          "take": "first",
-          "label": "Second burst - '15 days later', aircraft preparing the drop",
-          "confidence": "medium",
-          "evidence": "48:00 '15 DAYS LATER' card, 48:20-52:41 bomber crews, controls; countdown not shown."
         },
         {
           "t": 3288,
@@ -1992,9 +1976,9 @@
           "t": 1050,
           "kind": "countdown",
           "take": "first",
-          "label": "Red digital readout counting down to a sea test",
+          "label": "Red numeric readout on screen before a sea test",
           "confidence": "medium",
-          "evidence": "17:21 sunset, 17:23-17:25 hands on a keypad, 17:26 red lamps, 17:30-17:32 red digital readout '+ 0 0 0 ...' (1 fps); its meaning is not stated."
+          "evidence": "17:21 sunset, 17:23-17:25 hands on a keypad, 17:26 red lamps, 17:30-17:32 red digital readout '+ 0 0 0 ...' (1 fps); what the digits count is not stated; the label does not claim a countdown to a shot."
         },
         {
           "t": 1101,
