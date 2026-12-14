@@ -1229,7 +1229,7 @@
         "coarse",
         "fine"
       ],
-      "notes": "Black-and-white technical report 'Project 5.2: atomic weapon effects on B-50 aircraft' from Kirtland AFB. Two shots introduced by slates: 'SHOT NO. 4 - DIXIE - 6 APRIL 1953' (02:40) and 'SHOT NO. 9 - ENCORE - 8 MAY 1953' (07:45). Each shot is shown in repeated sequences from an aircraft's downward camera (slates say four for Dixie, three for Encore), each a white-out followed by a fireball with a dark ground ring; those repeats are marked alt-angle. A stray white frame at 09:33 sits between the approach footage and the Encore slate and looks like a splice. 11:49-17:01 is wing-deflection records (slates with B-50 serial numbers), with white frames at the shock arrivals, sampled at 10 s only. 17:01 'ATOMIC CLOUD FORMATION' shows the mushroom cloud from the aircraft (which shot is not stated). Sampled at 2 s (+/-1 s) for the bursts.",
+      "notes": "Black-and-white technical report 'Project 5.2: atomic weapon effects on B-50 aircraft' from Kirtland AFB. Two shots introduced by slates: 'SHOT NO. 4 - DIXIE - 6 APRIL 1953' (02:40) and 'SHOT NO. 9 - ENCORE - 8 MAY 1953' (07:45). Each shot is shown in repeated sequences from an aircraft's downward camera (slates say four for Dixie, three for Encore), each a white-out followed by a fireball with a dark ground ring; those repeats are marked alt-angle. A stray white frame at 09:33 sits between the approach footage and the Encore slate and looks like a splice. 11:49-17:01 is wing-deflection records (slates with B-50 serial numbers) with white frames at the shock arrivals; they were seen at 10 s only and not located, so this section carries no marker. 17:01 'ATOMIC CLOUD FORMATION' shows the mushroom cloud from the aircraft (which shot is not stated). Sampled at 2 s (+/-1 s) for the bursts.",
       "markers": [
         {
           "t": 192,
@@ -1302,14 +1302,6 @@
           "label": "Encore - third sequence, white-out",
           "confidence": "high",
           "evidence": "11:05 ground, 11:07 white-out to 11:27, 11:29 fireball."
-        },
-        {
-          "t": 709,
-          "kind": "shockwave",
-          "take": "first",
-          "label": "Wing-deflection records at the shock arrivals",
-          "confidence": "medium",
-          "evidence": "11:38-11:48 downward-camera footage of the ground, 11:49 slate 'LEFT WING DEFLECTION AT 1ST AND 2ND SHOCK ARRIVALS' (1 fps). The slate introduces a record; the shock arrivals themselves are not located."
         },
         {
           "t": 1023,
@@ -1441,7 +1433,7 @@
         "fine",
         "spot-check-first-detonations"
       ],
-      "notes": "Military-effects film for Operation Teapot (Lookout Mountain Laboratory), 31 minutes. Swept at 10 s, then every marker pinned to the second or to 2 s (+/-1 s).  An 'ESS SHOT UNDERGROUND' slate is at 02:20; its plume appears briefly at 02:10 as a preview and in full at 07:14 (an earth plume, no flash). 21:50-22:08 is an animated diagram of incident and reflected shock waves (a Mach stem), not footage. Shot identities are not given for the other bursts. 28:52-30:22 shows ring clouds under a 'WASP PRIME / HIGH ALTITUDE' graphic. 16:21 is a flash-lit hut; 17:31 shows people watching a cloud. 25:52 is a very bright point in the sky (medium).",
+      "notes": "Military-effects film for Operation Teapot (Lookout Mountain Laboratory), 31 minutes. Swept at 10 s, then every marker pinned to the second or to 2 s (+/-1 s).  An 'ESS SHOT UNDERGROUND' slate is at 02:20; its plume appears briefly at 02:10 as a preview and in full at 07:14 (an earth plume, no flash). 21:50-22:08 is an animated diagram of incident and reflected shock waves (a Mach stem); it is not footage and carries no marker. Shot identities are not given for the other bursts. 28:52-30:22 shows ring clouds under a 'WASP PRIME / HIGH ALTITUDE' graphic. 16:21 is a flash-lit hut; 17:31 shows people watching a cloud. 25:52 is a very bright point in the sky (medium).",
       "markers": [
         {
           "t": 130,
@@ -1530,14 +1522,6 @@
           "label": "Distant mushroom clouds on the horizon",
           "confidence": "medium",
           "evidence": "20:01-20:04 gauge, 20:05 faint cloud on the horizon, 20:07-20:13 small mushroom (1 fps)."
-        },
-        {
-          "t": 1313,
-          "kind": "shockwave",
-          "take": "first",
-          "label": "Diagram - incident and reflected shock waves",
-          "confidence": "high",
-          "evidence": "21:50-22:08 animated 'INCIDENT / REFLECTED' diagram over a desert backdrop."
         },
         {
           "t": 1330,
