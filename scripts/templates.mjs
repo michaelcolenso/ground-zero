@@ -145,6 +145,7 @@ export function homePage({ stats, featured, operations }) {
 <div class="stats">
   <div class="stat"><div class="k">Operations</div><div class="v count">${stats.operation_count}</div></div>
   <div class="stat"><div class="k">Films</div><div class="v count">${stats.film_count}</div></div>
+  ${stats.marker_count ? `<div class="stat"><div class="k">Marked moments</div><div class="v count"><a href="/detonations/" style="color:inherit">${stats.marker_count}</a></div></div>` : ''}
   <div class="stat"><div class="k">Documented tests</div><div class="v count">${stats.test_count}</div></div>
   <div class="stat"><div class="k">Span</div><div class="v">${stats.year_min}–${stats.year_max}</div></div>
   <div class="stat"><div class="k">Total IA views</div><div class="v">${num(stats.total_documented_views)}</div></div>
@@ -212,10 +213,9 @@ export function filmsPage() {
 }
 
 /* ---- Film detail ---------------------------------------------------------- */
-// JSON-LD VideoObject with seekToAction: lets search engines deep-link
-// straight to the detonation second (dataset dataset_version cited in the page).
+// JSON-LD VideoObject. Chapters become Clip parts so search engines can deep-link
+// to a moment; the SeekToAction template covers every other second.
 function filmJsonLd(f) {
-  const first = f.detonations?.[0];
   return `<script type="application/ld+json">${JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'VideoObject',
@@ -227,37 +227,65 @@ function filmJsonLd(f) {
     isAccessibleForFree: true,
     requiresSubscription: false,
     ...(f.test_date ? { uploadDate: f.test_date } : {}),
-    // The IA player always supports ?start= — expose seekToAction even before
-    // the dataset has pinned this film's detonation.
     potentialAction: {
       '@type': 'SeekToAction',
       target: `https://archive.org/embed/${f.ia_identifier}?start={seek_to_second_number}`,
       'startOffset-input': 'required name=seek_to_second_number',
     },
-    ...(first ? { contentStartOffset: Math.max(0, first.t - 2) } : {}),
+    ...(f.chapters && f.chapters.length
+      ? {
+          hasPart: f.chapters.map((c) => ({
+            '@type': 'Clip',
+            name: c.label,
+            startOffset: c.t,
+            ...(c.end_t ? { endOffset: c.end_t } : {}),
+            url: c.embed_at,
+          })),
+        }
+      : {}),
   })}</script>`;
 }
 
-// Detonation markers block — only rendered when the dataset has events for
-// this film. Each marker deep-links the IA player to t−2s.
-function detonationBlock(f) {
-  if (!f.detonations || !f.detonations.length) return '';
-  const rows = f.detonations
-    .map(
-      (e) => `<li>
-        <a class="det-time" href="${esc(e.embed_at)}" rel="noopener">▶ ${esc(e.timecode)}</a>
-        ${e.score != null ? `<span class="det-score">${e.score.toFixed(3)}</span>` : ''}
-        <span class="badge det-conf ${esc(e.confidence)}">${esc(e.confidence)}</span>
-        ${e.review_status && e.review_status !== 'auto' ? `<span class="muted" style="font-size:.72rem">${esc(e.review_status)}</span>` : ''}
-      </li>`
-    )
+const KIND_LABEL = {
+  countdown: 'count-in', detonation: 'flash', cloud: 'cloud', shockwave: 'blast wave', effects: 'effects',
+};
+
+// One link into the player. target="player" navigates the named iframe, so it
+// works with JavaScript off; chapters.js only adds the active state and scroll.
+// (No rel="noopener": that would make the named target open a new window.)
+function momentLink(m, { showKind = false } = {}) {
+  const approx = m.confidence !== 'high';
+  const tag = m.take !== 'first' ? m.take.replace('-', ' ') : showKind ? KIND_LABEL[m.kind] : '';
+  return `<a class="chap" href="${esc(m.embed_at)}" target="player" data-t="${m.t}">
+    <span class="tc">${approx ? '<span class="approx" title="Lower-confidence marker">≈</span>' : ''}${esc(m.timecode)}</span>
+    <span class="lbl">${esc(m.label)}</span>${tag ? `<span class="tag">${esc(tag)}</span>` : ''}
+  </a>`;
+}
+
+// Chapter list under the player. Only films with reviewed markers get one.
+function chaptersBlock(f) {
+  if (!f.chapters || !f.chapters.length) return '';
+  const unconfirmed = f.marker_status === 'needs_human';
+  const items = f.chapters
+    .map((c) => {
+      const more = c.items || [];
+      return `<li class="chapter" id="t${c.t}">
+        ${momentLink(c)}
+        ${more.length
+          ? `<details class="more"><summary>${more.length} more moment${more.length === 1 ? '' : 's'}</summary>
+              <ul>${more.map((m) => `<li id="t${m.t}">${momentLink(m, { showKind: true })}</li>`).join('')}</ul></details>`
+          : ''}
+      </li>`;
+    })
     .join('');
-  return `<div class="panel detonations" style="margin-top:1.4rem">
-    <div class="section-label" style="margin-top:0">Detonation${f.detonations.length > 1 ? 's' : ''} detected
-      <span class="muted" style="font-weight:400">· CLIP dataset v${esc(f.dataset_version || '?')}</span></div>
-    <ul class="det-list">${rows}</ul>
-    <p class="muted" style="font-size:.76rem;margin:.4rem 0 0">Zero-shot CLIP detection, human-reviewed per the
-      <a href="/detonations/">dataset protocol</a>. ${f.shot_slug ? `Same shot: <a href="/shots/${esc(f.shot_slug)}/">all camera rolls →</a>` : ''}</p>
+  return `<div class="panel chapters" id="chapters" style="margin-top:1.4rem">
+    <div class="section-label" style="margin-top:0">Moments in this film
+      <span class="muted" style="font-weight:400">· ${f.marker_count} marked</span></div>
+    <ol class="chapter-list">${items}</ol>
+    <p class="muted fine-print">${unconfirmed
+      ? 'Timestamps for this film are <strong>unconfirmed</strong> and may be off by several seconds.'
+      : 'Moments were located by a vision-capable AI agent reviewing frames of the film and spot-checked; they have not been reviewed by a person. Times can be a second or two off, and ≈ marks lower-confidence moments.'}
+      <a href="/about/#markers">How these were made</a>.</p>
   </div>`;
 }
 
@@ -275,6 +303,7 @@ export function filmPage(f, related) {
     description: desc,
     ogImage: f.thumbnail_url,
     head: filmJsonLd(f),
+    scripts: f.chapters && f.chapters.length ? ['/js/chapters.js'] : [],
     content: `
 <p class="crumbs"><a href="/films/">← All films</a>${f.operation_name ? ` · <a href="/operations/${esc(f.operation_slug)}/">${esc(f.operation_name)}</a>` : ''}</p>
 <h1>${esc(f.title)}</h1>
@@ -282,17 +311,20 @@ export function filmPage(f, related) {
 
 <div class="detail-grid" style="margin-top:1.4rem">
   <div>
-    <div class="player">
-      <iframe src="${esc(f.embed_url)}" allow="fullscreen" allowfullscreen loading="lazy" title="${esc(f.title)} — Internet Archive player"></iframe>
+    <div class="player" id="player-box">
+      <iframe id="player" name="player" src="${esc(f.embed_url)}" allow="fullscreen" allowfullscreen loading="lazy" title="${esc(f.title)} — Internet Archive player"></iframe>
     </div>
+    <div class="btn-row" style="margin:.9rem 0 0">
+      ${f.blast_at && f.marker_status === 'reviewed' ? `<a class="btn accent" href="${esc(f.blast_at)}" target="player" data-t="${f.blast_t}">▶ Jump to the blast · ${esc(f.markers.find((m) => m.t === f.blast_t).timecode)}</a>` : ''}
+      <a class="btn" href="${esc(f.ia_url)}" rel="noopener">View on Internet Archive ↗</a>
+    </div>
+    ${chaptersBlock(f)}
     ${f.description ? `<div class="prose" style="margin-top:1.4rem">${f.description.split('\n').map((p) => `<p>${esc(p)}</p>`).join('')}</div>` : ''}
     ${f.aftermath ? `<div class="aftermath panel" style="margin-top:1.4rem">
       <div class="section-label">Aftermath</div>
       <div class="prose">${f.aftermath.split('\n').map((p) => `<p>${esc(p)}</p>`).join('')}</div>
     </div>` : ''}
-    ${detonationBlock(f)}
     <div class="btn-row" style="margin-top:1.6rem">
-      <a class="btn accent" href="${esc(f.ia_url)}" rel="noopener">View on Internet Archive ↗</a>
       <a class="btn" href="#" data-random-film>↻ Random film</a>
     </div>
   </div>
@@ -343,8 +375,7 @@ export function operationDetailPage(o, films) {
   <div class="stat"><div class="k">Max yield</div><div class="v">${esc(o.yield_label)}</div></div>
   ${hiro ? `<div class="stat"><div class="k">Hiroshimas</div><div class="v count">${num(hiro)}</div></div>` : ''}
   <div class="stat"><div class="k">Films</div><div class="v">${o.film_count}</div></div>
-  ${o.shots_filmed ? `<div class="stat"><div class="k">Shots filmed</div><div class="v">${o.shots_filmed}</div></div>` : ''}
-  ${o.detonation_count ? `<div class="stat"><div class="k">Detonations</div><div class="v count"><a href="/detonations/" style="color:inherit">${o.detonation_count}</a></div></div>` : ''}
+  ${o.marker_count ? `<div class="stat"><div class="k">Marked moments</div><div class="v count"><a href="/detonations/" style="color:inherit">${o.marker_count}</a></div></div>` : ''}
 </div>
 
 <div class="prose" style="margin-bottom:1rem"><p>${esc(o.description)}</p>${o.legacy ? `<p class="muted">${esc(o.legacy)}</p>` : ''}</div>
@@ -376,65 +407,46 @@ function filmCardStatic(f) {
 }
 
 /* ---- Detonations index ---------------------------------------------------- */
-export function detonationsPage(films, doc) {
-  const withDets = films.filter((f) => f.detonation_count > 0);
-  const analyzed = films.filter((f) => f.detonations && f.dataset_version);
-  const rows = withDets
-    .map((f) => `<tr>
-      <td><a href="/films/${esc(f.slug)}/">${esc(f.title)}</a></td>
-      <td>${f.detonation_count}</td>
-      <td>${f.detonations.map((e) => `<a class="det-time" href="${esc(e.embed_at)}" rel="noopener">${esc(e.timecode)}</a>`).join(' ')}</td>
-      <td>${Math.max(...f.detonations.map((e) => e.score ?? 0)).toFixed(3)}</td>
-    </tr>`)
-    .join('');
-  const body = doc
-    ? `<p class="lede">Machine-detected detonation timestamps (zero-shot CLIP, human-reviewed) from the
-       <strong>Ground Zero Detonations</strong> dataset v${esc(doc.dataset_version)}.
-       ${doc.stats?.events ?? 0} events across ${doc.stats?.films ?? 0} analyzed films ·
-       ${doc.stats?.shots ?? 0} unique shots. No video redistributed — timestamps + Internet Archive deep links.</p>
-      ${withDets.length
-        ? `<table class="det-table"><thead><tr><th>Film</th><th>Events</th><th>Timestamps</th><th>Top score</th></tr></thead>${rows}</table>`
-        : `<p class="empty">No detections published yet. The pipeline (<code>scripts/detect_batch.py</code>) has not been run over the corpus for this build — see <code>scripts/README-detonations.md</code>.</p>`}
-      <p class="muted" style="font-size:.8rem">Dataset: CC0-1.0 · schema + datasheet in <code>dataset/</code> ·
-        review protocol in <code>docs/review-protocol.md</code> · corrections via overrides, never hand-edits.
-        ${analyzed.length ? '' : 'Quality-gate and pilot numbers land here after the Phase 1 pilot run.'}</p>`
-    : `<p class="lede">The detonation dataset has not been built for this checkout.</p>
-       <p class="empty">Run <code>npm run dataset:build</code> after the detection pipeline has analyzed films.</p>`;
+// Every film with marked moments, grouped by operation, each moment a link that
+// opens the film page with the player already seeked to it.
+export function detonationsPage(films) {
+  const marked = films.filter((f) => f.marker_count > 0);
+  const total = marked.reduce((n, f) => n + f.marker_count, 0);
+  const groups = new Map();
+  for (const f of marked) {
+    const k = f.operation_name || 'Compilations & overviews';
+    if (!groups.has(k)) groups.set(k, []);
+    groups.get(k).push(f);
+  }
+  const body = marked.length
+    ? [...groups]
+        .map(
+          ([name, fs]) => `<div class="section-label">${esc(name)}</div>
+      ${fs
+        .map(
+          (f) => `<div class="panel" style="margin-bottom:1rem">
+        <h3 style="margin:0 0 .4rem"><a href="/films/${esc(f.slug)}/">${esc(f.title)}</a>
+          <span class="muted" style="font-weight:400;font-size:.8rem"> · ${f.marker_count} moments</span></h3>
+        <ul class="det-index">${f.chapters
+          .map(
+            (c) => `<li><a class="chap" href="/films/${esc(f.slug)}/#t${c.t}"><span class="tc">${c.confidence !== 'high' ? '<span class="approx">≈</span>' : ''}${esc(c.timecode)}</span><span class="lbl">${esc(c.label)}</span></a></li>`
+          )
+          .join('')}</ul>
+        ${f.marker_status === 'needs_human' ? '<p class="muted fine-print">Timestamps unconfirmed.</p>' : ''}
+      </div>`
+        )
+        .join('')}`
+        )
+        .join('')
+    : '<p class="empty">No moments have been marked yet.</p>';
   return layout({
     title: 'Detonations',
     path: '/detonations/',
     active: '/detonations/',
-    description: 'Second-accurate detonation timestamps in declassified U.S. nuclear test films — the Ground Zero Detonations dataset (CC0).',
-    content: `<h1>Detonations</h1>${body}`,
-  });
-}
-
-/* ---- Shot page (all camera rolls of one shot) ----------------------------- */
-export function shotPage(shot, filmsByIa) {
-  const rolls = shot.films
-    .map((sf) => {
-      const site = filmsByIa.get(sf.ia_identifier);
-      const evs = (sf.events || [])
-        .map((e) => `<a class="det-time" href="${esc(e.embed_at)}" rel="noopener">${esc(e.timecode)}</a>`)
-        .join(' ') || '<span class="muted">no detection</span>';
-      return `<tr>
-        <td>${site ? `<a href="/films/${esc(site.slug)}/">${esc(site.title)}</a>` : esc(sf.ia_identifier)}</td>
-        <td><span class="muted">${esc(sf.ia_identifier)}</span></td>
-        <td>${esc(sf.roll)}${sf.variant ? ` · ${esc(sf.variant)}` : ''}</td>
-        <td>${evs}</td>
-      </tr>`;
-    })
-    .join('');
-  return layout({
-    title: `${shot.operation} ${shot.shot}`,
-    path: `/shots/${esc(shot.shot_key.replace(/\//g, '-'))}/`,
-    description: `Shot ${shot.shot} (Operation ${shot.operation}) — every camera roll in the corpus with detonation timestamps.`,
-    content: `
-<p class="crumbs"><a href="/detonations/">← Detonations</a></p>
-<h1>Shot ${esc(shot.shot)} <span class="dim" style="font-weight:400">Operation ${esc(shot.operation)}</span></h1>
-<p class="lede">${shot.films.length} camera roll(s) of the same shot in the corpus.
-  Event times are relative to each roll.</p>
-<table class="det-table"><thead><tr><th>Film</th><th>IA item</th><th>Roll</th><th>Detonation(s)</th></tr></thead>${rolls}</table>`,
+    description: 'Where the detonations are: timestamped moments in declassified U.S. nuclear test films, each one a link into the film.',
+    content: `<h1>Detonations</h1>
+<p class="lede">These films run for tens of minutes and the blast is a few seconds. ${total} moments across ${marked.length} films are marked below; each opens the film at that point. They were located by an AI agent reading frames of the film and have not been reviewed by a person. <a href="/about/#markers">How they were made</a>.</p>
+${body}`,
   });
 }
 
@@ -488,6 +500,12 @@ export function aboutPage(stats) {
 
 <div class="section-label">Films</div>
 <div class="prose"><p>All footage is streamed directly from the <a href="https://archive.org/" rel="noopener">Internet Archive</a> via its embedded player. Nothing is rehosted. If an item moves, its identifier is updated in the dataset.</p></div>
+
+<div class="section-label" id="markers">Marked moments</div>
+<div class="prose">
+<p>Most films here run tens of minutes and the detonation is a few seconds, so each film page lists the moments worth jumping to: the flash, the cloud, the blast wave arriving, what it did to structures and ships. Each one opens the Internet Archive player at that second.</p>
+<p>They were located by a vision-capable AI agent looking at frames of every film, first a coarse pass to find candidate regions, then close windows around each to find the first visible second. A smaller spot-check was run on five films. <strong>No person has reviewed them.</strong> Times are usually right to the second but can be a second or two off, and a leading ≈ marks a moment the frames showed less clearly. One film, the Fish Bowl instrumentation reel, is flagged unconfirmed. Shots are rarely named on screen, so labels describe what is visible and do not always name the shot. The full method and its limits are in <a href="https://github.com/michaelcolenso/ground-zero/blob/master/docs/markers-method.md" rel="noopener">docs/markers-method.md</a>.</p>
+</div>
 
 <div class="section-label">Yield &amp; test data</div>
 <div class="prose"><p>Yields, dates and locations follow the U.S. Department of Energy's public-domain accounting, <em>United States Nuclear Tests 1945–1992</em> (DOE/NV-209, Rev. 16), cross-checked against the per-operation historical record.</p></div>
